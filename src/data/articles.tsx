@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { XCircle, CloudRain, Leaf, Bomb, Sparkles, Lightbulb, Flame, Plane, Backpack, Smartphone, ShieldCheck, Map, Ship, CalendarDays, BedDouble, ShoppingCart, CheckCircle2, Ticket, AlertTriangle, Coins, QrCode, Wifi, Clock, Compass, Coffee, FileText, Receipt, Umbrella, Train, DollarSign, Building, BatteryCharging, Zap, CreditCard, Navigation, Utensils, Car, Package, RefreshCw, Tag, MousePointer, ShieldAlert, BadgePercent, Pill, Bus, HeartPulse, Scale, Luggage, UserCheck, ShowerHead, Moon, HelpCircle, Truck , MapPin, Snowflake, ShoppingBag } from 'lucide-react';
+import { XCircle, CloudRain, Leaf, Bomb, Sparkles, Lightbulb, Flame, Plane, Backpack, Smartphone, ShieldCheck, Map, Ship, CalendarDays, BedDouble, ShoppingCart, CheckCircle2, Ticket, AlertTriangle, Coins, QrCode, Wifi, Clock, Compass, Coffee, FileText, Receipt, Umbrella, Train, DollarSign, Building, BatteryCharging, Zap, CreditCard, Navigation, Utensils, Car, Package, RefreshCw, Tag, MousePointer, ShieldAlert, BadgePercent, Pill, Bus, HeartPulse, Scale, Luggage, UserCheck, ShowerHead, Moon, HelpCircle, Truck , MapPin, Snowflake, ShoppingBag, Footprints } from 'lucide-react';
 
 export interface Article {
   id: string;
@@ -46,6 +46,314 @@ export const AffiliateFooter = () => (
 );
 
 export const articlesData: Article[] = [
+  {
+    id: 'kyoto-bus-subway-crowd-avoidance-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 京都自由行新手攻略】公車一日券廢止後怎麼搭？地下鐵+巴士最省搭法、京都車站「大行李禁上公車」避坑新規、三大名勝（清水寺/伏見稻荷/嵐山）避開人潮完美時間表全實測！',
+    author: '黑白飛特派團隊',
+    readTime: '14 分鐘',
+    image: 'https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026京都自由行交通攻略京都車站公車一日券廢止大行李限制清水寺伏見稻荷嵐山避開人潮時間表',
+    badge: '2026京都最新版',
+    excerpt: '去關西自由行，千萬不要再看舊攻略買「京都巴士一日券」了！京都已正式廢止 ¥700 舊版公車券，並嚴格限制「大型行李箱上公車」以緩解觀光公害。第一次去京都的新手常在京都車站公車站排隊 1 小時、推著 28 吋大行李被司機擋下、或在午後的清水寺被人潮推著走！本篇完整實測 2026 最新「地下鐵・巴士一日券 (¥1,100)」回本公式、京都車站 Crosta 行李直送飯店神招、鐵路轉乘避開大塞車心法，以及三大名勝（清水寺、伏見稻荷、嵐山）清晨零人潮完美時間表！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            2026 京都全新政策
+          </div>
+          <h3 className="font-bold text-lg text-amber-900 mb-2 flex items-center gap-2">
+            <Sparkles className="w-5 h-5 text-amber-700" /> 千年古都觀光大變革！2026 京都自由行 3 大行前必知核心
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            京都市近年面對龐大的觀光人潮（Overtourism），針對外國觀光客的大眾運輸與行李規範進行了歷史級的全面調整！如果依然拿著 2023 年以前的舊旅遊書或網路過期文章出發，保證第一天就在京都車站大迷航踩雷。
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              ❌ <strong>公車一日券已廢除</strong>：舊版 ¥700 巴士一日券已完全停止販售，改推 ¥1,100「地下鐵・巴士一日券」！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              ⚠️ <strong>嚴禁大行李上公車</strong>：推著 28 吋大箱子在市區公車硬擠會被拒載，請善用車站 Crosta 行李直送！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🚆 <strong>鐵路為主公車為輔</strong>：京都車站前公車站常年排隊 40 分鐘，改搭地下鐵與 JR 省下一半時間！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: 票券精算公式 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Ticket className="w-6 h-6 text-indigo-600" /> 1. 公車一日券廢止後怎麼買最省？「地下鐵・巴士一日券 (¥1,100)」精算公式
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          昔日台灣旅客去京都人手一張的「市巴士・京都巴士一日券（¥700）」已走入歷史。京都市政府為分流人潮改推<strong>「地下鐵・巴士一日券（Subway & Bus 1-Day Pass）」</strong>，到底該不該買？請看真實精算：
+        </p>
+
+        <div className="sketch-border p-4 bg-white border-2 border-black mb-8 overflow-x-auto">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-black bg-gray-100">
+                <th className="p-3 border-r-2 border-black font-black">搭乘票券 / 支付方式</th>
+                <th className="p-3 border-r-2 border-black font-black">票價</th>
+                <th className="p-3 border-r-2 border-black font-black">適用範圍</th>
+                <th className="p-3 font-black">回本門檻與特派員建議</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y-2 divide-black">
+              <tr className="bg-indigo-50/40">
+                <td className="p-3 border-r-2 border-black font-bold text-indigo-900">
+                  地下鐵・巴士一日券<br/>
+                  <span className="text-xs text-indigo-700 font-normal">（全新主力票券）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black text-xs font-mono font-bold text-gray-900">
+                  成人：¥1,100<br/>
+                  兒童：¥550
+                </td>
+                <td className="p-3 border-r-2 border-black text-xs text-gray-800">
+                  京都市地下鐵全線（烏丸線・東西線）<br/>
+                  ＋ 京都市巴士全線<br/>
+                  ＋ 京都巴士、JR巴士、京阪巴士部分路線
+                </td>
+                <td className="p-3 text-xs text-gray-700 leading-relaxed">
+                  <strong>適合一天跑 3~4 個中長程景點的旅客！</strong><br/>
+                  回本公式：當天只要搭乘 <strong>2 次地下鐵（約 ¥520）＋ 3 次公車（¥690）＝ ¥1,210</strong>，立刻回本！且搭地下鐵能完全避開地面大塞車，性價比極高。
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-emerald-900">
+                  直接刷交通卡 (ICOCA / Suica)<br/>
+                  <span className="text-xs text-emerald-700 font-normal">（iPhone 交通卡直刷）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black text-xs font-mono font-bold text-gray-800">
+                  公車：單趟 ¥230<br/>
+                  地下鐵：單趟 ¥220~¥360
+                </td>
+                <td className="p-3 border-r-2 border-black text-xs text-gray-800">
+                  全線通刷，上下車感應
+                </td>
+                <td className="p-3 text-xs text-gray-700 leading-relaxed">
+                  <strong>適合散步放空、只排 1~2 個景點的慢活族！</strong><br/>
+                  如果你只去「清水寺＋祇園」或「伏見稻荷＋錦市場」，一天搭車頂多 2~3 次（總花費 ¥460~¥700），<strong>直接刷交通卡最便宜省事</strong>，千萬別跟風買一日券！
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        {/* 區塊 2: 大行李禁上公車新規 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Luggage className="w-6 h-6 text-rose-600" /> 2. 京都車站「大行李嚴禁上公車」新規！拖 28 吋行李箱該如何去飯店？
+        </h3>
+        <div className="sketch-border p-5 bg-rose-50 border-2 border-black mb-8">
+          <h4 className="font-bold text-base text-rose-950 mb-2 flex items-center gap-2">
+            ⚠️ 慘痛真實案例：拉著行李在京都站前等公車，客滿被司機拒載、狼狽卡在路邊！
+          </h4>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            京都市公車走道狹窄，為保障一般通勤族乘車權益，官方已於全站廣播宣導並執行<strong>「空手觀光（Hands-Free Tourism）」</strong>政策，<strong>嚴格勸導並禁止攜帶大型行李箱（24 吋以上）搭乘市區公車</strong>！
+          </p>
+          <div className="bg-white p-4 sketch-border border border-black space-y-3 text-xs text-gray-800">
+            <div className="flex items-start gap-2">
+              <span className="bg-emerald-100 text-emerald-800 px-2 py-0.5 font-bold rounded">神解法 1</span>
+              <div>
+                <strong>Crosta 京都（當日行李直送飯店服務，強烈推薦！）</strong>
+                <p className="text-gray-600 mt-0.5">
+                  抵達 JR 京都車站後，直奔地下 1 樓中央口的 <strong>Crosta 京都</strong> 櫃台，早上 14:00 前寄件，傍晚 17:00 前專車幫你送到京都市區飯店大廳！每件約 ¥1,000~¥1,500 日圓，下車直接兩手空空去伏見稻荷玩！
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-2">
+              <span className="bg-blue-100 text-blue-800 px-2 py-0.5 font-bold rounded">神解法 2</span>
+              <div>
+                <strong>改搭地下鐵（烏丸線）轉乘</strong>
+                <p className="text-gray-600 mt-0.5">
+                  若飯店在四條、烏丸御池、三條或河原町附近，從京都站搭<strong>地下鐵烏丸線</strong>只要 3~5 分鐘！地下鐵各站均配有電梯與無障礙坡道，推大行李又快又輕鬆。
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-2">
+              <span className="bg-amber-100 text-amber-800 px-2 py-0.5 font-bold rounded">神解法 3</span>
+              <div>
+                <strong>短程合資搭計程車（MK 計程車 / GO App）</strong>
+                <p className="text-gray-600 mt-0.5">
+                  京都車站到祇園或四條河原町車程約 10~15 分鐘，跳表車資約 ¥1,300 ~ ¥1,800 日幣。2~3 位旅伴分攤下來一人只要台幣百元出頭，行李放後車廂直達飯店門口，不用辛苦狼狽拖行李！
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 3: 防塞車鐵路避坑心法 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Train className="w-6 h-6 text-blue-600" /> 3. 告別排隊 1 小時！京都防堵塞神級交通心法：鐵路為主、公車為輔
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          京都車站前廣場的公車總站天天大排長龍，尖峰時刻排隊等 206 號公車往往要等 3 班以上（耗時 45 分鐘），好不容易擠上車又遇到東大路通地面大塞車！
+          <strong>記住以下四大景點的「黃金鐵路搭乘法」，省下無數寶貴假期：</strong>
+        </p>
+
+        <div className="grid md:grid-cols-2 gap-4 mb-8">
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-1 flex items-center gap-2">
+              <Navigation className="w-4 h-4 text-emerald-600" /> 前往【伏見稻荷大社】
+            </h4>
+            <p className="text-xs text-red-600 font-bold mb-1">❌ 千萬別在京都站等公車！</p>
+            <p className="text-xs text-gray-700 leading-relaxed">
+              ✅ <strong>正確搭法</strong>：在京都車站搭乘 <strong>JR 奈良線（普通車）</strong>，只要 <strong>5 分鐘（搭 2 站，票價 ¥150）</strong>直達「JR 稻荷站」，出站正門口就是千本鳥居起點，快到不可思議！
+            </p>
+          </div>
+
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-1 flex items-center gap-2">
+              <Navigation className="w-4 h-4 text-indigo-600" /> 前往【嵐山＆竹林小徑】
+            </h4>
+            <p className="text-xs text-red-600 font-bold mb-1">❌ 拒絕搭公車慢速搖晃 50 分鐘！</p>
+            <p className="text-xs text-gray-700 leading-relaxed">
+              ✅ <strong>正確搭法</strong>：在京都車站搭乘 <strong>JR 嵯峨野線（山陰本線）</strong>，僅需 <strong>16 分鐘（票價 ¥240）</strong>直奔「JR 嵯峨嵐山站」，走路 8 分鐘即達竹林小徑與渡月橋！
+            </p>
+          </div>
+
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-1 flex items-center gap-2">
+              <Navigation className="w-4 h-4 text-rose-600" /> 前往【清水寺＆祇園】
+            </h4>
+            <p className="text-xs text-red-600 font-bold mb-1">❌ 避開京都站排隊長龍！</p>
+            <p className="text-xs text-gray-700 leading-relaxed">
+              ✅ <strong>正確搭法</strong>：先從京都站搭<strong>地下鐵烏丸線至「四條站」</strong>，再轉搭公車（此時公車人潮已大幅減少），或轉乘<strong>京阪電車至「清水五條站」</strong>沿著五條坂漫步上山。
+            </p>
+          </div>
+
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-1 flex items-center gap-2">
+              <Navigation className="w-4 h-4 text-amber-600" /> 前往【金閣寺】
+            </h4>
+            <p className="text-xs text-red-600 font-bold mb-1">❌ 避免從市中心全程坐公車一路塞！</p>
+            <p className="text-xs text-gray-700 leading-relaxed">
+              ✅ <strong>正確搭法</strong>：搭地下鐵烏丸線至北部的<strong>「北大路站」</strong>（北大路公車總站），再轉乘 204 或 205 號公車，只要 10 分鐘即達金閣寺道，避開整個京都市區交通打結路段！
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 4: 三大名勝無人潮時間表 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Clock className="w-6 h-6 text-purple-600" /> 4. 三大名勝「零人潮包場」時間表：清水寺、伏見稻荷、嵐山錯峰實測
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          京都景點的美，取決於身邊有多少人。只要掌握各大名勝的「開門時間與陽光角度」，就能拍出空靈幽靜的大片：
+        </p>
+
+        <div className="space-y-4 mb-8">
+          <div className="sketch-border p-5 bg-white border-2 border-black">
+            <div className="flex items-center justify-between mb-2">
+              <h4 className="font-bold text-base text-gray-900 flex items-center gap-2">
+                🏮 清水寺（Kiyomizudera）＋ 二三年坂
+              </h4>
+              <span className="bg-purple-100 text-purple-900 font-mono text-xs font-bold px-2.5 py-1 sketch-border">
+                黃金時刻：清晨 06:00 ~ 07:30
+              </span>
+            </div>
+            <p className="text-xs text-gray-700 leading-relaxed">
+              清水寺是全京都<strong>最早開門的寺院（每日清晨 06:00 即開放參拜）</strong>！當全世界的遊客還在飯店吃早餐時，06:30 抵達清水舞台，整座懸空舞台幾乎只有你一人，晨曦灑在古老櫸木上神聖空靈！參拜完約 07:30 沿著二年坂、三年坂（產寧坂）往下走，經典八坂塔石板路完全沒有任何觀光客入鏡！
+            </p>
+          </div>
+
+          <div className="sketch-border p-5 bg-white border-2 border-black">
+            <div className="flex items-center justify-between mb-2">
+              <h4 className="font-bold text-base text-gray-900 flex items-center gap-2">
+                ⛩️ 伏見稻荷大社（Fushimi Inari）
+              </h4>
+              <span className="bg-purple-100 text-purple-900 font-mono text-xs font-bold px-2.5 py-1 sketch-border">
+                黃金時刻：清晨 06:30 ~ 07:30 或 傍晚 16:30 後
+              </span>
+            </div>
+            <p className="text-xs text-gray-700 leading-relaxed">
+              伏見稻荷大社是 24 小時全天開放、免費參拜！早上 08:30 以後遊覽車與觀光大軍湧入，千本鳥居會變成寸步難行的沙丁魚罐頭。建議搭乘第一班 JR 奈良線在 07:00 前抵達，享受朱紅鳥居間晨霧瀰漫的靜謐之美。
+            </p>
+          </div>
+
+          <div className="sketch-border p-5 bg-white border-2 border-black">
+            <div className="flex items-center justify-between mb-2">
+              <h4 className="font-bold text-base text-gray-900 flex items-center gap-2">
+                🎋 嵐山竹林小徑 ＆ 嵯峨野觀光小火車
+              </h4>
+              <span className="bg-purple-100 text-purple-900 font-mono text-xs font-bold px-2.5 py-1 sketch-border">
+                黃金時刻：上午 08:00 前（竹林）/ 小火車首班車 09:02
+              </span>
+            </div>
+            <p className="text-xs text-gray-700 leading-relaxed">
+              嵐山竹林步道同樣 24 小時開放。08:00 前的竹林微風徐徐、竹葉婆娑，能聽見真正的竹林之音；嵯峨野觀光小火車（Torokko）強烈建議提前 1 個月透過 JR 官網搶購「第 1 班 09:02」或「第 5 節開放式車廂」，早去早回避開午後渡月橋的恐怖車潮！
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 5: 祇園攝影禁令與禮儀 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <ShieldAlert className="w-6 h-6 text-red-600" /> 5. 避免挨罰一萬日幣！祇園私道攝影禁令與舞妓禮儀嚴格提醒
+        </h3>
+        <div className="sketch-border p-5 bg-neutral-50 border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            📸 <strong>祇園私道攝影禁令（開罰 ¥10,000）</strong>：<br/>
+            祇園花見小路周邊的住宅小巷（私道）已全面豎立<strong>「禁止拍照（No Photography）」</strong>標誌！在此拍照屬於違法侵害隱私行為，巡邏人員會當場拍照開罰 1 萬日圓罰金，請務必僅在公共大馬路上取景。
+          </p>
+          <p>
+            👘 <strong>舞妓・藝妓防騷擾規範</strong>：<br/>
+            如果在祇園街道巧遇趕赴茶屋的藝妓或舞妓，<strong>請嚴格保持距離、嚴禁阻擋去路、觸碰和服或未經許可近距離懟臉拍照</strong>！請展現台灣旅人的優雅風度，以眼神致意即可。
+          </p>
+          <p>
+            🍡 <strong>禁止邊走邊吃</strong>：<br/>
+            錦市場、清水坂與嵐山大街均嚴禁「邊走邊吃」！購買小吃丸子後，請在店內或店家專屬立食區享用完畢並將垃圾丟棄於店家專用回收桶，嚴禁隨意棄置路邊。
+          </p>
+        </div>
+
+        {/* 區塊 6: 行前總結與檢查清單 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-emerald-600" /> 6. 特派員總結：2026 京都自由行行前 4 大準備清單
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          收拾行囊出發前，請務必備妥以下 4 項神級利器，讓您的京都文化巡禮優雅順暢：
+        </p>
+
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Smartphone className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">1. iPhone 交通卡綁定 (Suica / ICOCA) ＋ 雙網高覆蓋 eSIM</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                京都地鐵與公車全線支援 Apple Pay 交通卡，進出站免排隊購票。搭配日本 Docomo / SoftBank 雙網吃到飽網卡，在山區神社與寺院導航不卡頓。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Footprints className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">2. 極致好走的防滑健走鞋（日行兩萬步必備）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                京都的石板路、寺廟碎石子階梯與清水坂斜坡極具挑戰性，每天步行 15,000 ~ 25,000 步是常態！請務必穿著減震支撐性佳的球鞋，避免穿硬底皮鞋或新鞋磨腳。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Luggage className="w-5 h-5 text-purple-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">3. 隨身行李秤與可折疊手提旅行袋</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                清水燒陶瓷、宇治抹茶甜品、西陣織手工藝品是掃貨重災區！利用行李秤隨時監控托運行李重量，手提袋分擔隨身行李，避免在回程廉航櫃台被收取超重罰款。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Umbrella className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">4. 旅遊不便險與即時航班比價</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                關西機場往返京都之 Haruka 特急列車遇強風或大雪偶有延誤情況，提前投保旅遊不便險並追蹤黑白飛機票觀測大盤，隨時掌握全額含稅甜甜價！
+              </p>
+            </div>
+          </div>
+        </div>
+      </>
+    ),
+  },
   {
     id: 'hokkaido-sapporo-new-chitose-transport-winter-guide-2026',
     category: '必讀攻略',
