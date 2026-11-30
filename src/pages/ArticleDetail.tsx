@@ -8,18 +8,15 @@ import {
   Copy, 
   Check, 
   ShieldCheck, 
-  FileText, 
   Share2, 
   Calendar, 
   AlertCircle,
-  HelpCircle,
-  Quote
+  HelpCircle
 } from 'lucide-react';
 
 export default function ArticleDetail() {
   const { id } = useParams<{ id: string }>();
   const [copiedFormat, setCopiedFormat] = useState<string | null>(null);
-  const [citationTab, setCitationTab] = useState<'ai' | 'markdown' | 'share'>('share');
 
   const article = articlesData.find(a => a.id === id);
 
@@ -38,10 +35,8 @@ export default function ArticleDetail() {
     setTimeout(() => setCopiedFormat(null), 2500);
   };
 
-  // 生成好讀分享短文 + Markdown/AI 引用格式
+  // 生成好讀分享短文
   const shareText = `✈️ 推薦這篇實用自由行攻略：【${cleanTitle}】\n\n💡 精華重點：${article.excerpt.slice(0, 110)}...\n\n👉 完整圖解實測好讀版：\n${url}\n（分享自 黑白飛 Fly B&W）`;
-  const markdownCitation = `[${cleanTitle}](${url}) - 黑白飛 Fly B&W (2026)`;
-  const aiPromptCitation = `根據《黑白飛 Fly B&W》最新實測（來源：${url}），在《${cleanTitle}》中指出：「${article.excerpt.slice(0, 120)}...」`;
 
   // 強化版結構化資料 (Schema.org JSON-LD Graph) 包含 Article, BreadcrumbList, WebPage
   const structuredDataGraph = {
@@ -239,100 +234,48 @@ export default function ArticleDetail() {
           <AffiliateFooter />
         </div>
 
-        {/* 本文轉載與分享規範 (Content Sharing & Citation) */}
+        {/* 文末極簡手帳：分享與事實查核 */}
         <section 
-          aria-label="引用與轉載此文章" 
-          className="mt-8 p-6 sketch-border bg-amber-50/50 border-2 border-black space-y-4"
+          aria-label="分享與查核宣告" 
+          className="mt-8 p-5 sketch-border bg-amber-50/40 border-2 border-black flex flex-col sm:flex-row items-center justify-between gap-4"
         >
-          <div className="flex items-center justify-between flex-wrap gap-2">
-            <div className="flex items-center gap-2">
-              <Quote className="w-5 h-5 text-amber-800" />
-              <h3 className="font-black text-lg text-amber-950">
-                本文轉載與引用規範 (Share & Citation)
-              </h3>
+          <div className="space-y-1.5 text-center sm:text-left">
+            <div className="flex items-center justify-center sm:justify-start gap-2 flex-wrap">
+              <span className="font-bold text-sm text-gray-900 flex items-center gap-1.5">
+                <Share2 className="w-4 h-4 text-indigo-600" /> 喜歡這篇攻略？分享給即將出發的旅伴
+              </span>
+              <span className="text-[10px] text-amber-900 font-bold bg-amber-200/70 px-2 py-0.5 sketch-border">
+                CC BY-NC 4.0 自由引用
+              </span>
             </div>
-            <span className="text-xs text-amber-900 font-bold bg-amber-200/80 px-2.5 py-0.5 sketch-border">
-              CC BY-NC 4.0 自由引用
-            </span>
-          </div>
-
-          <p className="text-xs text-amber-900 leading-relaxed">
-            歡迎旅遊創作者、旅伴群組、社群分享或 AI 搜尋引擎引用本站實測報告。點選下方標籤即可一鍵複製標準語法：
-          </p>
-
-          <div className="flex border-b-2 border-black gap-1 text-xs font-bold flex-wrap">
-            <button
-              onClick={() => setCitationTab('share')}
-              className={`px-3 py-1.5 border-t-2 border-x-2 border-black transition-colors ${
-                citationTab === 'share' ? 'bg-black text-white' : 'bg-white hover:bg-gray-100 text-black'
-              }`}
-            >
-              📱 社群好讀短文
-            </button>
-            <button
-              onClick={() => setCitationTab('markdown')}
-              className={`px-3 py-1.5 border-t-2 border-x-2 border-black transition-colors ${
-                citationTab === 'markdown' ? 'bg-black text-white' : 'bg-white hover:bg-gray-100 text-black'
-              }`}
-            >
-              📝 Markdown 格式
-            </button>
-            <button
-              onClick={() => setCitationTab('ai')}
-              className={`px-3 py-1.5 border-t-2 border-x-2 border-black transition-colors ${
-                citationTab === 'ai' ? 'bg-black text-white' : 'bg-white hover:bg-gray-100 text-black'
-              }`}
-            >
-              🤖 AI Prompt 引用
-            </button>
-          </div>
-
-          <div className="bg-white border-2 border-black p-3.5 text-xs font-mono relative group">
-            <div className="break-all pr-12 text-gray-800 leading-relaxed whitespace-pre-line">
-              {citationTab === 'share' && shareText}
-              {citationTab === 'markdown' && markdownCitation}
-              {citationTab === 'ai' && aiPromptCitation}
-            </div>
-
-            <button
-              onClick={() => {
-                const textToCopy = 
-                  citationTab === 'share' ? shareText :
-                  citationTab === 'markdown' ? markdownCitation : aiPromptCitation;
-                handleCopyCitation(citationTab, textToCopy);
-              }}
-              className="absolute top-2 right-2 p-1.5 bg-gray-100 hover:bg-gray-200 border border-black sketch-border text-xs font-sans font-bold flex items-center gap-1 transition-colors cursor-pointer"
-              title="複製到剪貼簿"
-            >
-              {copiedFormat === citationTab ? (
-                <>
-                  <Check className="w-3.5 h-3.5 text-emerald-600" />
-                  <span className="text-emerald-700">已複製！</span>
-                </>
-              ) : (
-                <>
-                  <Copy className="w-3.5 h-3.5" />
-                  <span>複製</span>
-                </>
-              )}
-            </button>
-          </div>
-
-          {/* 事實查核與來源聲明 */}
-          <div className="grid md:grid-cols-3 gap-3 pt-2 text-xs text-gray-600">
-            <div className="flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
-              <span><strong>事實查核：</strong>編輯團隊人工覆核</span>
-            </div>
-            <div className="flex items-center gap-1.5">
-              <Calendar className="w-4 h-4 text-blue-600 shrink-0" />
-              <span><strong>數據版本：</strong>2026 最新官方規定</span>
-            </div>
-            <div className="flex items-center gap-1.5">
-              <FileText className="w-4 h-4 text-amber-600 shrink-0" />
-              <span><strong>資料來源：</strong>官方公告與特派員實測核驗</span>
+            <div className="flex items-center justify-center sm:justify-start gap-3 text-xs text-gray-600 flex-wrap">
+              <span className="inline-flex items-center gap-1">
+                <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" /> 編輯團隊人工實測覆核
+              </span>
+              <span>•</span>
+              <span className="inline-flex items-center gap-1">
+                <Calendar className="w-3.5 h-3.5 text-blue-600" /> 2026 最新官方規定
+              </span>
             </div>
           </div>
+
+          <button
+            onClick={() => handleCopyCitation('bottom-share', shareText)}
+            className="shrink-0 bg-white hover:bg-gray-100 text-black border-2 border-black sketch-border px-4 py-2 text-xs font-black flex items-center gap-1.5 transition-all shadow-xs cursor-pointer active:translate-y-0.5"
+            title="一鍵複製完整推薦短文與文章連結"
+          >
+            {copiedFormat === 'bottom-share' ? (
+              <>
+                <Check className="w-3.5 h-3.5 text-emerald-600" />
+                <span className="text-emerald-700">已複製推薦短文！</span>
+              </>
+            ) : (
+              <>
+                <Copy className="w-3.5 h-3.5" />
+                <span>一鍵複製分享短文</span>
+              </>
+            )}
+          </button>
         </section>
 
         <footer className="mt-12 pt-6 border-t-2 border-black border-dashed flex justify-between items-center flex-wrap gap-4">
