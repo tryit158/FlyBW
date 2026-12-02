@@ -47,6 +47,220 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-year-end-new-year-nenmatsunenshi-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本跨年與年末年始全攻略】12/29～1/3 百貨餐廳公休避坑、東海道新幹線「のぞみ取消自由席」新規、初詣參拜人潮與 1/2 福袋初賣掃貨時間表！',
+    author: '黑白飛特派團隊',
+    readTime: '13 分鐘',
+    image: 'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本跨年年末年始自由行百貨餐廳公休表新幹線全指定席新規初詣福袋初賣全攻略',
+    badge: '跨年元旦必看',
+    excerpt: '年底 12 月底到 1 月初要去日本東京、大阪、京都跨年過元旦嗎？小心「年末年始（12/29～1/3）」是日本人的大過年！90% 第一次年底飛日本的人都會踩到三大地雷：12/31 晚上百貨提早關門＋1/1 幾乎全面公休差點餓死街頭、東海道・山陽新幹線「のぞみ號」取消自由席沒劃位直接上不了車、以及搞錯 1/2 初賣福袋與冬季折扣時程！本篇實測整理 2026-2027 日本跨年營業清單、新幹線乘車新規、神社初詣防寒與餐廳訂位生存術！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-rose-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            2026-2027 年末年始必讀
+          </div>
+          <h3 className="font-bold text-lg text-rose-950 mb-2 flex items-center gap-2">
+            <Sparkles className="w-5 h-5 text-rose-700" /> 日本的「過年」就是現在！12/29～1/3 跨年自由行 3 大震撼彈
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            對台灣與香港旅客來說，國曆 12/31 跨年與 1/1 元旦只是連假；但對日本而言，<strong>12/29 至 1/3 的「年末年始」就等於我們的農曆除夕到大年初三</strong>！如果照著平常旅遊的節奏去日本，很可能在寒風中找不到餐廳吃飯、甚至卡在車站上不了新幹線！
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🏪 <strong>1/1 元旦全城大公休</strong>：90% 百貨、名店與個人餐廳 12/31 傍晚打烊，1/1 全面公休一天！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🚄 <strong>のぞみ號「無自由席」</strong>：12 月底～1 月初期間新幹線最速列車全車指定席，沒劃位禁止上車！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🛍️ <strong>1/2 初賣福袋開搶</strong>：1/2 一早百貨開門即開賣限定福袋與冬折，熱門款 10 分鐘秒殺！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: 年末年始每日營業狀態表 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CalendarDays className="w-6 h-6 text-indigo-600" /> 1. 12/30 ～ 1/4 日本營業生死表：哪幾天百貨、名店會關門？
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          計畫年末跨年飛東京、大阪、京都或北海道，排行程前務必先對照這張<strong>真實營業時間對照表</strong>，把「逛街行程」與「寺廟參拜／自然景點」錯開才不會撲空！
+        </p>
+
+        <div className="sketch-border p-4 bg-white border-2 border-black mb-8 overflow-x-auto">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-black bg-gray-100">
+                <th className="p-3 border-r-2 border-black font-black">日期</th>
+                <th className="p-3 border-r-2 border-black font-black">百貨商場 / 藥妝電器</th>
+                <th className="p-3 border-r-2 border-black font-black">熱門餐廳 / 個人小店</th>
+                <th className="p-3 font-black">特派員推薦行程安排</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y-2 divide-black">
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold font-mono text-gray-900">12/29 ～ 12/30</td>
+                <td className="p-3 border-r-2 border-black text-xs text-emerald-700 font-bold">✅ 正常營業（生鮮超市極擠）</td>
+                <td className="p-3 border-r-2 border-black text-xs text-gray-700">⚠️ 部分個人名店開始休年假</td>
+                <td className="p-3 text-xs text-gray-700">把握最後正常購物日，趕快把必買藥妝、電器與伴手禮買齊！</td>
+              </tr>
+              <tr className="bg-amber-50/60">
+                <td className="p-3 border-r-2 border-black font-bold font-mono text-amber-950">12/31（大晦日）</td>
+                <td className="p-3 border-r-2 border-black text-xs text-amber-800 font-bold">⚠️ 提早打烊（多為 17:00～18:00 關門）</td>
+                <td className="p-3 border-r-2 border-black text-xs text-red-700 font-bold">❌ 多數 15:00 後休息，僅連鎖店/飯店供餐</td>
+                <td className="p-3 text-xs text-gray-700">白天逛淺草/築地或郊區，<strong>下午 17:00 前務必在超商或百貨地下街搶購跨年宵夜糧食</strong>！</td>
+              </tr>
+              <tr className="bg-rose-50/70">
+                <td className="p-3 border-r-2 border-black font-bold font-mono text-rose-950">1/1（元旦）</td>
+                <td className="p-3 border-r-2 border-black text-xs text-red-700 font-bold">❌ 90% 百貨全面公休（僅少數 Outlet 開門）</td>
+                <td className="p-3 border-r-2 border-black text-xs text-red-700 font-bold">❌ 幾乎全休！建議吃連鎖牛丼、唐吉訶德周邊或飯店早餐</td>
+                <td className="p-3 text-xs text-gray-700"><strong>千萬別排逛街！</strong>最適合安排晴空塔/東京鐵塔觀景台、迪士尼樂園、神社初詣或富士山一日遊。</td>
+              </tr>
+              <tr className="bg-emerald-50/50">
+                <td className="p-3 border-r-2 border-black font-bold font-mono text-emerald-950">1/2（初賣日）</td>
+                <td className="p-3 border-r-2 border-black text-xs text-emerald-800 font-bold">🔥 全員復工開賣！提早開門搶福袋</td>
+                <td className="p-3 border-r-2 border-black text-xs text-amber-700">⚠️ 百貨美食街爆滿，獨立小店陸續開張</td>
+                <td className="p-3 text-xs text-gray-700"><strong>一年一度「初賣（Hatsuri）」開跑！</strong>百貨服飾、家電福袋與冬季折扣正式啟動。</td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold font-mono text-gray-900">1/3 ～ 1/4</td>
+                <td className="p-3 border-r-2 border-black text-xs text-emerald-700 font-bold">✅ 全數恢復正常營業</td>
+                <td className="p-3 border-r-2 border-black text-xs text-emerald-700 font-bold">✅ 約 85% 餐廳恢復正常</td>
+                <td className="p-3 text-xs text-gray-700">恢復正常自由行節奏，但要注意返鄉收假潮，搭新幹線或機場線請提早出發。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        {/* 區塊 2: 新幹線のぞみ無自由席新規 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Train className="w-6 h-6 text-blue-600" /> 2. 致命交通新規！東海道・山陽新幹線「のぞみ (Nozomi)」年末年始全面取消自由席
+        </h3>
+        <div className="sketch-border p-5 bg-amber-50 border-2 border-black mb-8">
+          <h4 className="font-bold text-base text-amber-950 mb-2 flex items-center gap-2">
+            <AlertTriangle className="w-5 h-5 text-amber-600" /> 沒劃位直接上不了車！東京 ⇄ 京都 / 大阪 / 博多旅客必看
+          </h4>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            JR 東海與 JR 西日本已將「三大運輸旺季（黃金週、盂蘭盆節、<strong>年末年始約 12/28～1/6</strong>）」期間的最高速列車<strong>「のぞみ號（Nozomi）」全面改為「全車指定席」</strong>，原本的 1～3 號自由席車廂在該期間全部消失！
+          </p>
+          <div className="bg-white p-4 sketch-border border border-black space-y-2 text-xs text-gray-800">
+            <p>🚨 <strong>千萬別犯的錯</strong>：在車站自動售票機買了「自由席車票」，或是拿著全國版 JR Pass 想直接跳上 のぞみ 號站著去京都／大阪——<strong>現在完全禁止！若持自由席票硬闖，需在車上補收高額指定席差額且無位可坐！</strong></p>
+            <p>✅ <strong>正確避坑解法</strong>：</p>
+            <ul className="list-disc pl-5 space-y-1 font-mono text-gray-700">
+              <li><strong>提前預約指定席</strong>：出發前 1 個月透過 SmartEX App 或 JR 官網搶訂 のぞみ 指定席（若有 160cm 以上大行李，務必選「特大行李放置處附帶席」）。</li>
+              <li><strong>改搭「ひかり (Hikari)」或「こだま (Kodama)」</strong>：這兩種車次在年末年始期間<strong>依然保有自由席車廂</strong>，但數量少且會大排長龍，建議提早 30 分鐘到月台排隊。</li>
+            </ul>
+          </div>
+        </div>
+
+        {/* 區塊 3: 12/31 跨年夜飲食與交通生存術 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Utensils className="w-6 h-6 text-orange-600" /> 3. 12/31 跨年夜防餓死＆防困街頭指南：宵夜、地鐵通宵與計程車地獄
+        </h3>
+        <div className="grid md:grid-cols-2 gap-5 mb-8">
+          <div className="sketch-border p-5 bg-white border-2 border-black">
+            <h4 className="font-bold text-base text-gray-900 mb-2 flex items-center gap-2">
+              🍱 跨年夜為什麼超商貨架會被掃空？
+            </h4>
+            <p className="text-xs text-gray-700 leading-relaxed mb-3">
+              12/31 傍晚 18:00 後，百貨美食街與多數個人餐廳全面拉下鐵門，只剩少數 24 小時連鎖店（松屋、吉野家、一蘭拉麵部分分店）和便利商店苦撐。外國遊客與沒回家過年的上班族全湧進超商，<strong>晚上 21:00 後御飯糰、泡麵、炸雞與熱食櫃經常被搶購一空</strong>！
+            </p>
+            <p className="text-xs font-bold text-indigo-800 bg-indigo-50 p-2 sketch-border">
+              💡 保命心法：12/31 下午 16:00～17:00 先在百貨地下街買好冷食便當、草莓甜點或超商泡麵帶回飯店放著，晚上想吃隨時有！
+            </p>
+          </div>
+
+          <div className="sketch-border p-5 bg-white border-2 border-black">
+            <h4 className="font-bold text-base text-gray-900 mb-2 flex items-center gap-2">
+              🚇 跨年交通陷阱：地鐵停駛與叫不到車
+            </h4>
+            <p className="text-xs text-gray-700 leading-relaxed mb-3">
+              這幾年日本各大鐵道公司大幅縮減 12/31 跨年夜「終夜運轉（通宵行駛）」的路線！例如東京地下鐵近年多半<strong>不實施全線通宵行駛</strong>，僅剩 JR 山手線部分區間或京成電鐵等少數路線配合初詣加開班次。深夜在明治神宮、淺草寺或增上寺跨完年，路邊攔計程車起跳等 1 小時起跳！
+            </p>
+            <p className="text-xs font-bold text-rose-800 bg-rose-50 p-2 sketch-border">
+              💡 保命心法：跨年倒數請優先選擇「飯店步行 15 分鐘內可達」的區域，或事先確認該路線當年度 JR/私鐵是否宣布通宵加班車！
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 4: 初詣與 1/2 福袋搶購 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <ShoppingBag className="w-6 h-6 text-emerald-600" /> 4. 1/2 新年「初賣＆福袋」掃貨黃金攻略：到底該去哪裡買最划算？
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          撐過 1/1 的全城靜謐後，<strong>1/2 早上就是全年度血拼 CP 值最高的一天</strong>！日本百貨與品牌會在 1/2 推出限定「福袋（Fukubukuro）」與冬季大減價（Winter Sale）：
+        </p>
+
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Clock className="w-5 h-5 text-purple-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">1. Outlet 暢貨中心（御殿場 / 臨空城 / 木更津）：1/1 少數照常營業！</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                許多大型 Outlet 在 1/1 元旦當天就會照常開門並直接開賣新年福袋，1/1 不想在市區乾等的人，直接安排搭巴士衝 Outlet 血拼超聰明！
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <ShoppingBag className="w-5 h-5 text-rose-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">2. 電器與人氣藥妝店（Bic Camera / Yodobashi / 唐吉訶德）：1/1 即開戰</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                唐吉訶德 24 小時全年無休；Bic Camera 與 Yodobashi 多半 1/1 照常開門，並提供 Apple、相機、吹風機等超搶手「福箱」（部分熱門款需提前於 12 月在官網登記抽籤）。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Sparkles className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">3. 神社「初詣」錯峰心法：別 1/1 凌晨去明治神宮罰站 3 小時！</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                12/31 晚上 23:00 ～ 1/1 凌晨 03:00 的明治神宮與淺草寺參拜隊伍常長達 2～4 小時，零度寒風吹到懷疑人生。強烈建議改在 <strong>1/2 或 1/3 早上 08:00 前</strong>再去參拜，人潮減少 70%，依然能買到限定新年御守與抽大吉籤！
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 5: 行前裝備總結 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-emerald-600" /> 5. 特派員總結：年末跨年赴日 4 大保命裝備
+        </h3>
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Smartphone className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">1. 穩定不卡頓的雙網吃到飽 eSIM / 網卡</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                跨年倒數時段涉谷、東京鐵塔、難波等熱點基地台極易塞車斷訊！挑選支援日本大電信（Docomo / SoftBank）的高品質網卡，臨時查餐廳營業狀況或改搭地鐵才不會失聯。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Umbrella className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">2. 旅遊不便險（旺季班機調度必保）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                12 月底～1 月初是全球航空旺季加上冬季寒流風雪，一旦前班延誤極易連鎖大誤點！行前投保完整不便險，萬一滯留才能理賠高昂的跨年飯店住宿費。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Luggage className="w-5 h-5 text-purple-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">3. 手提電子行李秤 ＆ 真空壓縮袋</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                1/2 掃完冬季大衣、厚毛衣與福袋後體積與重量一定暴增！靠壓縮袋壓扁冬衣、行李秤隨時控重，才不會在回程機場櫃台多花幾千元買超重費。
+              </p>
+            </div>
+          </div>
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'kyoto-bus-subway-crowd-avoidance-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 京都自由行新手攻略】公車一日券廢止後怎麼搭？地下鐵+巴士最省搭法、京都車站「大行李禁上公車」避坑新規、三大名勝（清水寺/伏見稻荷/嵐山）避開人潮完美時間表全實測！',
