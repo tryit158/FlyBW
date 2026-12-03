@@ -47,6 +47,212 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-hotel-booking-traps-semi-double-city-tax-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本訂房避坑全攻略】Semi-Double 床型慘案、按人頭計價加錢規則、東京/京都/北海道「住宿稅」現場加收清單與連鎖商旅 (APA/東橫INN/Dormy Inn) 挑選實測！',
+    author: '黑白飛特派團隊',
+    readTime: '13 分鐘',
+    image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本訂房避坑攻略Semi-Double雙人床面積人頭計價東京京都北海道住宿稅APA東橫INN實測',
+    badge: '2026訂房必讀',
+    excerpt: '去日本訂飯店，千萬不要只看價格便宜就按預訂！90% 的自由行新手都曾踩過這四大日本訂房陷阱：把「Semi-Double（半雙人床）」當成正常雙人床結果兩個人擠到失眠、28 吋行李箱在 12 平方公尺房間完全打不開、訂房只選「1 位大人」到現場被櫃台加收人頭費甚至拒住、以及 2026 年起東京/京都/大阪/北海道全面徵收或調漲「住宿稅（宿泊税）」現場還要再掏錢！本篇一次拆解日本房型面積密碼、親子兒童不佔床年齡紅線、五大連鎖商旅評比與環保連泊不打掃新規！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-indigo-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            2026 訂房防踩雷指南
+          </div>
+          <h3 className="font-bold text-lg text-indigo-950 mb-2 flex items-center gap-2">
+            <BedDouble className="w-5 h-5 text-indigo-700" /> 為什麼日本飯店照片看起來很大，住進去卻連行李箱都打不開？
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            日本飯店向來以「寸土寸金、極致收納」著稱，加上訂房網翻譯常常把各種床型統稱為「雙人房」，導致許多台灣與香港旅客滿懷期待入住，開門瞬間卻當場傻眼！出發訂房前，務必先掌握這 3 大日本住宿潛規則：
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🛏️ <strong>認明床寬與㎡</strong>：避開 120cm「Semi-Double」，兩個人＋兩個大行李請至少選 <strong>16㎡ 以上</strong>或 Twin 雙床房！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              👥 <strong>嚴格按「人頭」計價</strong>：訂房人數沒選對「2 位大人」，現場入住極可能被加收 50%～100% 房費！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              💴 <strong>現場另收住宿稅</strong>：東京、京都、大阪、福岡、北海道已徵收「宿泊税」，多數須於 Check-in 時現場另付！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: 床型與房間面積真相 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <BedDouble className="w-6 h-6 text-indigo-600" /> 1. 看懂日本床型與坪數密碼：為什麼 Semi-Double 讓人想哭？
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          在 Agoda、Booking.com 或 Trip.com 上搜尋日本飯店時，請絕對不要只看漢字「標準雙人房」，一定要點進「房間規格」看<strong>床寬（cm）</strong>與<strong>房間面積（㎡）</strong>：
+        </p>
+
+        <div className="sketch-border p-4 bg-white border-2 border-black mb-8 overflow-x-auto">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-black bg-gray-100">
+                <th className="p-3 border-r-2 border-black font-black">日本房型名稱</th>
+                <th className="p-3 border-r-2 border-black font-black">常見床寬 (cm)</th>
+                <th className="p-3 border-r-2 border-black font-black">常見面積 (㎡)</th>
+                <th className="p-3 font-black">特派員實測評價與行李展開度</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y-2 divide-black">
+              <tr className="bg-rose-50/60">
+                <td className="p-3 border-r-2 border-black font-bold text-rose-900">
+                  Semi-Double<br/>
+                  <span className="text-xs text-rose-700 font-normal">（半雙人床 / 經濟雙人房）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black text-xs font-mono font-bold text-red-700">
+                  120 cm ～ 140 cm<br/>
+                  <span className="text-gray-500 font-normal">（其實就是加大型單人床）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black text-xs font-mono text-gray-800">
+                  10㎡ ～ 13㎡
+                </td>
+                <td className="p-3 text-xs text-gray-700 leading-relaxed">
+                  <strong>❌ 兩人出國重災區！</strong>120cm 的床兩位成年人躺上去一翻身就會互撞，且 11㎡ 房間扣掉浴室跟床，<strong>28 吋行李箱無法全開</strong>，只能輪流打開拿衣服或放床上攤開。
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-blue-900">
+                  Double（標準大床房）
+                </td>
+                <td className="p-3 border-r-2 border-black text-xs font-mono font-bold text-gray-900">
+                  140 cm ～ 160 cm
+                </td>
+                <td className="p-3 border-r-2 border-black text-xs font-mono text-gray-800">
+                  14㎡ ～ 18㎡
+                </td>
+                <td className="p-3 text-xs text-gray-700 leading-relaxed">
+                  ✅ <strong>情侶/夫妻基本安全線！</strong>建議選擇床寬 <strong>150cm（Queen Size）以上</strong>、面積 16㎡ 以上的房型，門口走道才能勉強攤開兩個行李箱。
+                </td>
+              </tr>
+              <tr className="bg-emerald-50/50">
+                <td className="p-3 border-r-2 border-black font-bold text-emerald-900">
+                  Twin（標準雙床房）<br/>
+                  <span className="text-xs text-emerald-700 font-normal">（2 張獨立單人床）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black text-xs font-mono font-bold text-emerald-800">
+                  100～110 cm × 2 張
+                </td>
+                <td className="p-3 border-r-2 border-black text-xs font-mono text-gray-800">
+                  18㎡ ～ 24㎡
+                </td>
+                <td className="p-3 text-xs text-gray-700 leading-relaxed">
+                  🌟 <strong>朋友/親子/淺眠者唯一正解！</strong>一人一張床互不搶被子，且雙床房坪數通常比雙人大床房大很多，兩咖 29 吋大箱都能同時平躺展開！
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        {/* 區塊 2: 按人頭計價 & 兒童佔床陷阱 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <AlertTriangle className="w-6 h-6 text-amber-600" /> 2. 訂房人數選錯直接拒住！「按人頭計價」與兒童年齡紅線
+        </h3>
+        <div className="sketch-border p-5 bg-amber-50 border-2 border-black mb-8 space-y-3 text-sm text-gray-800">
+          <p>
+            台灣與歐美訂房習慣「以一間房（Room）計價」，但<strong>日本飯店與溫泉旅館一律嚴格執行「按入住人數（Per Person）計價」</strong>，這也是台灣遊客最常在櫃台吵架的導火線：
+          </p>
+          <div className="bg-white p-4 sketch-border border border-black space-y-2 text-xs leading-relaxed">
+            <p>🚨 <strong>地雷 1：搜尋時忘記改「2 位大人」，預設用「1 位大人」下訂 Double 雙人房</strong><br/>
+              很多比價網預設搜尋「1 人」，雖然雙人房有擺一張雙人床，但「1 人入住價」與「2 人入住價」往往差了台幣 800～2,000 元！若兩人一起走進飯店 Check-in，櫃台依法有權現場加收第二人房費，甚至因消防安全法規限制單人房不可住兩人而拒載！
+            </p>
+            <p>🚨 <strong>地雷 2：帶小朋友未事先申報，6 歲以上小學生多數算「佔床大人價」</strong><br/>
+              日本飯店對「不佔床兒童（添い寝）」非常嚴格：通常僅限 <strong>未滿 6 歲（未上小學）</strong> 的幼兒免費同睡，且規定「一張床最多只能免費帶 1 名幼兒」。只要滿 6 歲就讀小學，就必須計入入住人數算佔床價格！訂房前務必如實填寫兒童年齡。
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 3: 2026-2027 日本各地住宿稅 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Coins className="w-6 h-6 text-yellow-600" /> 3. 訂房網說「已含稅」，為什麼入住還要再掏錢？2026 各地住宿稅 (宿泊税) 清單
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          訂房網結帳時顯示的「含稅價」通常只包含日本 10% 消費稅，而各地地方政府徵收的<strong>「住宿稅（宿泊税 / Accommodation Tax）」</strong>多半由飯店櫃台於辦理入住時<strong>現場另行收取（每人每晚計價）</strong>，請預留現金或信用卡備用：
+        </p>
+
+        <div className="grid md:grid-cols-2 gap-4 mb-8 text-xs">
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-1.5">🗼 東京都 / 🐙 大阪府 / 🍜 福岡市</h4>
+            <p className="text-gray-700 leading-relaxed font-mono">
+              • <strong>東京</strong>：每晚房費 ¥10,000 以上收 ¥100～¥200 / 人<br/>
+              • <strong>大阪</strong>：每晚房費 ¥5,000 以上起徵 ¥200～¥500 / 人<br/>
+              • <strong>福岡</strong>：每人每晚 ¥200（高價房 ¥500）
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-1.5">⛩️ 京都市 / ❄️ 北海道（2026 新制注意！）</h4>
+            <p className="text-gray-700 leading-relaxed font-mono">
+              • <strong>京都（2026 起大調漲）</strong>：依房價分級課徵，平價商旅 ¥200～¥400，高級飯店最高可達每人每晚 ¥4,000～¥10,000！<br/>
+              • <strong>北海道（札幌/小樽/函館等 2026 開徵）</strong>：道與市區依房價分級另收每人每晚 ¥100～¥500+ 住宿稅。
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 4: 五大日本連鎖商旅評比 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Building className="w-6 h-6 text-emerald-600" /> 4. 新手最常選的 5 大日本連鎖商旅怎麼挑？優缺點老實說
+        </h3>
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-base text-gray-900">1. Dormy Inn（多米飯店 / 御宿野乃）— 泡湯＋免費宵夜天花板</strong>
+            <p className="text-xs text-gray-700 mt-1">
+              ✅ <strong>優點</strong>：幾乎全館配備天然大浴場、晚上 21:30 免費吃「夜鳴拉麵」、泡湯後免費吃冰棒/養樂多，早餐海鮮丼超強！<br/>
+              ⚠️ <strong>注意</strong>：近年房價水漲船高，提早訂房或選淡季入手 CP 值較高。
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-base text-gray-900">2. 東橫 INN（Toyoko Inn）— 全日本最多分店、免費早餐＆親子省錢神店</strong>
+            <p className="text-xs text-gray-700 mt-1">
+              ✅ <strong>優點</strong>：全館「小學生以下（12歲以下）兒童同床免費」超級佛心！且幾乎全分店附贈免費早餐飯糰，都在車站旁 3 分鐘。<br/>
+              ⚠️ <strong>注意</strong>：設計偏傳統商務、部分舊館插座較少，官網會員可提早半年搶超搶手熱門分店。
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-base text-gray-900">3. 相鐵 FRESA INN / 相鐵 GRAND FRESA — 備品自助吧＆交通無敵</strong>
+            <p className="text-xs text-gray-700 mt-1">
+              ✅ <strong>優點</strong>：大廳有超豐富 DHC 保養品、入浴劑、面膜免費拿，全館使用自助報到機光速入住，大多在核心地鐵口旁。<br/>
+              ⚠️ <strong>注意</strong>：標準房型偏小（12㎡～14㎡），帶大行李建議直上「Twin 雙床房」或「Superior 房型」。
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-base text-gray-900">4. 三井花園飯店 / 大和魯內（Daiwa Roynet）— 房間寬敞、行李箱友善首選</strong>
+            <p className="text-xs text-gray-700 mt-1">
+              ✅ <strong>優點</strong>：基本房型多從 18㎡～21㎡ 起跳，乾濕分離衛浴空間大，兩個人攤開兩個 29 吋行李箱毫無壓力，質感極佳。
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-base text-gray-900">5. APA Hotel — 分店多又便宜，但房間「極致迷你」</strong>
+            <p className="text-xs text-gray-700 mt-1">
+              ✅ <strong>優點</strong>：床底下有專門留空設計可塞進打開的行李箱，部分新館有大浴場，單人獨旅搶特價非常省錢。<br/>
+              ⚠️ <strong>注意</strong>：標準雙人房多為 11㎡，兩個人帶大行李箱會非常擁擠，請先有心理準備！
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 5: 環保連泊與寄放行李新規 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-blue-600" /> 5. 2026 入住必知 2 大新規：「環保連泊不打掃」與「自助寄放行李」
+        </h3>
+        <div className="sketch-border p-5 bg-neutral-50 border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            ♻️ <strong>連泊不進房打掃已成常態（Eco Cleaning）</strong>：<br/>
+            因日本缺工與環保政策，目前東橫 INN、APA、相鐵、Super Hotel 等商旅連住 2～3 晚時，<strong>白天預設「不進房整理床鋪與吸塵」</strong>，僅會將乾淨毛巾袋掛在門把上，垃圾桶與舊毛巾需自行放在房門口走廊回收。若需要進房清掃，需於早上 10:00 前貼出磁鐵牌或向櫃台申請。
+          </p>
+          <p>
+            🧳 <strong>退房後「自助寄放行李鎖（Self-Cloak）」與無人飯店陷阱</strong>：<br/>
+            現在越來越多日本商旅（如相鐵、部分東急 Stay）改用「密碼鎖鋼絲繩」在大廳讓旅客自行免費寄放行李；但<strong>部分民宿（Airbnb）或無人自助 Check-in 旅店完全不提供退房後寄放行李</strong>！訂房前請務必確認是否有「24 小時前台（24-hour Front Desk）」，否則最後一天拖著箱子找車站置物櫃會找到崩潰！
+          </p>
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'japan-year-end-new-year-nenmatsunenshi-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 日本跨年與年末年始全攻略】12/29～1/3 百貨餐廳公休避坑、東海道新幹線「のぞみ取消自由席」新規、初詣參拜人潮與 1/2 福袋初賣掃貨時間表！',
