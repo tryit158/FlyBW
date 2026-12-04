@@ -47,6 +47,135 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-restaurant-dining-traps-otoshi-booking-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本餐廳點餐＆訂位避坑全攻略】居酒屋「お通し小菜座位費」潛規則、一人一杯飲料低消、舊食券機拒收新版日鈔與 Tabelog 放鳥扣款新規全實測！',
+    author: '黑白飛特派團隊',
+    readTime: '12 分鐘',
+    image: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本餐廳點餐訂位避坑攻略お通し小菜費一人一杯低消新版日幣食券機Tabelog取消罰金',
+    badge: '2026餐飲避雷',
+    excerpt: '去日本吃美食，最怕開開心心排隊一小時，最後卻因為不懂當地規矩鬧得不愉快！90% 台灣與香港旅客都遇過這四大日本用餐地雷：居酒屋莫名送上沒點的小菜（お通し）結帳每人多收 ¥500～¥800、兩個人共吃一碗拉麵或只點一杯飲料被店員當場拒絕（One Drink 制）、拿 2024 年新版日幣紙鈔投拉麵食券機一直被吐出來、以及網路訂位臨時取消被信用卡直接扣款 100% 套餐費！本篇實測整理日本餐廳隱藏消費與訂位生存指南！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-orange-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            2026 美食防踩雷
+          </div>
+          <h3 className="font-bold text-lg text-orange-950 mb-2 flex items-center gap-2">
+            <Utensils className="w-5 h-5 text-orange-700" /> 結帳為什麼莫名多出一千多日圓？日本餐廳 3 大必知潛規則！
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            日本餐飲文化講究職人精神與座位週轉率，有許多在台灣、香港餐廳不會遇到的「不成文規矩」。了解背後的邏輯，就不會在現場誤會店員多算錢，也不會不小心踩到店家的地雷！
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🥢 <strong>お通し不是免費招待</strong>：居酒屋一入座端上的小菜是「強制座位費」，每人約 ¥350～¥800！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🍺 <strong>一人一杯／一人一碗</strong>：多數居酒屋規定每人必點一杯飲料，拉麵名店嚴禁兩人分食一碗麵！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              💴 <strong>新鈔在老店食券機卡關</strong>：不少拉麵店與投幣機仍未升級，務必隨身帶「舊版紙鈔與 ¥1,000 小鈔」！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: お通し小菜費 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Receipt className="w-6 h-6 text-amber-600" /> 1. 沒點的小菜為何要算錢？居酒屋「お通し / 突き出し」潛規則真相
+        </h3>
+        <div className="sketch-border p-5 bg-white border-2 border-black mb-8 space-y-3 text-sm text-gray-800">
+          <p>
+            走進東京新宿、大阪道頓堀或福岡屋台的居酒屋，剛坐下來還沒開始點菜，店員就會先在每個人面前放一小碟毛豆、涼拌菜或生高麗菜。許多遊客以為是「免費開胃菜」，結帳看到帳單多出 <strong>¥1,000～¥1,600（2人）</strong> 才嚇一跳！
+          </p>
+          <div className="bg-amber-50 p-4 sketch-border border border-black space-y-2 text-xs leading-relaxed">
+            <p>💡 <strong>這到底是什麼費用？</strong><br/>
+              關東稱為「<strong>お通し（Otoshi）</strong>」、關西稱為「<strong>突き出し（Tsukidashi）</strong>」，本質上就是日本居酒屋的<strong>「人頭座位費（Table Charge）」</strong>！在等待現烤串燒或熱炒上桌前讓你墊胃，<strong>幾乎所有傳統居酒屋都是強制收取、不能退掉的</strong>（就算你一口都沒吃也要付）。
+            </p>
+            <p>✅ <strong>不想被收座位費怎麼辦？</strong><br/>
+              部分平價連鎖店（例如「鳥貴族」全品均一價不收小菜費）或家庭餐廳（Saizeriya、Denny's）不收此費用；若不想花這筆錢，入座前可觀察門口菜單是否標註「<strong>お通しなし（無小菜費）</strong>」或「<strong>ノーチャージ（No Charge）</strong>」。
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 2: 一人一杯與禁止共食 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <AlertTriangle className="w-6 h-6 text-rose-600" /> 2. 兩個人吃一碗拉麵竟被請出去？「一人一份低消」與飲料規則
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          台灣與香港朋友習慣「點幾樣菜大家分著吃，順便少點幾碗保留戰力逛夜市」，但在日本餐廳這樣做非常容易被店員當場糾正：
+        </p>
+
+        <div className="grid md:grid-cols-2 gap-4 mb-8 text-xs">
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-2">🍜 拉麵店・牛丼・定食店：嚴禁共食一碗</h4>
+            <p className="text-gray-700 leading-relaxed">
+              日本拉麵店座位極少（常只有吧台 8～12 席），靠高翻桌率維生。幾乎 100% 名店都明文規定<strong>「お一人様一杯（每人至少點一碗麵）」</strong>！帶小朋友或食量小的旅伴，若想兩個人共吃一碗麵、多佔一個座位，店家有權拒絕入座。
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-2">🍻 居酒屋・燒肉・咖啡廳：One Drink 制</h4>
+            <p className="text-gray-700 leading-relaxed">
+              這類餐廳利潤主要來自酒水飲料！點餐時通常強制<strong>「每人必點一杯飲料（ワンドリンク制）」</strong>，不喝酒可點烏龍茶、可樂或無酒精氣泡飲（不能只喝免費冰水）。部分咖啡廳也規定每人必點一杯飲品，不可只點一份鬆餅分食。
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 3: 新版日幣紙鈔與只收現金陷阱 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Coins className="w-6 h-6 text-yellow-600" /> 3. 刷卡不通＋新鈔被吐出來！老店食券機與「現金のみ」實測對策
+        </h3>
+        <div className="sketch-border p-5 bg-neutral-50 border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            💴 <strong>2024 年新版日幣紙鈔（澀澤榮一 1 萬 / 津田梅子 5 千 / 北里柴三郎 1 千）的隱形困擾</strong>：<br/>
+            雖然日本大型百貨、超商與連鎖店都已支援新鈔，但<strong>許多巷弄人氣拉麵店、投幣式食券機（券売機）、鄉下公車零錢兌換機與神社投幣機仍未花大錢更換讀鈔模組</strong>！把剛從銀行換來的新鈔塞進去，機器會一直退鈔出來！
+          </p>
+          <p>
+            💳 <strong>「現金のみ（僅收現金）」名店極多</strong>：<br/>
+            排了一小時的百年鰻魚飯、京都抹茶老鋪、築地/黑門市場攤販或獨立小食堂，<strong>超過半數不收信用卡、也不支援 Apple Pay / PayPay</strong>！
+          </p>
+          <div className="bg-white p-3 sketch-border border border-black font-mono text-indigo-900">
+            ✅ <strong>特派員保命解法</strong>：<br/>
+            1. 如果食券機退新鈔，直接客氣拿給店員說「すみません、新札（しんさつ）です」請店員幫你換舊鈔或直接現場結帳！<br/>
+            2. 每天身上務必隨時保留至少 <strong>¥5,000～¥10,000 現金與數張 ¥1,000 小鈔</strong>，免得吃完飯才發現不能刷卡超尷尬！
+          </div>
+        </div>
+
+        {/* 區塊 4: Tabelog 與訂位放鳥罰款 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <ShieldAlert className="w-6 h-6 text-red-600" /> 4. Tabelog / 餐廳訂位「No Show 放鳥罰款」與外國人預付新規
+        </h3>
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-base text-gray-900">1. 訂位綁定信用卡已成常態，當天取消最高扣 100% 套餐費！</strong>
+            <p className="text-xs text-gray-700 mt-1 leading-relaxed">
+              因過去外國旅客「一次訂 3 家最後只去 1 家」的放鳥 (No Show) 事件頻傳，現在透過 Tabelog、OMAKASE、TableCheck 或 Gurunavi 預約熱門和牛燒肉、壽司或螃蟹料理時，<strong>多數強制綁定信用卡擔保</strong>。若前一天或當天才臨時取消或無故未到，系統會直接從信用卡扣除每人數千至數萬日圓的取消費用！
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-base text-gray-900">2. 「稅込 (含稅)」vs「稅別 (未稅)」與「深夜服務費 10%」</strong>
+            <p className="text-xs text-gray-700 mt-1 leading-relaxed">
+              日本法規雖要求標示含稅總額（税込），但部分居酒屋或高級餐廳菜單仍會另外在角落寫上「サービス料 10%（服務費）」或「深夜料金 10%（晚上 22:00 後入店加收）」。看到帳單多出 10% 不用驚慌，這是日本餐飲業合法的夜間加成！
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 5: 實戰急救日文小抄 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-emerald-600" /> 5. 存進手機！日本餐廳點餐結帳 4 句超好用日文小抄
+        </h3>
+        <div className="sketch-border p-5 bg-emerald-50/50 border-2 border-black mb-8 space-y-2 text-xs font-mono text-gray-800">
+          <p>📌 <strong>進門先問有位子嗎（2人）</strong>：「二人（ふたり）ですが、大丈夫ですか？」</p>
+          <p>📌 <strong>詢問可以刷卡嗎</strong>：「カードは使えますか？」(Ka-do wa tsukaemasu ka?)</p>
+          <p>📌 <strong>食券機新鈔刷不過請店員換</strong>：「すみません、両替（りょうがえ）できますか？」</p>
+          <p>📌 <strong>確認是否需一人點一杯飲料</strong>：「ワンドリンク制ですか？」(One drink sei desu ka?)</p>
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'japan-hotel-booking-traps-semi-double-city-tax-2026',
     category: '必讀攻略',
     title: '【2026-2027 日本訂房避坑全攻略】Semi-Double 床型慘案、按人頭計價加錢規則、東京/京都/北海道「住宿稅」現場加收清單與連鎖商旅 (APA/東橫INN/Dormy Inn) 挑選實測！',
