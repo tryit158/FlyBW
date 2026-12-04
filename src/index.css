@@ -26,6 +26,10 @@
   }
 }
 
+html, body {
+  @apply overflow-x-hidden;
+}
+
 body {
   @apply bg-notebook text-gray-900 font-sans;
 }
