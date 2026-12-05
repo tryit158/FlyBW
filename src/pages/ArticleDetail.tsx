@@ -1,8 +1,9 @@
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Helmet } from 'react-helmet-async';
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
 import { articlesData, AffiliateFooter } from '../data/articles';
+import dailyPrices from '../data/dailyPrices.json';
 import { 
   Sparkles, 
   Copy, 
@@ -11,8 +12,17 @@ import {
   Share2, 
   Calendar, 
   AlertCircle,
-  HelpCircle
+  HelpCircle,
+  Plane,
+  ArrowRight,
+  BookOpen
 } from 'lucide-react';
+
+const TOPIC_KEYWORDS = [
+  '韓國', '首爾', '釜山', '日本', '東京', '大阪', '京都',
+  '北海道', '沖繩', '福岡', '九州', '名古屋', '行李',
+  '退稅', '網卡', 'eSIM', '刷卡', '訂房', '餐廳', '跨年', '廉航'
+];
 
 export default function ArticleDetail() {
   const { id } = useParams<{ id: string }>();
@@ -34,6 +44,47 @@ export default function ArticleDetail() {
     setCopiedFormat(format);
     setTimeout(() => setCopiedFormat(null), 2500);
   };
+
+  // 依據文章主題挑選最相關的 2 條即時機票甜甜價
+  const relevantDeals = useMemo(() => {
+    const text = `${article.id} ${cleanTitle}`;
+    const isKorea = /韓國|首爾|釜山|korea|seoul|busan|olive|wowpass/i.test(text);
+    const isKansai = /大阪|京都|關西|環球|osaka|kyoto|kansai|usj/i.test(text);
+    const isJapan = /日本|東京|北海道|沖繩|福岡|名古屋|九州|japan|tokyo|hokkaido|okinawa/i.test(text);
+
+    const findCity = (city: string) => dailyPrices.destinations.find(d => d.city === city);
+
+    if (isKorea) {
+      return [findCity('首爾'), findCity('釜山')].filter(Boolean);
+    }
+    if (isKansai) {
+      return [findCity('大阪'), findCity('東京')].filter(Boolean);
+    }
+    if (isJapan) {
+      return [findCity('東京'), findCity('大阪')].filter(Boolean);
+    }
+    return [findCity('東京'), findCity('釜山')].filter(Boolean);
+  }, [article.id, cleanTitle]);
+
+  // 依據關鍵字與分類挑選最相關的 3 篇延伸閱讀
+  const relatedArticles = useMemo(() => {
+    const currentText = `${article.id} ${cleanTitle}`;
+    const matchedKeywords = TOPIC_KEYWORDS.filter(kw => currentText.includes(kw));
+
+    return articlesData
+      .filter(a => a.id !== article.id)
+      .map(a => {
+        const targetText = `${a.id} ${a.title}`;
+        let score = a.category === article.category ? 2 : 0;
+        for (const kw of matchedKeywords) {
+          if (targetText.includes(kw)) score += 3;
+        }
+        return { article: a, score };
+      })
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 3)
+      .map(item => item.article);
+  }, [article.id, article.category, cleanTitle]);
 
   // 生成好讀分享短文
   const shareText = `✈️ 推薦這篇實用自由行攻略：【${cleanTitle}】\n\n💡 精華重點：${article.excerpt.slice(0, 110)}...\n\n👉 完整圖解實測好讀版：\n${url}\n（分享自 黑白飛 Fly B&W）`;
@@ -229,8 +280,71 @@ export default function ArticleDetail() {
           {article.content}
         </div>
 
+        {/* 即時含稅甜甜價機票小卡 + AI 行程規劃入口 */}
+        <section
+          aria-label="即時機票優惠與行程規劃"
+          className="mt-12 p-5 md:p-6 sketch-border bg-white border-2 border-black shadow-[4px_4px_0px_0px_#000] space-y-4"
+        >
+          <div className="flex items-center justify-between flex-wrap gap-2 border-b-2 border-dashed border-gray-200 pb-3">
+            <div className="flex items-center gap-2">
+              <Plane className="w-5 h-5 text-black" />
+              <h3 className="font-black text-base md:text-lg text-gray-900">
+                今日即時含稅甜甜價（實測可開票）
+              </h3>
+            </div>
+            <span className="text-[11px] font-bold bg-emerald-100 text-emerald-900 px-2.5 py-0.5 sketch-border">
+              基準日：{dailyPrices.lastUpdated}
+            </span>
+          </div>
+
+          <div className="grid sm:grid-cols-2 gap-3">
+            {relevantDeals.map((deal) => deal && (
+              <a
+                key={deal.city}
+                href={deal.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="sketch-border p-3.5 bg-amber-50/40 hover:bg-amber-100/70 transition-colors flex items-center justify-between gap-3 group"
+              >
+                <div>
+                  <div className="flex items-center gap-2">
+                    <span className="font-black text-base text-gray-900">台北 ⇄ {deal.city}</span>
+                    <span className="text-[10px] font-bold bg-black text-white px-1.5 py-0.5 sketch-border">
+                      {deal.status}
+                    </span>
+                  </div>
+                  <div className="text-xs text-gray-600 mt-0.5">來回全額含稅最低起</div>
+                </div>
+                <div className="text-right shrink-0">
+                  <div className="font-black text-lg font-mono text-gray-900">
+                    NT$ {deal.price.toLocaleString()}
+                  </div>
+                  <span className="text-xs font-bold inline-flex items-center gap-1 underline decoration-wavy underline-offset-4 group-hover:text-indigo-700">
+                    立即查低價 <ArrowRight className="w-3 h-3" />
+                  </span>
+                </div>
+              </a>
+            ))}
+          </div>
+
+          <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-xs">
+            <Link
+              to="/#observatory"
+              className="font-bold text-gray-700 hover:text-black underline underline-offset-4"
+            >
+              📊 查看全站 4 大航線即時觀測儀 →
+            </Link>
+            <Link
+              to="/itinerary-planner"
+              className="inline-flex items-center gap-1.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-950 font-black px-3 py-1.5 sketch-border border border-black transition-colors"
+            >
+              <Sparkles className="w-3.5 h-3.5 text-indigo-600" /> 30 秒 AI 免費排日韓行程 →
+            </Link>
+          </div>
+        </section>
+
         {/* 行前守護清單 */}
-        <div className="mt-12 pt-8 border-t-2 border-black border-dashed">
+        <div className="mt-10 pt-8 border-t-2 border-black border-dashed">
           <AffiliateFooter />
         </div>
 
@@ -278,7 +392,57 @@ export default function ArticleDetail() {
           </button>
         </section>
 
-        <footer className="mt-12 pt-6 border-t-2 border-black border-dashed flex justify-between items-center flex-wrap gap-4">
+        {/* 延伸閱讀：相關攻略推薦 */}
+        {relatedArticles.length > 0 && (
+          <section aria-label="相關攻略推薦" className="mt-10 pt-8 border-t-2 border-black border-dashed space-y-4">
+            <div className="flex items-center justify-between">
+              <h3 className="text-lg md:text-xl font-black flex items-center gap-2 text-gray-900">
+                <BookOpen className="w-5 h-5 text-indigo-600" /> 旅伴都在看：相關避坑推薦
+              </h3>
+              <Link to="/articles" className="text-xs font-bold underline underline-offset-4 hover:text-indigo-700">
+                看全部 {articlesData.length} 篇 →
+              </Link>
+            </div>
+            <div className="grid md:grid-cols-3 gap-4">
+              {relatedArticles.map((rel) => {
+                const relTitle = rel.title.replace(/<[^>]+>/g, '');
+                return (
+                  <Link
+                    key={rel.id}
+                    to={`/articles/${rel.id}`}
+                    className="sketch-border bg-white hover:bg-gray-50 transition-colors overflow-hidden flex flex-col group"
+                  >
+                    <div className="aspect-video w-full overflow-hidden border-b-2 border-black bg-gray-100">
+                      <img
+                        src={rel.image}
+                        alt={rel.imageAlt}
+                        loading="lazy"
+                        referrerPolicy="no-referrer"
+                        className="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-300"
+                      />
+                    </div>
+                    <div className="p-3.5 flex flex-col flex-grow justify-between gap-2">
+                      <div>
+                        <div className="flex items-center justify-between gap-2 mb-1.5 text-[11px] font-bold text-gray-500">
+                          <span className="bg-gray-100 text-black px-2 py-0.5 sketch-border">{rel.category}</span>
+                          <span>{rel.readTime}</span>
+                        </div>
+                        <h4 className="font-bold text-sm leading-snug text-gray-900 line-clamp-2 group-hover:underline">
+                          {relTitle}
+                        </h4>
+                      </div>
+                      <span className="text-xs font-black text-indigo-700 inline-flex items-center gap-1">
+                        閱讀攻略 <ArrowRight className="w-3 h-3" />
+                      </span>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
+        <footer className="mt-10 pt-6 border-t-2 border-black border-dashed flex justify-between items-center flex-wrap gap-4">
           <Link 
             to="/articles" 
             className="sketch-border bg-black text-white px-5 py-2.5 font-bold text-sm hover:bg-gray-800 transition-colors flex items-center gap-2"
