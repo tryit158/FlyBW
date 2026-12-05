@@ -47,6 +47,176 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'korea-seoul-busan-dining-taxi-winter-traps-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 韓國首爾・釜山避坑全攻略】餐廳「一人不接待／烤肉最少點2份」潛規則、明洞弘大防黑車叫車術、220V 雙圓孔轉接頭與零下手機防關機實測！',
+    author: '黑白飛特派團隊',
+    readTime: '12 分鐘',
+    image: 'https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027韓國首爾釜山自由行避坑攻略餐廳一人不接待KakaoT叫車防黑車220V轉接頭零下手機防關機',
+    badge: '2026韓國必讀',
+    excerpt: '去韓國首爾、釜山吃烤肉、逛弘大明洞，千萬不要拿著台灣或日本的旅遊習慣直接衝！90% 第一次飛韓國的新手都曾踩過這四大陷阱：走進烤肉店或一隻雞卻被告知「一人不接待」或「最少須點 2 份起跳」、深夜在弘大路邊攔計程車被司機拒絕或亂喊價、忘記韓國是 220V「豬鼻子雙圓孔插座」導致電器插不進去、以及零下寒風中 iPhone 電量剩 40% 直接秒關機！本篇完整整理 2026 韓國獨旅/雙人用餐解方、Uber/Kakao T 安全叫車、Olive Young 現場免稅門檻與冬季保命裝備！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-blue-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            2026 韓國防踩雷指南
+          </div>
+          <h3 className="font-bold text-lg text-blue-950 mb-2 flex items-center gap-2">
+            <Sparkles className="w-5 h-5 text-blue-700" /> 首爾・釜山自由行出發前必看！台港旅客最常踩的 3 大韓國潛規則
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            韓國物價親民、機票含稅常只要台幣 4 千～6 千元，是週末快閃首選！但韓國的餐飲文化、計程車生態與電力規格都跟日本截然不同，出發前先把這 3 件事記起來，保證整趟旅程順暢不踩雷：
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🥩 <strong>烤肉/鍋物最少點 2 份</strong>：多數傳統餐廳拒絕「1 人用餐」，獨旅請鎖定「혼밥（獨食）專門店」或一人鍋！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🚕 <strong>拒絕路邊喊價黑車</strong>：在明洞/弘大請用 <strong>Uber (UT) 或 Kakao T</strong> 叫車，別搭黑色模範計程車（貴兩倍）！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🔌 <strong>220V 雙圓孔＋低溫防關機</strong>：台灣扁平插頭完全插不進去！冬天出門手機跟行動電源務必貼身保暖！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: 一人不接待與低消潛規則 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Utensils className="w-6 h-6 text-rose-600" /> 1. 餐廳「一人不接待（혼밥拒絕）」？韓國烤肉、部隊鍋與一隻雞點餐真相
+        </h3>
+        <div className="sketch-border p-5 bg-white border-2 border-black mb-8 space-y-3 text-sm text-gray-800">
+          <p>
+            韓國文化講究「大家一起圍桌共食」，因此<strong>許多烤肉店、陳玉華一隻雞、馬鈴薯排骨湯、部隊鍋都有「2 인분 이상（需點 2 人份以上）」的鐵則</strong>！就算一個人願意花兩份錢，部分熱門排隊店在尖峰時段仍會拒絕單人佔用四人桌。
+          </p>
+          <div className="bg-rose-50/70 p-4 sketch-border border border-black space-y-2 text-xs leading-relaxed">
+            <p>✅ <strong>獨旅／小食量旅人的 3 大完美解法</strong>：</p>
+            <ul className="list-disc pl-5 space-y-1 text-gray-700">
+              <li><strong>關鍵字搜尋「혼밥（獨食）」</strong>：在 Naver Map 搜尋「餐廳名 + 혼밥」，或在弘大/新村/江南挑選專門的一人烤肉（如「獨享烤肉 싸움의고수」）、雪濃湯、豬肉湯飯、血腸湯飯與飯捲天國，一個人吃超自在！</li>
+              <li><strong>避開 18:30～20:30 晚餐大尖峰</strong>：若真的很想一個人吃兩份烤肉，選在下午 14:30～16:30 冷門離峰時段入店，老闆通常會點頭放行！</li>
+              <li><strong>外送回飯店享用</strong>：透過「Creatrip」或飯店櫃台代訂橋村炸雞（BHC / Kyochon），一人在飯店配啤酒追劇最爽！</li>
+            </ul>
+          </div>
+        </div>
+
+        {/* 區塊 2: 計程車防坑與叫車 App */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Car className="w-6 h-6 text-amber-600" /> 2. 明洞・弘大深夜叫車防坑術：別被「路邊喊價黑車」跟「模範計程車」宰割！
+        </h3>
+        <div className="grid md:grid-cols-2 gap-4 mb-8 text-xs">
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-2">❌ 千萬別碰的兩種計程車</h4>
+            <p className="text-gray-700 leading-relaxed space-y-1.5">
+              1. <strong>深夜路邊不跳表喊價車</strong>：在明洞、東大門或弘大夜店街外排班的車，常直接對外國人開價 ₩30,000～₩50,000（原本跳表只要 ₩8,000）！<br/>
+              2. <strong>黑色「模範計程車（모범택시）」</strong>：車身全黑掛黃色頂燈，起跳價是一般橘/銀色計程車的 <strong>1.5～2 倍</strong>，搭 15 分鐘就破台幣五六百元！
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-emerald-50/50 border-2 border-black">
+            <h4 className="font-bold text-sm text-emerald-950 mb-2">✅ 最安全省錢的叫車 App</h4>
+            <p className="text-gray-700 leading-relaxed">
+              • <strong>Uber（韓國版 UT）</strong>：不需韓國手機號碼！直接用台灣/香港原本的 Uber 帳號與信用卡綁定扣款，中文介面、上車前顯示預估車資，<strong>完全杜絕繞路與語言溝通問題</strong>！<br/>
+              • <strong>Kakao T</strong>：韓國國民叫車軟體，車量最多，選擇「Pay to Driver（現場付款）」即可免綁韓國卡，下車刷 WOWPASS / T-money 或現金！
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 3: 電壓轉接頭與零下防關機 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Zap className="w-6 h-6 text-indigo-600" /> 3. 220V「豬鼻子雙圓孔」轉接頭陷阱 ＆ 冬天零下手機電量 40% 秒關機！
+        </h3>
+        <div className="sketch-border p-5 bg-amber-50 border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            🔌 <strong>台灣扁頭插頭完全不能用！韓國是「220V 雙圓孔（Type C / Type F 豬鼻子）」</strong>：<br/>
+            很多人以為日韓一樣，結果到首爾飯店才發現牆壁插座是凹進去的圓洞！雖然台灣手機充電器本身支援 100-240V 國際電壓，但<strong>一定要帶「圓柱直徑 4.8mm 的歐規/韓規雙圓孔轉接頭」</strong>（若帶只支援 110V 的吹風機或離子夾直接插上去會當場燒毀冒煙！）。
+          </p>
+          <p>
+            🥶 <strong>冬季首爾 -5°C ～ -12°C 手機電池保護機制</strong>：<br/>
+            冬天的首爾體感極寒，把 iPhone 拿在手上邊走邊查 Naver Map，鋰電池在低溫下電壓驟降，<strong>常常電量還有 35%～45% 就突然黑屏關機</strong>！一旦關機，電子登機證、WOWPASS App 與叫車軟體全不能用！<br/>
+            👉 <strong>保命對策</strong>：手機不滑時放進有暖暖包的大衣內袋（別直接貼著暖暖包，隔一層布即可），並隨身攜帶 10,000mAh 行動電源！
+          </p>
+        </div>
+
+        {/* 區塊 4: Olive Young 與韓國現場退稅門檻 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Receipt className="w-6 h-6 text-emerald-600" /> 4. Olive Young / 樂天超市買完直接免稅！2026 韓國退稅懶人門檻
+        </h3>
+        <div className="sketch-border p-4 bg-white border-2 border-black mb-8 overflow-x-auto">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-black bg-gray-100">
+                <th className="p-3 border-r-2 border-black font-black">退稅方式</th>
+                <th className="p-3 border-r-2 border-black font-black">最低消費門檻</th>
+                <th className="p-3 border-r-2 border-black font-black">單筆 / 總額上限</th>
+                <th className="p-3 font-black">實戰操作要點</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y-2 divide-black text-xs">
+              <tr className="bg-emerald-50/40">
+                <td className="p-3 border-r-2 border-black font-bold text-emerald-900">
+                  現場立即免稅<br/>
+                  <span className="font-normal text-emerald-700">（Immediate Tax Refund）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">單筆滿 ₩15,000</td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  單筆最高 ₩1,000,000<br/>
+                  單趟總計 ₩5,000,000
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  <strong>Olive Young、CU、GS25、大型樂天超市適用！</strong>結帳時直接出示<strong>「護照正本」</strong>，櫃台立刻扣除稅額結帳，<strong>去機場完全不用再排隊退稅</strong>！
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-blue-900">
+                  市區退稅機 / 機場退稅
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">單筆滿 ₩15,000</td>
+                <td className="p-3 border-r-2 border-black font-mono">依消費額級距退稅</td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  若購買百貨精品、服飾或超過單筆百萬韓元限額，請向店員索取「Tax Free 退稅單」，並於仁川/金海機場過海關前至退稅機掃描護照與單據。
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        {/* 區塊 5: 行前清單 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-indigo-600" /> 5. 特派員總結：2026 韓國行前 3 大神器
+        </h3>
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Smartphone className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">1. Naver Map ＋ 韓國原生 SKT/KT 吃到飽 eSIM</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                Google Maps 在韓國沒有步行與開車導航，出發前務必先裝好 Naver Map（支援繁體中文）與韓國原生高速網卡，地鐵轉乘與叫車才不會卡死。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <CreditCard className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">2. WOWPASS ＋ T-money 交通卡 ＋ 少許韓元現金</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                95% 韓國商店可直接刷海外信用卡或 WOWPASS，但廣藏市場攤販、路邊魚板攤與 T-money 儲值仍需準備少量韓元紙鈔。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Luggage className="w-5 h-5 text-purple-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">3. 隨身行李秤（防 Olive Young 與零食買爆超重）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                首爾釜山廉航來回只要 4～6 千元，但現場托運行李超重費動輒上千元！行前帶上迷你行李秤，回程打包超安心。
+              </p>
+            </div>
+          </div>
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'japan-restaurant-dining-traps-otoshi-booking-2026',
     category: '必讀攻略',
     title: '【2026-2027 日本餐廳點餐＆訂位避坑全攻略】居酒屋「お通し小菜座位費」潛規則、一人一杯飲料低消、舊食券機拒收新版日鈔與 Tabelog 放鳥扣款新規全實測！',
