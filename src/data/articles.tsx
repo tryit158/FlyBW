@@ -47,6 +47,182 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-sakura-2027-forecast-flight-booking-guide',
+    category: '必讀攻略',
+    title: '【2027 日本賞櫻早鳥全攻略】2 月河津櫻 vs 3～4 月東京/京都/大阪/福岡滿開預測、避開清明連假貴3倍搶票公式、賞櫻野餐地雷與清晨零人潮名所時間表！',
+    author: '黑白飛特派團隊',
+    readTime: '13 分鐘',
+    image: 'https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2027日本賞櫻自由行東京京都大阪福岡櫻花預測河津櫻早鳥機票避坑攻略',
+    badge: '2027賞櫻搶票',
+    excerpt: '想在 2027 年春天去日本看滿開櫻花，現在 12 月正是鎖定早鳥甜甜價的最後黃金窗口！但 90% 賞櫻新手常踩三大地雷：傻傻等到清明連假才飛結果機票貴 2～3 倍還只看到長滿綠葉的「葉櫻」、不知道 2 月底就能搭車去伊豆看爆開粉紅「河津櫻」且機票只要淡季一半價、以及晚上賞夜櫻穿太少凍到發抖！本篇整理 2027 日本五大賞櫻區花期參考、錯峰省萬元搶票時間表、夜櫻防寒與上野/目黑川/嵐山避開人潮拍攝時段！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-pink-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            2027 早鳥搶票窗口
+          </div>
+          <h3 className="font-bold text-lg text-pink-950 mb-2 flex items-center gap-2">
+            <Sparkles className="w-5 h-5 text-pink-700" /> 為什麼 12 月就要開始看 2027 日本賞櫻機票？3 大省錢關鍵
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            每年 3 月下旬至 4 月初是日本旅遊最狂熱的旺季，只要等到 1 月底櫻花預測正式公布後才下手，廉航來回含稅票價往往瞬間飆破 NT$ 16,000～22,000，連市區商旅房價都會翻倍！想用「NT$ 6,000～9,000」漂亮價格追櫻，一定要趁現在先抓準這 3 個秘密：
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🌸 <strong>3 月下旬已滿開</strong>：近年暖冬效應，東京/福岡常在 <strong>3/20～3/30</strong> 滿開，別死守 4 月清明連假！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🚄 <strong>2 月搶先看河津櫻</strong>：2 月中～3 月初機票還在淡季低點，從東京出發 2.5 小時就能看滿山粉紅早櫻！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🏨 <strong>先訂可免費取消飯店</strong>：看到心儀區間先用「免費取消」鎖住東橫 INN / 連鎖飯店，再等促銷機票！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: 2027 各區花期對照表 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CalendarDays className="w-6 h-6 text-pink-600" /> 1. 2027 日本各區賞櫻黃金週期參考表（早櫻 / 染井吉野櫻 / 晚櫻）
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          日本櫻花從「開花」到「滿開」約 5～7 天，滿開後約可維持 7 天（若遇春雨會提早吹雪）。依據歷年氣象趨勢與花種特性，幫大家整理出<strong>最穩妥的訂票日期區間</strong>：
+        </p>
+
+        <div className="sketch-border p-4 bg-white border-2 border-black mb-8 overflow-x-auto">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-black bg-gray-100">
+                <th className="p-3 border-r-2 border-black font-black">賞櫻地區 / 品種</th>
+                <th className="p-3 border-r-2 border-black font-black">歷年滿開黃金週</th>
+                <th className="p-3 border-r-2 border-black font-black">機票價格帶</th>
+                <th className="p-3 font-black">必去代表名所與特派員建議</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y-2 divide-black text-xs">
+              <tr className="bg-pink-50/40">
+                <td className="p-3 border-r-2 border-black font-bold text-pink-900">
+                  伊豆・河津櫻<br/>
+                  <span className="font-normal text-pink-700">（早春粉紅濃櫻）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">2 月中旬 ～ 3 月初</td>
+                <td className="p-3 border-r-2 border-black font-bold text-emerald-700">💚 淡季甜甜價<br/>(省 50% 以上！)</td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  <strong>CP 值最高首選！</strong>花期長達一個月、顏色極粉嫩。從東京站搭「踊子號」直達約 2.5 小時，還可順遊熱海梅園與伊豆溫泉。
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-gray-900">
+                  東京 / 福岡（九州）
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">3 月 23 日 ～ 4 月 2 日</td>
+                <td className="p-3 border-r-2 border-black font-bold text-amber-700">⚠️ 3 月底較甜<br/>4 月連假翻倍</td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  東京推薦<strong>千鳥之淵、目黑川、新宿御苑</strong>；福岡推薦<strong>舞鶴公園、西公園</strong>。強烈建議 3/23～3/31 出發避開清明連假！
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-gray-900">
+                  大阪 / 京都（關西）
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">3 月 28 日 ～ 4 月 6 日</td>
+                <td className="p-3 border-r-2 border-black font-bold text-red-700">🔥 旺季高價區<br/>(務必早鳥鎖票)</td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  京都推薦<strong>哲學之道、背割堤、鴨川、嵐山</strong>；大阪推薦<strong>大阪城公園、造幣局（4月中晚櫻）</strong>。
+                </td>
+              </tr>
+              <tr className="bg-sky-50/40">
+                <td className="p-3 border-r-2 border-black font-bold text-sky-900">
+                  東北 / 北海道（晚櫻）
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">4 月中旬 ～ 5 月初</td>
+                <td className="p-3 border-r-2 border-black font-bold text-emerald-700">💚 避開清明人潮</td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  錯過 3 月末沒關係！<strong>弘前公園（青森）、角館（秋田）、五稜郭（函館）</strong>在 4 月下旬接力滿開，且北海道還能賞到壯觀櫻吹雪！
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        {/* 區塊 2: 避開貴 3 倍機票的搶票心法 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Plane className="w-6 h-6 text-indigo-600" /> 2. 不想買貴 3 倍！2027 春季賞櫻機票 3 大聰明買法
+        </h3>
+        <div className="sketch-border p-5 bg-amber-50 border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            💸 <strong>解法 1：鎖定「3/20～3/29 週二去、週一或週二回」避開連假</strong><br/>
+            台灣清明與兒童節連假（4/2～4/5）是全年最恐怖的票價黑洞！只要把出發日提前到 <strong>3 月第 4 週平日</strong>，不僅正好搭上東京、福岡、京都最美開花～滿開期，機票含稅常常比連假便宜 NT$ 6,000～10,000！
+          </p>
+          <p>
+            💸 <strong>解法 2：改買「鄰近機場不同點進出」或飛名古屋 / 福岡</strong><br/>
+            當東京、關西機場票價飆高時，飛<strong>名古屋（中部國際機場）</strong>賞名城櫻花、或買<strong>福岡進＋廣島/大阪出</strong>，機票常有意想不到的甜甜價，還能一次解鎖不同城市！
+          </p>
+          <p>
+            💸 <strong>解法 3：善用「早鳥飯店免費取消」先卡位</strong><br/>
+            賞櫻季的「房價漲幅比機票更誇張」！建議現在就可以先在訂房網鎖定 2 個候選週期的「<strong>可免費取消房型</strong>」，等廉航冬季大促或甜甜價出現一併買機票，再把沒用到的飯店免費退掉（但務必設行事曆提醒退房截止日！）。
+          </p>
+        </div>
+
+        {/* 區塊 3: 清晨無人潮時段與野餐避坑 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Clock className="w-6 h-6 text-purple-600" /> 3. 告別萬人頭海！賞櫻名所「清晨包場時間表」與夜櫻 3 大地雷
+        </h3>
+        <div className="grid md:grid-cols-2 gap-4 mb-8 text-xs">
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-2">📸 清晨 06:30～08:00 才是真正仙境！</h4>
+            <p className="text-gray-700 leading-relaxed">
+              目黑川、上野公園、京都哲學之道在上午 10:00 後就會擠滿旅行團與野餐人潮，拍照背景全是路人。<strong>只要早起在 07:00 前抵達</strong>，晨光斜射在粉白花瓣上超夢幻，且幾乎只有晨跑的日本居民，隨手拍都是電影畫面！
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-2">🌙 賞夜櫻與草地野餐 3 大防踩雷提醒</h4>
+            <p className="text-gray-700 leading-relaxed">
+              1. <strong>防寒必備</strong>：3 月底東京/京都晚上常降到 6°C～9°C，看夜櫻記得穿防風外套＋帶暖暖包！<br/>
+              2. <strong>嚴禁扯折樹枝＆踩草根</strong>：日本公園巡邏員會嚴格制止拉櫻花樹枝拍照或踩踏樹根。<br/>
+              3. <strong>自備垃圾袋</strong>：賞櫻季垃圾桶常爆滿，請將食物包裝自行帶回飯店或超商丟棄。
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 4: 行前總結 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-emerald-600" /> 4. 2027 賞櫻出發前 3 大必備裝備
+        </h3>
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Smartphone className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">1. 高速雙網 eSIM ＋ 即時開花情報 App（「桜のきもち」）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                賞櫻最需要每天早上看最新「滿開實況」機動調整景點！搭配不斷線吃到飽 eSIM，隨時查地圖改行程不卡頓。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Umbrella className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">2. 輕便摺疊晴雨傘 ＆ 旅遊不便險</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                俗稱「催花雨」的春雨說下就下，且春季氣流較不穩偶有側風誤點，隨身攜帶摺疊傘並投保不便險最安心。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Luggage className="w-5 h-5 text-purple-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">3. 隨身行李秤（防櫻花限定商品買到超重）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                每年春天星巴克櫻花杯、限定甜點與春裝超好買！帶著行李秤精準控重，避免回程廉航被罰超重費。
+              </p>
+            </div>
+          </div>
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'korea-seoul-busan-dining-taxi-winter-traps-2026',
     category: '必讀攻略',
     title: '【2026-2027 韓國首爾・釜山避坑全攻略】餐廳「一人不接待／烤肉最少點2份」潛規則、明洞弘大防黑車叫車術、220V 雙圓孔轉接頭與零下手機防關機實測！',
