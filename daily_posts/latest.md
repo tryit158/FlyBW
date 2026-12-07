@@ -1,7 +1,7 @@
-# 黑白飛每日自動推廣文案 (2026-12-06)
+# 黑白飛每日自動推廣文案 (2026-12-07)
 
-> 生成時間：2026/12/6 上午11:11:28
-> 本日精選文章：[【2026 韓國自由行必備 App 懶人包】Google Maps 在首爾大迷航？Naver Map 中文導航、Kakao T 叫車與 WOWPASS 換匯刷卡實測手繪指南](https://flybw.qzz.io/articles/korea-travel-apps-guide-2026)
+> 生成時間：2026/12/7 上午10:48:45
+> 本日精選文章：[【2026 日本退稅新制全面解析】市區不再直接免稅？先付後退機場查驗新制、電子退稅流程與手提/託運避雷全攻略](https://flybw.qzz.io/articles/japan-tax-free-new-rules-2026)
 > 本日最低行情：東京 $6850 / 釜山 $4380 / 大阪 $6290 / 首爾 $5880
 
 ---
@@ -17,13 +17,13 @@
 🏖️ 釜山金海機場：NT$ 4,380（激省・激省必搶）👉 搶票：https://flybw.qzz.io/go/busan
 
 🔥 今日精選避坑攻略：
-【2026 韓國自由行必備 App 懶人包】Google Maps 在首爾大迷航？Naver Map 中文導航、Kakao T 叫車與 WOWPASS 換匯刷卡實測手繪指南
+【2026 日本退稅新制全面解析】市區不再直接免稅？先付後退機場查驗新制、電子退稅流程與手提/託運避雷全攻略
 
 很多人到現場才知道踩雷！想避開排隊人潮、省下幾千塊冤枉錢？
 👇
 💬 留言「+1」或私訊我，直接傳送完整避坑地圖與手繪行程手帳給你！
 🔗 完整即時比價大盤：https://flybw.qzz.io
-📖 攻略全文：https://flybw.qzz.io/articles/korea-travel-apps-guide-2026
+📖 攻略全文：https://flybw.qzz.io/articles/japan-tax-free-new-rules-2026
 
 #日本自由行 #廉航特價 #日韓旅遊 #機票比價 #黑白飛 #旅遊攻略
 ```
@@ -32,7 +32,7 @@
 
 ## 📘 2. Facebook 粉專 / 旅遊社團深度文案
 ```text
-✈️【黑白飛 Fly B&W】2026-12-06 每日日韓廉航行情與避坑快報 📢
+✈️【黑白飛 Fly B&W】2026-12-07 每日日韓廉航行情與避坑快報 📢
 
 各位旅人早安！買機票千萬別只看未稅價，結帳加上機場稅燃油費差點吐血！
 黑白飛航班情報中心今日實測，為大家抓出「100% 可開票、全額含稅」的真實入手價位：
@@ -46,11 +46,11 @@
 ---------------------------------------------
 
 💡 今日主編精選避雷必讀：
-【【2026 韓國自由行必備 App 懶人包】Google Maps 在首爾大迷航？Naver Map 中文導航、Kakao T 叫車與 WOWPASS 換匯刷卡實測手繪指南】
-去首爾釜山自由行，打開 Google Maps 卻發現「無法規劃步行路線」？因為韓國國防安全法規限制，地圖導航一定要用 Naver Map！搭配 Kakao T 免綁韓國電話叫計程車、Papago 拍照秒翻韓文菜單、WOWPASS 韓幣提領儲值卡，新手也能無痛玩遍韓國。
+【【2026 日本退稅新制全面解析】市區不再直接免稅？先付後退機場查驗新制、電子退稅流程與手提/託運避雷全攻略】
+日本全面實施「先付後退」免稅新制！市區購物結帳需先付 10% 消費稅，離境機場查驗核銷後再退回信用卡或現金。搭廉航手提行李僅 7kg 怎麼裝免稅品？託運商品被抽查怎麼辦？2026 最新退稅 SOP、自助退稅機操作與 5 大防踩雷重點一次看懂！
 
 👇 立即查看完整圖解攻略：
-https://flybw.qzz.io/articles/korea-travel-apps-guide-2026
+https://flybw.qzz.io/articles/japan-tax-free-new-rules-2026
 
 👇 查看今日全站即時機票觀測大盤：
 https://flybw.qzz.io/#observatory
@@ -66,7 +66,7 @@ https://flybw.qzz.io/#observatory
 
 ## 💬 3. LINE 官方帳號群發 / VOOM 貼文文案
 ```text
-✈️ 黑白飛今日特價速報 (2026-12-06) ✈️
+✈️ 黑白飛今日特價速報 (2026-12-07) ✈️
 
 哈囉！今天的日韓廉航甜甜價已經更新囉！
 今日釜山只要 NT$ 4,380、東京只要 NT$ 6,850，想快閃日韓快來看看！
@@ -78,10 +78,10 @@ https://flybw.qzz.io/#observatory
 🏖️ 釜山比價：https://flybw.qzz.io/go/busan
 
 本日必看攻略推薦：
-👉 【2026 韓國自由行必備 App 懶人包】Google Maps 在首爾大迷航？Naver Map 中文導航、Kakao T 叫車與 WOWPASS 換匯刷卡實測手繪指南
+👉 【2026 日本退稅新制全面解析】市區不再直接免稅？先付後退機場查驗新制、電子退稅流程與手提/託運避雷全攻略
 
 點擊下方連結立即查看完整攻略與搶票指南：
-https://flybw.qzz.io/articles/korea-travel-apps-guide-2026
+https://flybw.qzz.io/articles/japan-tax-free-new-rules-2026
 
 祝大家都能用最甜的價格飛出國！✈️✨
 ```

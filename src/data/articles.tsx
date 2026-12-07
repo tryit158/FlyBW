@@ -47,6 +47,172 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'tokyo-karuizawa-winter-ski-outlet-shinkansen-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 東京近郊輕井澤冬日全攻略】北陸新幹線 65 分鐘直達！JR 東京廣域周遊券 ¥15,000 回本精算、王子滑雪場新手體驗、Outlet 掃貨動線與冬天騎單車避雷！',
+    author: '黑白飛特派團隊',
+    readTime: '13 分鐘',
+    image: 'https://images.unsplash.com/photo-1551524164-687a55dd1126?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027東京近郊輕井澤自由行北陸新幹線JR東京廣域周遊券王子滑雪場Outlet避坑全攻略',
+    badge: '東京近郊必玩',
+    excerpt: '想去東京看雪、玩滑雪又想逛全日本最美 Outlet，但不想大老遠飛北海道？從東京車站搭北陸新幹線只要 65 分鐘就能直奔「輕井澤」！但新手常踩三大坑：沒精算就跟風買 ¥15,000 的「JR 東京廣域周遊券」結果只跑輕井澤一日遊反而虧本、冬天看著舊攻略去租腳踏車結果凍到手指沒知覺且路面結冰危險、以及沒搶對新幹線指定席與大行李置物櫃位置！本篇一次算清交通回本公式、輕井澤王子滑雪場/Outlet 黃金動線與冬日防寒避坑指南！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-sky-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            東京 65 分鐘直達雪國
+          </div>
+          <h3 className="font-bold text-lg text-sky-950 mb-2 flex items-center gap-2">
+            <Snowflake className="w-5 h-5 text-sky-700" /> 不用飛北海道也能玩雪！2026 輕井澤自由行 3 大行前必知
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            位於長野縣的<strong>輕井澤（Karuizawa）</strong>，冬天氣溫乾爽、人造雪與天然雪覆蓋山頭，加上車站南口一出來就是超好買的<strong>輕井澤王子購物廣場（Outlet）</strong>與<strong>輕井澤王子大飯店滑雪場</strong>，是東京近郊冬日CP值最高的王牌景點！但出發前務必先看懂這 3 件事：
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🚄 <strong>只去輕井澤別買 Pass</strong>：單買新幹線來回約 ¥11,600，買 ¥15,000 周遊券只去輕井澤會<strong>倒虧三千多</strong>！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🚲 <strong>冬天千萬別租腳踏車</strong>：零下寒風騎車極痛苦且路面有暗冰易摔車，請改搭公車或計程車！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🛍️ <strong>Outlet 19:00 就關門</strong>：冬季輕井澤 Outlet 平日多在 19:00 打烊，千萬別排在滑雪後才去逛一小時！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: JR 東京廣域周遊券回本精算 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Ticket className="w-6 h-6 text-indigo-600" /> 1. 「JR 東京廣域周遊券 (¥15,000)」買不買？輕井澤新幹線真實回本精算
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          「JR 東京廣域周遊券（JR TOKYO Wide Pass）」漲價至 <strong>成人 ¥15,000（連續 3 日）</strong>後，已經不是閉著眼睛買都能回本的神卡了！請直接對照你的行程天數：
+        </p>
+
+        <div className="sketch-border p-4 bg-white border-2 border-black mb-8 overflow-x-auto">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-black bg-gray-100">
+                <th className="p-3 border-r-2 border-black font-black">行程規劃組合</th>
+                <th className="p-3 border-r-2 border-black font-black">單買車票總價</th>
+                <th className="p-3 border-r-2 border-black font-black">周遊券 (¥15,000)</th>
+                <th className="p-3 font-black">特派員結論</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y-2 divide-black text-xs">
+              <tr className="bg-rose-50/50">
+                <td className="p-3 border-r-2 border-black font-bold text-rose-900">
+                  只排「東京 ⇄ 輕井澤」來回
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">
+                  約 ¥11,360 ～ ¥12,040<br/>
+                  <span className="font-normal text-gray-500">（北陸新幹線指定席來回）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono text-red-700 font-bold">
+                  ¥15,000（反虧 ¥3,000！）
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  <strong>❌ 不要買周遊券！</strong>直接用「JR 東日本官網 (Eki-net)」單買早鳥特價票（えきねっとトクだ値，最高可打 7～85 折）更便宜！
+                </td>
+              </tr>
+              <tr className="bg-emerald-50/50">
+                <td className="p-3 border-r-2 border-black font-bold text-emerald-900">
+                  3 天內跑「輕井澤 ＋ 河口湖（富士回遊）」或「越後湯澤滑雪」
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">
+                  約 ¥20,000 ～ ¥27,000<br/>
+                  <span className="font-normal text-gray-500">（含 NEX 成田特快更省）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono text-emerald-700 font-bold">
+                  ¥15,000（激省 ¥5,000+！）
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  <strong>✅ 必買回本神券！</strong>只要 3 天內有「輕井澤＋越後湯澤 GALA」或「輕井澤＋富士回遊＋成田機場 NEX」，直接現賺五千日圓以上！
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        {/* 區塊 2: 輕井澤一日/兩日不走回頭路動線 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Compass className="w-6 h-6 text-emerald-600" /> 2. 南口 vs 北口完全不同世界！輕井澤冬天最順不繞路攻略
+        </h3>
+        <div className="grid md:grid-cols-2 gap-5 mb-8 text-xs">
+          <div className="sketch-border p-5 bg-white border-2 border-black">
+            <h4 className="font-bold text-base text-gray-900 mb-2">⛷️ 南口（出站即達：滑雪場 ＋ Outlet）</h4>
+            <p className="text-gray-700 leading-relaxed space-y-1.5">
+              • <strong>輕井澤王子大飯店滑雪場</strong>：從車站南口搭免費接駁巴士只要 <strong>2 分鐘</strong>（走路約 10 分鐘）！超過一半是緩坡初級雪道，<strong>非常適合第一次體驗雙板/單板滑雪的新手與親子玩雪</strong>，且全套雪具雪衣皆可在現場租借。<br/>
+              • <strong>輕井澤王子購物廣場（Outlet）</strong>：擁有 240 家品牌（Gucci、Coach、Nike、North Face、Le Creuset 等），森林木屋造景超美。<strong>提醒：冬季營業多為 10:00～19:00，建議最晚下午 15:30 就進去開逛！</strong>
+            </p>
+          </div>
+          <div className="sketch-border p-5 bg-white border-2 border-black">
+            <h4 className="font-bold text-base text-gray-900 mb-2">🌲 北口 / 中輕井澤（舊輕井澤銀座 ＋ 星野溫泉）</h4>
+            <p className="text-gray-700 leading-relaxed space-y-1.5">
+              • <strong>雲場池 ＆ 舊輕井澤銀座通</strong>：逛完老街必買「澤屋果醬」、Mikado 摩卡霜淇淋、淺野屋麵包。<br/>
+              • <strong>星野度假區（榆樹街小鎮 ＋ 高原教堂 ＋ 蜻蜓之湯）</strong>：冬天晚上在輕井澤高原教堂常有浪漫點燈活動，滑完雪去「星野蜻蜓之湯」泡露天溫泉超療癒！<br/>
+              • <strong>交通提醒</strong>：從輕井澤站可搭「信濃鐵道」1 站到「中輕井澤站」，或搭乘西武觀光巴士/星野免費接駁車前往。
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 3: 冬天 3 大避坑提醒 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <AlertTriangle className="w-6 h-6 text-amber-600" /> 3. 輕井澤冬季自由行 3 大血淚避坑提醒
+        </h3>
+        <div className="sketch-border p-5 bg-amber-50 border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            🚲 <strong>避坑 1：別信「四季皆宜騎腳踏車」！12 月～3 月騎車會後悔</strong><br/>
+            春夏秋騎電動腳踏車逛輕井澤非常愜意，但 <strong>12 月～3 月氣溫常在 -5°C ～ 3°C</strong>，騎車迎風像刀割，且樹蔭下與橋面常有結冰（Black Ice）非常危險！冬季請改搭巴士或 2～4 人分攤計程車（車站到星野溫泉車資約 ¥2,000～¥2,500）。
+          </p>
+          <p>
+            🧳 <strong>避坑 2：Outlet 逛街千萬別拖行李箱！置物櫃搶位秘訣</strong><br/>
+            若預計買大包小包回東京，輕井澤車站與 Outlet 內雖有投幣置物櫃，但假日早上 10:30 後大型置物櫃就滿了！建議住東京的人<strong>兩手空空一日往返最輕鬆</strong>（戰利品裝進輕便摺疊大購物袋即可）。
+          </p>
+          <p>
+            🚄 <strong>避坑 3：北陸新幹線「かがやき (Kagayaki)」全車指定席！</strong><br/>
+            開往輕井澤的北陸新幹線中，「はくたか (Hakutaka)」與「あさま (Asama)」才有自由席車廂；如果看到「かがやき」標示，它通常不停輕井澤且全車皆須劃位，上車前務必看清列車名稱與車廂號碼！
+          </p>
+        </div>
+
+        {/* 區塊 4: 行前裝備總結 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-emerald-600" /> 4. 特派員總結：去輕井澤必帶 3 樣裝備
+        </h3>
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">1. 防滑防水鞋 ＋ 墨鏡（滑雪場防雪盲）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                輕井澤 Outlet 與街道積雪融雪後非常濕滑，穿防潑水且鞋底紋路深的鞋最安全；若要玩雪滑雪，強烈建議戴太陽眼鏡防止雪地反光刺眼。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Smartphone className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">2. 日本雙網高速 eSIM（查巴士時刻表＋叫車）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                輕井澤郊區公車班距約 30～60 分鐘一班，手機隨時查 Google Maps 公車動態與新幹線班次才不會在寒風中苦等！
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Luggage className="w-5 h-5 text-purple-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">3. 折疊手提袋 ＋ 隨身行李秤</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                在輕井澤 Outlet 買冬衣、球鞋與鍋具極易爆買超重！回程前用行李秤把關重量，避開廉航登機門高額超重罰金。
+              </p>
+            </div>
+          </div>
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'japan-sakura-2027-forecast-flight-booking-guide',
     category: '必讀攻略',
     title: '【2027 日本賞櫻早鳥全攻略】2 月河津櫻 vs 3～4 月東京/京都/大阪/福岡滿開預測、避開清明連假貴3倍搶票公式、賞櫻野餐地雷與清晨零人潮名所時間表！',
