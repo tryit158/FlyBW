@@ -47,6 +47,184 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'tokyo-kamakura-enoshima-enoden-slamdunk-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 東京近郊鎌倉・江之島一日遊全攻略】江之電一日券 ¥800 回本精算 vs 小田急周遊券比較、灌籃高手平交道拍照新規與冬季看富士山絕景動線！',
+    author: '黑白飛特派團隊',
+    readTime: '13 分鐘',
+    image: 'https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027東京近郊鎌倉江之島自由行江之電一日券灌籃高手平交道富士山絕景一日遊全攻略',
+    badge: '東京近郊必去',
+    excerpt: '冬天去東京自由行，千萬別錯過湘南海岸「鎌倉・江之島」！12 月～2 月空氣乾燥晴朗，能見度最高，站在七里濱與江之島海邊就能直接望見整座雪白富士山！但 90% 新手去鎌倉都踩這三大地雷：上午 10 點後去「鎌倉高校前（灌籃高手平交道）」人擠人還被現場警衛吹哨驅離、沒算清楚「江之電一日券 (¥800)」搭幾站才回本、以及傻傻從新宿繞遠路浪費 1 小時車程！本篇實測整理新宿/東京車站出發最快路線、江之電不走回頭路時間表、小町通美食與江之島夕陽富士山秘境！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-cyan-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            冬日富士山海岸線
+          </div>
+          <h3 className="font-bold text-lg text-cyan-950 mb-2 flex items-center gap-2">
+            <Compass className="w-5 h-5 text-cyan-700" /> 為什麼冬天最適合去鎌倉・江之島？3 大行前核心必知
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            距離東京市區僅約 <strong>60 分鐘車程</strong>的鎌倉與江之島，擁有古都寺院、百年復古「江之電」電車與閃耀的湘南海岸。很多人夏天去卻遇上霧茫茫看不到富士山——其實 <strong>12 月～2 月才是鎌倉看雪白富士山最清楚、最夢幻的季節</strong>！出發前先掌握這 3 個關鍵：
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              📸 <strong>平交道 08:30 前拍</strong>：10:00 後「鎌倉高校前」爆滿且現場有警衛嚴格管制，站馬路拍照秒被吹哨驅離！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🎫 <strong>江之電搭 4 趟才回本</strong>：江之電一日券「のりおりくん」¥800，只搭 2～3 站直接刷 Suica 更便宜！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🗻 <strong>16:30 衝江之島看夕陽</strong>：晴天傍晚在七里濱或江之島稚兒之淵，可拍到「夕陽海浪＋富士山頂」神級剪影！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: 交通票券比較 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Train className="w-6 h-6 text-indigo-600" /> 1. 新宿／東京出發怎麼搭？「小田急江之島・鎌倉周遊券」vs「JR + 江之電一日券」精算
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          去鎌倉最常被問：「到底要買小田急周遊券，還是直接刷西瓜卡？」其實只要看你的<strong>「東京住宿地點」</strong>就能一秒決定：
+        </p>
+
+        <div className="sketch-border p-4 bg-white border-2 border-black mb-8 overflow-x-auto">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-black bg-gray-100">
+                <th className="p-3 border-r-2 border-black font-black">出發地點 / 交通方案</th>
+                <th className="p-3 border-r-2 border-black font-black">票價參考</th>
+                <th className="p-3 border-r-2 border-black font-black">單程時間</th>
+                <th className="p-3 font-black">特派員實測推薦對象</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y-2 divide-black text-xs">
+              <tr className="bg-indigo-50/40">
+                <td className="p-3 border-r-2 border-black font-bold text-indigo-900">
+                  小田急「江之島・鎌倉周遊券」<br/>
+                  <span className="font-normal text-indigo-700">（新宿出發來回＋江之電無限搭）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">
+                  ¥1,640（成人）
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  約 65 分鐘<br/>
+                  <span className="text-gray-500">（新宿 ➔ 藤澤/片瀨江之島）</span>
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  <strong>✅ 住新宿・池袋・涉谷者唯一首選！</strong>含新宿往返車票＋全線江之電隨便搭，去回不走回頭路，CP 值爆表！
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-emerald-900">
+                  JR 湘南新宿線 / 橫須賀線<br/>
+                  ＋ 江之電一日券 (¥800)
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">
+                  JR 單程約 ¥950<br/>
+                  ＋ 江之電一日券 ¥800
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  約 55 分鐘<br/>
+                  <span className="text-gray-500">（東京/品川/上野 ➔ 鎌倉站）</span>
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  <strong>✅ 住東京車站・銀座・上野・淺草首選！</strong>直接搭 JR 橫須賀線或上野東京線免換車直達「鎌倉站」，出站就是小町通！
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div className="bg-amber-50 p-4 sketch-border border-2 border-black mb-8 text-xs text-gray-800 leading-relaxed">
+          💡 <strong>江之電一日券（のりおりくん ¥800）回本小提醒</strong>：<br/>
+          江之電單程票價為 ¥200～¥310。如果你當天至少會搭 <strong>4 次以上</strong>（例如：鎌倉 ➔ 長谷大佛 ➔ 鎌倉高校前 ➔ 七里濱吃 Bills 鬆餅 ➔ 江之島），買 ¥800 一日券就回本且免一直排隊買票；若只搭 2～3 趟（例如鎌倉 ➔ 高校前 ➔ 江之島），直接刷 iPhone Suica 只要 ¥460～¥520 更省錢！
+        </div>
+
+        {/* 區塊 2: 不走回頭路黃金一日遊時間表 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Clock className="w-6 h-6 text-purple-600" /> 2. 鎌倉・江之島「逆向順遊」零遺憾一日時間表（含夕陽富士山）
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          大部分觀光客都 10:30 才從鎌倉站出發，一路擠到下午才去江之島。照著這份<strong>錯峰不走回頭路動線</strong>，拍照、美食、富士山一次全收：
+        </p>
+
+        <div className="space-y-3 mb-8 text-xs">
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-sm text-indigo-900">🌅 08:00～09:00 ｜「鎌倉高校前」灌籃高手平交道（最清靜！）</strong>
+            <p className="text-gray-700 mt-1">
+              早上先直接搭車衝「鎌倉高校前站」，此時觀光大軍還沒到，海面閃閃發亮！拍完經典綠色江之電通過平交道後，順道在海邊步道散步 5 分鐘去七里濱。
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-sm text-indigo-900">🥞 09:30～11:30 ｜七里濱海景早餐 ＋ 長谷站（鎌倉大佛 / 長谷寺）</strong>
+            <p className="text-gray-700 mt-1">
+              可到七里濱「Bills」吃海景香蕉鬆餅或「Pacific DRIVE-IN」，接著搭江之電至「長谷站」參拜高德院鎌倉大佛與長谷寺。
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-sm text-indigo-900">🍡 12:00～14:30 ｜鎌倉小町通美食掃街 ＋ 鶴岡八幡宮</strong>
+            <p className="text-gray-700 mt-1">
+              回到「鎌倉站」逛小町通：必吃吻仔魚丼飯（しらす丼）、現烤糰子、鎌倉茶茶抹茶冰淇淋與豊島屋鴿子餅乾，沿若宮大路參拜鶴岡八幡宮。
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-sm text-indigo-900">🗻 15:00～17:30 ｜江之島神社 ＋ 稚兒之淵看夕陽富士山</strong>
+            <p className="text-gray-700 mt-1">
+              搭江之電至「江之島站」，買大章魚仙貝一路逛上江之島神社（可購買付費電扶梯 Escar 省腳力），傍晚 16:30 準時在「海蠟燭展望台」或島尾「稚兒之淵」欣賞夕陽與雪白富士山同框！回程直接從「片瀨江之島站」搭小田急或「湘南單軌電車」接大船站回東京。
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 3: 3 大踩雷警告 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <AlertTriangle className="w-6 h-6 text-red-600" /> 3. 鎌倉旅遊 3 大踩雷新規（千萬別觸犯！）
+        </h3>
+        <div className="sketch-border p-5 bg-rose-50 border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            🚨 <strong>地雷 1：站在馬路中間拍灌籃高手平交道</strong><br/>
+            因近年發生多起遊客闖入車道拍照險象，鎌倉高校前路口已全天候派駐保全警衛並架設護欄！<strong>嚴禁跨越人行道白線、嚴禁站上馬路或進入平交道黃線內拍照</strong>，違規會被當場吹哨警告驅離。
+          </p>
+          <p>
+            🚨 <strong>地雷 2：江之電「極易客滿擠不上車」＋ 週末別帶大行李</strong><br/>
+            江之電只有 2～4 節迷你車廂，下午 14:00～17:00 在鎌倉高校前站經常連續兩班擠不上去！<strong>絕對不要拖著 28 吋大行李箱搭江之電</strong>，全車廂走道窄到根本塞不下。
+          </p>
+          <p>
+            🚨 <strong>地雷 3：小町通「嚴禁邊走邊吃」條例</strong><br/>
+            鎌倉市政府已明文制定禁止「邊走邊吃（食べ歩き）」禮儀條例！在小町通買完可樂餅、糰子或冰淇淋，務必站在店門口或指定立食區吃完並把垃圾丟進店家回收桶再離開。
+          </p>
+        </div>
+
+        {/* 區塊 4: 行前清單 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-emerald-600" /> 4. 去湘南海岸必備 3 小法寶
+        </h3>
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Smartphone className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">1. Apple Pay Suica ＋ 雙網高速 eSIM</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                JR、小田急、江之電與湘南單軌電車全線支援手機交通卡，進出站免排隊；搭配不斷線 eSIM，隨時上「富士山見指數」網站確認當天能不能看到清楚富士山！
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Umbrella className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">2. 防風保暖大衣與圍巾（海邊體感溫度極低）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                冬季江之島海風極大，體感溫度會比東京市區再低 3～5°C，傍晚等夕陽時記得帶好圍巾、毛帽與暖暖包！
+              </p>
+            </div>
+          </div>
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'tokyo-karuizawa-winter-ski-outlet-shinkansen-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 東京近郊輕井澤冬日全攻略】北陸新幹線 65 分鐘直達！JR 東京廣域周遊券 ¥15,000 回本精算、王子滑雪場新手體驗、Outlet 掃貨動線與冬天騎單車避雷！',
