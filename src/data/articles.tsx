@@ -47,6 +47,182 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'tokyo-hakone-freepass-romancecar-owakudani-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 東京近郊箱根全攻略】箱根周遊券 ¥6,100 回本精算 vs 浪漫特快加價陷阱、水上鳥居免排2小時逆時針動線、大涌谷與蘆之湖海賊船末班避雷！',
+    author: '黑白飛特派團隊',
+    readTime: '13 分鐘',
+    image: 'https://images.unsplash.com/photo-1578271887552-5ac3a72752bc?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027東京近郊箱根自由行箱根周遊券浪漫特快水上鳥居大涌谷海賊船逆時針攻略',
+    badge: '冬日泡湯必去',
+    excerpt: '冬天去東京，最療癒的就是搭小田急浪漫特快衝「箱根」泡溫泉、看富士山＋吃大涌谷黑蛋！但 90% 新手去箱根都踩這三大地雷：以為買了「箱根周遊券 (¥6,100)」就能直接坐浪漫特快結果在車上被查票補錢、順時針逛到箱根神社水上鳥居時排隊 2 小時拍 30 秒且大逆光、以及沒算準山區空中纜車與海賊船「16:30 末班停駛」差點困在零度寒風中！本篇一次整理箱根周遊券回本公式、浪漫特快展望席搶位密技與省時 2 小時的逆時針路線！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            冬日溫泉＋富士山
+          </div>
+          <h3 className="font-bold text-lg text-amber-950 mb-2 flex items-center gap-2">
+            <Sparkles className="w-5 h-5 text-amber-700" /> 80 分鐘逃離東京喧囂！2026 箱根自由行 3 大行前必知
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            箱根（Hakone）是東京近郊結合「火山地熱、富士山倒影、海賊船、美術博物館與百年溫泉旅館」的終極度假勝地。冬天晴天率高，從蘆之湖望向雪白富士山美到像明信片，但箱根交通牽涉 5 種以上工具，出發前務必先看懂這 3 件事：
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🚄 <strong>周遊券不含浪漫特快</strong>：箱根周遊券只能搭一般急行車；搭「浪漫特快」須另加買 <strong>¥1,200 特急券</strong>！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              ⛩️ <strong>水上鳥居走「逆時針」</strong>：早上 08:30 先衝元箱根港水上鳥居，完全免排 2 小時隊伍又順光！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              ⏰ <strong>16:30 末班車警報</strong>：大涌谷纜車與海賊船冬季 16:30～17:00 就停駛，務必提早下山！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: 箱根周遊券與浪漫特快精算 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Ticket className="w-6 h-6 text-indigo-600" /> 1. 「箱根周遊券 (¥6,100)」到底划不划算？與浪漫特快加價規則一次看懂
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          小田急電鐵推出的<strong>「箱根周遊券（Hakone Freepass，2日券新宿出發 ¥6,100）」</strong>涵蓋了新宿往返小田原／箱根湯本的一般電車，以及箱根山區<strong>「8 大交通工具無限搭乘」</strong>（登山電車、登山纜車、空中纜車、海賊船、登山巴士等）。
+        </p>
+
+        <div className="sketch-border p-4 bg-white border-2 border-black mb-8 overflow-x-auto">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-black bg-gray-100">
+                <th className="p-3 border-r-2 border-black font-black">玩法組合</th>
+                <th className="p-3 border-r-2 border-black font-black">單買原價估算</th>
+                <th className="p-3 border-r-2 border-black font-black">用周遊券成本</th>
+                <th className="p-3 font-black">特派員實測結論</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y-2 divide-black text-xs">
+              <tr className="bg-emerald-50/50">
+                <td className="p-3 border-r-2 border-black font-bold text-emerald-900">
+                  完整海陸空一圈<br/>
+                  <span className="font-normal text-emerald-700">（電車＋纜車＋大涌谷＋海賊船＋巴士）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">
+                  約 ¥7,600 ～ ¥8,400
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold text-emerald-700">
+                  ¥6,100（2日券）
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  <strong>✅ 絕對必買！現省 ¥1,500+</strong>，而且不用在每個車站排隊買票，強羅公園、雕刻之森美術館還能出示周遊券享門票折扣！
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-gray-900">
+                  單純去溫泉旅館住一晚放空<br/>
+                  <span className="font-normal text-gray-600">（只搭車到箱根湯本／強羅就泡湯）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">
+                  約 ¥2,540 ～ ¥3,400
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono text-red-700 font-bold">
+                  ¥6,100（不划算）
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  ❌ 不需買周遊券，直接刷 Suica 或單買浪漫特快車票即可！
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div className="bg-indigo-50/60 p-4 sketch-border border-2 border-black mb-8 text-xs text-gray-800 leading-relaxed">
+          🚄 <strong>浪漫特快（Romancecar）加價與「展望席」搶票秘訣</strong>：<br/>
+          • 持有箱根周遊券時，若想搭<strong>80 分鐘直達箱根湯本的「浪漫特快」</strong>，需於小田急官網（EMot / e-Romancecar）額外加購<strong>單程 ¥1,200 特急券</strong>。<br/>
+          • 想搶「GSE / VSE 列車最前排或最後排<strong>全景透明展望席</strong>」？請在乘車日<strong>「前 1 個月日本時間 10:00（台灣時間 09:00）」</strong>準時上官網開搶！
+        </div>
+
+        {/* 區塊 2: 逆時針免排隊神動線 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Compass className="w-6 h-6 text-emerald-600" /> 2. 聰明旅人這樣走！省下 2 小時排隊的「逆時針箱根動線」
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          90% 的觀光客都會照著「順時針」走（湯本 ➔ 強羅 ➔ 大涌谷 ➔ 桃源台搭海賊船 ➔ 下午 15:00 才到元箱根水上鳥居），結果<strong>下午水上鳥居排隊長達 1.5～2 小時</strong>，還要在大逆光下搶拍！改成<strong>「逆時針走法」</strong>立刻完美避開人潮：
+        </p>
+
+        <div className="space-y-3 mb-8 text-xs">
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-sm text-indigo-900">🌅 08:30 ｜箱根湯本站 ➔ 直接搭「箱根登山巴士 (H線)」直衝元箱根港（水上鳥居）</strong>
+            <p className="text-gray-700 mt-1">
+              早上先跳過強羅，直接從箱根湯本站搭巴士約 35 分鐘抵達「元箱根港」！早上 09:00 前的<strong>箱根神社「平和の鳥居（水上鳥居）」幾乎不用排隊或只需等 10 分鐘</strong>，還能拍到晨光順光照耀湖面的絕美富士山倒影！
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-sm text-indigo-900">🏴‍☠️ 10:30 ｜搭乘「箱根海賊船」橫越蘆之湖（元箱根港 ➔ 桃源台港）</strong>
+            <p className="text-gray-700 mt-1">
+              從元箱根港上船前往桃源台，航程約 25 分鐘。晴天時在甲板吹風就能遠眺雪白富士山頂，氣勢十足！
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-sm text-indigo-900">🥚 11:30 ｜箱根空中纜車 ➔ 「大涌谷」吃延壽黑蛋＋看地獄谷噴煙</strong>
+            <p className="text-gray-700 mt-1">
+              從桃源台搭纜車緩緩攀升越過山脊，必吃現煮「大涌谷黑蛋（5 顆 ¥500，據說吃一顆延壽 7 年）」與黑香草冰淇淋！
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <strong className="text-sm text-indigo-900">🚋 14:00 ｜早雲山登山纜車 ➔ 強羅（雕刻之森美術館）➔ 箱根湯本溫泉街</strong>
+            <p className="text-gray-700 mt-1">
+              下午下山前往「強羅」逛工藝公園或到「雕刻之森美術館」拍彩色玻璃塔，最後搭乘復古箱根登山電車下山回箱根湯本吃溫泉饅頭、泡日歸溫泉完美收尾！
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 3: 山區氣候與停駛警報 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <AlertTriangle className="w-6 h-6 text-red-600" /> 3. 大涌谷停駛＆山區 3 大避雷提醒
+        </h3>
+        <div className="sketch-border p-5 bg-rose-50 border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            🌬️ <strong>地雷 1：強風／火山氣體導致空中纜車與海賊船臨時停駛</strong><br/>
+            大涌谷標高超過 1,000 公尺，冬季強風時纜車容易停駛；此時請至箱根官網查詢「運行情報」，改搭「伊豆箱根巴士」或「箱根登山巴士」繞行下山（周遊券一樣可搭替代巴士！）。
+          </p>
+          <p>
+            ⏰ <strong>地雷 2：切勿拖到 16:30 後還在山上</strong><br/>
+            冬季箱根纜車約 <strong>16:15～16:30 末班</strong>，錯過後只能等班距很長的公車，且山區天黑後氣溫驟降至零度附近，務必提前規劃下山時間！
+          </p>
+          <p>
+            🧳 <strong>地雷 3：大行李千萬別扛上登山巴士！善用「箱根行李託運服務」</strong><br/>
+            若在箱根住溫泉旅館，可在「箱根湯本站」使用<strong>箱根行李託運服務（Hakone Baggage Service）</strong>，當日 12:30 前寄件直接幫你把 28 吋大行李箱送到溫泉飯店，讓你兩手空空輕鬆玩一圈！
+          </p>
+        </div>
+
+        {/* 區塊 4: 行前裝備 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-emerald-600" /> 4. 去箱根前必備 2 樣神隊友
+        </h3>
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Smartphone className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">1. 日本雙網吃到飽 eSIM（山區訊號不失聯）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                大涌谷與蘆之湖山區偶有訊號死角，挑選支援 Docomo / SoftBank 雙網自動切換的 eSIM，隨時能查「箱根交通運行狀況」與巴士時刻表！
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Umbrella className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">2. 防風厚羽絨 ＋ 口罩（大涌谷硫磺味防護）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                大涌谷與蘆之湖甲板寒風刺骨，氣溫比東京低 5～7°C；若有呼吸道敏感者，建議在火山噴煙區戴上口罩。
+              </p>
+            </div>
+          </div>
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'tokyo-kamakura-enoshima-enoden-slamdunk-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 東京近郊鎌倉・江之島一日遊全攻略】江之電一日券 ¥800 回本精算 vs 小田急周遊券比較、灌籃高手平交道拍照新規與冬季看富士山絕景動線！',
