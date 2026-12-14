@@ -45,7 +45,51 @@ export default function ArticleDetail() {
     setTimeout(() => setCopiedFormat(null), 2500);
   };
 
-  // 依據文章主題挑選最相關的 2 條即時機票甜甜價
+  // 依據文章主題挑選最相關的 2 條即時機票甜甜價 + 飯店/港澳分潤
+  const CITY_GO_MAP: Record<string, string> = {
+    '東京': '/go/tokyo',
+    '大阪': '/go/osaka',
+    '首爾': '/go/seoul',
+    '釜山': '/go/busan'
+  };
+
+  const contextOffer = useMemo(() => {
+    const text = `${article.id} ${cleanTitle}`;
+    const isKorea = /韓國|首爾|釜山|korea|seoul|busan|olive|wowpass/i.test(text);
+    const isKansai = /大阪|京都|關西|環球|osaka|kyoto|kansai|usj/i.test(text);
+    const isShopping = /藥妝|退稅|電器|海關|行李|drugstore|tax-free|customs|baggage|appliances/i.test(text);
+    const isHotel = /訂房|飯店|住宿|hotel/i.test(text);
+
+    if (isKorea) {
+      return {
+        isShopping,
+        isHotel,
+        hotelLink: '/go/hotel-seoul',
+        hotelLabel: '首爾高評價住宿即時比價',
+        hkFlightLink: '/go/hk-seoul',
+        hkFlightLabel: '🇭🇰 香港出發首爾特價'
+      };
+    }
+    if (isKansai) {
+      return {
+        isShopping,
+        isHotel,
+        hotelLink: '/go/hotel-osaka',
+        hotelLabel: '大阪・京都飯店即時比價',
+        hkFlightLink: '/go/hk-osaka',
+        hkFlightLabel: '🇭🇰 香港出發大阪特價'
+      };
+    }
+    return {
+      isShopping,
+      isHotel,
+      hotelLink: '/go/hotel-tokyo',
+      hotelLabel: '東京高評價飯店即時比價',
+      hkFlightLink: '/go/hk-tokyo',
+      hkFlightLabel: '🇭🇰 香港出發東京特價'
+    };
+  }, [article.id, cleanTitle]);
+
   const relevantDeals = useMemo(() => {
     const text = `${article.id} ${cleanTitle}`;
     const isKorea = /韓國|首爾|釜山|korea|seoul|busan|olive|wowpass/i.test(text);
@@ -261,7 +305,7 @@ export default function ArticleDetail() {
         </header>
 
         {/* 文章首圖 */}
-        <div className="mb-8 relative">
+        <div className="mb-6 relative">
           {article.badge && (
             <div className="absolute -top-3 -right-3 bg-black text-white font-bold px-4 py-2 sketch-border rotate-[5deg] z-10 shadow-sm text-sm">
               {article.badge}
@@ -273,6 +317,48 @@ export default function ArticleDetail() {
             referrerPolicy="no-referrer"
             className="w-full h-auto max-h-[500px] object-cover sketch-border shadow-md grayscale"
           />
+        </div>
+
+        {/* 情境化行前小提示條 (非侵入式單行高轉換入口) */}
+        <div className="mb-8 px-4 py-2.5 sketch-border bg-amber-50/60 border border-black flex flex-wrap items-center justify-between gap-2 text-xs">
+          {contextOffer.isShopping ? (
+            <>
+              <span className="font-bold text-gray-800">
+                🧳 怕掃貨回程行李超重被罰錢？行前先備好必買裝備：
+              </span>
+              <div className="flex items-center gap-3 font-black">
+                <a href="/go/luggage" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black">
+                  隨身行李秤優惠 →
+                </a>
+                <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
+                  吃到飽 eSIM →
+                </a>
+              </div>
+            </>
+          ) : contextOffer.isHotel ? (
+            <>
+              <span className="font-bold text-gray-800">
+                🏨 看完房型避坑後順便比價，避開地雷商旅：
+              </span>
+              <a href={contextOffer.hotelLink} target="_blank" rel="noopener noreferrer" className="font-black underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black">
+                {contextOffer.hotelLabel} →
+              </a>
+            </>
+          ) : relevantDeals[0] ? (
+            <>
+              <span className="font-bold text-gray-800">
+                ✈️ 今日實測含稅甜價：台北 ⇄ {relevantDeals[0].city} <strong className="font-mono text-black">NT$ {relevantDeals[0].price.toLocaleString()}</strong> 起
+              </span>
+              <div className="flex items-center gap-3 font-black">
+                <a href={CITY_GO_MAP[relevantDeals[0].city] || relevantDeals[0].link} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black">
+                  即時查低價 →
+                </a>
+                <a href={contextOffer.hkFlightLink} target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-black underline underline-offset-4">
+                  {contextOffer.hkFlightLabel}
+                </a>
+              </div>
+            </>
+          ) : null}
         </div>
 
         {/* 文章正文 */}
@@ -301,7 +387,7 @@ export default function ArticleDetail() {
             {relevantDeals.map((deal) => deal && (
               <a
                 key={deal.city}
-                href={deal.link}
+                href={CITY_GO_MAP[deal.city] || deal.link}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="sketch-border p-3.5 bg-amber-50/40 hover:bg-amber-100/70 transition-colors flex items-center justify-between gap-3 group"
@@ -325,6 +411,27 @@ export default function ArticleDetail() {
                 </div>
               </a>
             ))}
+          </div>
+
+          <div className="grid sm:grid-cols-2 gap-2.5 pt-1 text-xs">
+            <a
+              href={contextOffer.hotelLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="sketch-border px-3 py-2 bg-emerald-50/60 hover:bg-emerald-100/80 transition-colors flex items-center justify-between font-bold text-emerald-950"
+            >
+              <span>🏨 {contextOffer.hotelLabel}</span>
+              <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+            </a>
+            <a
+              href={contextOffer.hkFlightLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="sketch-border px-3 py-2 bg-gray-50 hover:bg-gray-100 transition-colors flex items-center justify-between font-bold text-gray-800"
+            >
+              <span>{contextOffer.hkFlightLabel}</span>
+              <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+            </a>
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-xs">

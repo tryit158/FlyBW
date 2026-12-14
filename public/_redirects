@@ -3,6 +3,21 @@
 /go/osaka  https://affsrc.com/track/clicks/3569/c627c2bc990427dbf183ec23d62e9742246a45df2aabebf70266bb13234652eed671a3ea103a9e71?t=https%253A%252F%252Ftw.trip.com%252Fflights%252Ftaipei-to-osaka%252Ftickets-tpe-osa%252F%253Flocale%253Dzh-TW%2526curr%253DTWD  302
 /go/seoul  https://affsrc.com/track/clicks/3569/c627c2bc990427dbf183ec23d62e9742246a45df2aabebf70266bb13234652eed671a3ea103a9e71?t=https%253A%252F%252Ftw.trip.com%252Fflights%252Ftaipei-to-seoul%252Ftickets-tpe-sel%252F%253Flocale%253Dzh-TW%2526curr%253DTWD  302
 /go/busan  https://affsrc.com/track/clicks/3569/c627c2bc990427dbf183ec23d62e9742246a45df2aabebf70266bb13234652eed671a3ea103a9e71?t=https%253A%252F%252Ftw.trip.com%252Fflights%252Ftaipei-to-busan%252Ftickets-tpe-pus%252F%253Flocale%253Dzh-TW%2526curr%253DTWD  302
+
+# 港澳/海外出發機票分潤 (Trip.com HK)
+/go/hk-tokyo  https://affsrc.com/track/clicks/3569/c627c2bc990427dbf183ec23d62e9742246a45df2aabebf70266bb13234652eed671a3ea103a9e71?t=https%253A%252F%252Fhk.trip.com%252Fflights%252Fhong-kong-to-tokyo%252Ftickets-hkg-tyo%252F%253Flocale%253Dzh-HK%2526curr%253DHKD  302
+/go/hk-osaka  https://affsrc.com/track/clicks/3569/c627c2bc990427dbf183ec23d62e9742246a45df2aabebf70266bb13234652eed671a3ea103a9e71?t=https%253A%252F%252Fhk.trip.com%252Fflights%252Fhong-kong-to-osaka%252Ftickets-hkg-osa%252F%253Flocale%253Dzh-HK%2526curr%253DHKD  302
+/go/hk-seoul  https://affsrc.com/track/clicks/3569/c627c2bc990427dbf183ec23d62e9742246a45df2aabebf70266bb13234652eed671a3ea103a9e71?t=https%253A%252F%252Fhk.trip.com%252Fflights%252Fhong-kong-to-seoul%252Ftickets-hkg-sel%252F%253Flocale%253Dzh-HK%2526curr%253DHKD  302
+
+# 高佣金日韓飯店訂房分潤 (Trip.com Hotels)
+/go/hotel-tokyo  https://affsrc.com/track/clicks/3569/c627c2bc990427dbf183ec23d62e9742246a45df2aabebf70266bb13234652eed671a3ea103a9e71?t=https%253A%252F%252Ftw.trip.com%252Fhotels%252Ftokyo-hotels-list-228%252F%253Flocale%253Dzh-TW%2526curr%253DTWD  302
+/go/hotel-osaka  https://affsrc.com/track/clicks/3569/c627c2bc990427dbf183ec23d62e9742246a45df2aabebf70266bb13234652eed671a3ea103a9e71?t=https%253A%252F%252Ftw.trip.com%252Fhotels%252Fosaka-hotels-list-219%252F%253Flocale%253Dzh-TW%2526curr%253DTWD  302
+/go/hotel-seoul  https://affsrc.com/track/clicks/3569/c627c2bc990427dbf183ec23d62e9742246a45df2aabebf70266bb13234652eed671a3ea103a9e71?t=https%253A%252F%252Ftw.trip.com%252Fhotels%252Fseoul-hotels-list-274%252F%253Flocale%253Dzh-TW%2526curr%253DTWD  302
+
+# 旅遊裝備 / 網卡 / 不便險全站追蹤短鏈
+/go/luggage    https://linkgo.one/s/ujSbR   302
+/go/esim       https://afflink.one/s/J1H4B  302
+/go/insurance  https://afflink.one/s/RzcX0  302
 /go/hokkaido /articles/hokkaido-sapporo-new-chitose-transport-winter-guide-2026 302
 /go/kyoto    /articles/kyoto-bus-subway-crowd-avoidance-guide-2026 302
 /go/newyear  /articles/japan-year-end-new-year-nenmatsunenshi-guide-2026 302

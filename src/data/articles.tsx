@@ -26,17 +26,17 @@ export const AffiliateFooter = () => (
     </p>
 
     <div className="grid md:grid-cols-3 gap-4 mb-8">
-      <a href="https://linkgo.one/s/ujSbR" target="_blank" rel="noopener" className="sketch-border p-4 hover:bg-yellow-50 transition-colors bg-white group">
+      <a href="/go/luggage" target="_blank" rel="noopener" className="sketch-border p-4 hover:bg-yellow-50 transition-colors bg-white group">
         <div className="font-bold text-lg mb-2 text-yellow-700">1. 行李秤 & 收納神器</div>
         <p className="text-sm text-gray-600 mb-4">不想在櫃檯前大粒汗小粒汗？帶個行李秤最安心，超生火的壓縮袋/早鳥旅遊神物都在這！</p>
         <span className="text-sm font-bold underline decoration-wavy underline-offset-4 group-hover:text-yellow-600">探索早鳥優惠區</span>
       </a>
-      <a href="https://afflink.one/s/J1H4B" target="_blank" rel="noopener" className="sketch-border p-4 hover:bg-blue-50 transition-colors bg-white group">
+      <a href="/go/esim" target="_blank" rel="noopener" className="sketch-border p-4 hover:bg-blue-50 transition-colors bg-white group">
         <div className="font-bold text-lg mb-2 text-blue-700">2. 吃到飽網卡/eSIM</div>
         <p className="text-sm text-gray-600 mb-4">在機場被卡住還要查資料？免換卡直接掃 QR Code 落地就上網，解決迷路危機。</p>
         <span className="text-sm font-bold underline decoration-wavy underline-offset-4 group-hover:text-blue-600">選購網上吃到飽</span>
       </a>
-      <a href="https://afflink.one/s/RzcX0" target="_blank" rel="noopener" className="sketch-border p-4 hover:bg-orange-50 transition-colors bg-white group">
+      <a href="/go/insurance" target="_blank" rel="noopener" className="sketch-border p-4 hover:bg-orange-50 transition-colors bg-white group">
         <div className="font-bold text-lg mb-2 text-orange-700">3. 旅遊不便險</div>
         <p className="text-sm text-gray-600 mb-4">行李不僅可能超重，還可能被寄丟！花杯咖啡錢買理賠後盾，搭廉航必備護身符。</p>
         <span className="text-sm font-bold underline decoration-wavy underline-offset-4 group-hover:text-orange-600">立即試算保費</span>
