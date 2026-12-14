@@ -47,6 +47,168 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-drugstore-os-drug-matsukiyo-donki-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本藥妝比價全攻略】OS Drug 不退稅卻更便宜真相！大國藥妝 vs 松本清 vs 唐吉訶德「買什麼最划算」分流清單、免稅拆封陷阱與回國 36 瓶規定！',
+    author: '黑白飛特派團隊',
+    readTime: '12 分鐘',
+    image: 'https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本藥妝比價攻略OSDrug大國藥妝松本清唐吉訶德免稅與回國海關限量36瓶',
+    badge: '2026省錢掃貨',
+    excerpt: '去日本東京上野阿美橫丁或大阪心齋橋買藥妝，千萬不要走進第一家店就一口氣結帳！90% 觀光客都曾踩過「為了湊免稅卻買貴兩三成」的盲點：像日本在地人最愛去的「OS Drug」雖然只收現金、不提供免稅，但單品標價竟然比大國藥妝或唐吉訶德免稅完還便宜一大截！本篇實測拆解四大日本藥妝通路（OS Drug / 大國 / 松本清・Sundrug / 唐吉訶德）的強項與地雷商品、折價券疊加秘訣與 2026 退稅/攜帶上限規範！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-emerald-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            藥妝省錢比價密碼
+          </div>
+          <h3 className="font-bold text-lg text-emerald-950 mb-2 flex items-center gap-2">
+            <ShoppingBag className="w-5 h-5 text-emerald-700" /> 為什麼有免稅反而比較貴？日本藥妝店 3 大真相！
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            很多台灣與香港旅客去日本逛藥妝，第一眼只看門口有沒有掛大大的「Tax-Free 免稅」招牌，卻不知道不少觀光區免稅店把「店租與人力成本」直接灌進商品定價！想真正省到錢，出發前先記住這 3 個內行秘密：
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              💊 <strong>常備藥看 OS Drug</strong>：只收現金且多數不退稅，但合利他命、EVE、眼藥水常比別家免稅後還便宜 15～30%！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              💄 <strong>專櫃美妝選松本清</strong>：開架彩妝與日系保養品齊全，搭配官方 10% 免稅＋最高 7% 折價券最划算！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              📦 <strong>回台上限「共 36 瓶」</strong>：台灣海關規定非處方藥妝每種限 12 個、合計最多 36 個，別幫代購塞爆！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: 四大藥妝店比價表 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Tag className="w-6 h-6 text-indigo-600" /> 1. 日本四大藥妝通路真實評比：OS Drug / 大國 / 松本清 / 唐吉訶德怎麼分開買？
+        </h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          聰明的旅人不會在一家店買完所有東西，而是「<strong>不同品項去不同店掃貨</strong>」，光一趟日本行就能省下台幣兩三千元：
+        </p>
+
+        <div className="sketch-border p-4 bg-white border-2 border-black mb-8 overflow-x-auto">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-black bg-gray-100">
+                <th className="p-3 border-r-2 border-black font-black">藥妝店 / 通路</th>
+                <th className="p-3 border-r-2 border-black font-black">付款與退稅</th>
+                <th className="p-3 border-r-2 border-black font-black">最划算必買品項</th>
+                <th className="p-3 font-black">特派員避雷提醒</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y-2 divide-black text-xs">
+              <tr className="bg-amber-50/50">
+                <td className="p-3 border-r-2 border-black font-bold text-amber-900">
+                  OS Drug（オーエスドラッグ）<br/>
+                  <span className="font-normal text-amber-700">（上野阿美橫丁/心齋橋神店）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold text-red-700">
+                  只收現金・多無免稅
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  <strong>合利他命 EX、EVE 止痛藥、大正感冒藥、龍角散、腸胃藥、護唇膏</strong>
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  <strong>常備醫藥品價格天花板！</strong>因為沒有刷卡手續費與免稅人工，直接把價差回饋給客人，單買幾盒立刻省很多，但彩妝品項較少且走道狹窄。
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-blue-900">
+                  大國藥妝（Daikoku）
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  可刷卡・支援免稅
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  人氣保健品、眼藥水、酸痛貼布、生活零食（有時會有超低門店特價）
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  觀光客多、台灣/中文店員多好溝通！但不同分店價格落差極大（心齋橋鬧區店常較貴，巷內或非觀光站點分店較便宜）。
+                </td>
+              </tr>
+              <tr className="bg-indigo-50/40">
+                <td className="p-3 border-r-2 border-black font-bold text-indigo-900">
+                  松本清 / Sundrug（尚都樂客）
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  全支付/刷卡・免稅＋折價券
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  <strong>日系開架彩妝、專櫃保養品（資生堂/佳麗寶）、面膜、洗髮精</strong>
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  <strong>彩妝保養控首選！</strong>買滿額配合官方折價券（10% 退稅＋最高 5%～7% 折扣），且商品最新最齊全（注意特定熱銷專櫃品不適用額外折扣）。
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-gray-900">
+                  唐吉訶德（Donki / 驚安殿堂）
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  24小時・免稅＋折價券
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  一蘭拉麵禮盒、餅乾糖果、行李箱、美妝小物、深夜急需日用品
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  優勢是「24 小時營業＋一次買齊」，但<strong>熱門藥品定價常比 OS Drug 貴上 15～25%</strong>，且半夜退稅櫃台常需大排長龍！
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        {/* 區塊 2: 買藥妝必知 3 大避坑 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <AlertTriangle className="w-6 h-6 text-rose-600" /> 2. 掃貨藥妝最容易踩的 3 大地雷（折價券/託運/海關）
+        </h3>
+        <div className="sketch-border p-5 bg-rose-50 border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            🚨 <strong>地雷 1：沒有退稅限制≠可以無限帶回台灣！海關「36 瓶」紅線</strong><br/>
+            台灣海關明確規定，旅客自用「非處方藥品」每種最多 <strong>12 瓶（盒/罐）</strong>，所有種類<strong>合計上限 36 瓶</strong>！一旦被海關抽檢超過數量，超標部分必須申報或當場沒收！
+          </p>
+          <p>
+            🚨 <strong>地雷 2：超過 100ml 化妝水／凝膠／噴霧「千萬別放隨身手提」</strong><br/>
+            像薏仁化妝水（500ml）、護手霜、凝露狀面膜、防曬噴霧（壓縮氣瓶注意容積上限）只要單瓶超過 100ml，過安檢一定被當場丟進垃圾桶！請一律放進<strong>託運行李</strong>。
+          </p>
+          <p>
+            🚨 <strong>地雷 3：退稅前「先驗貨再託運」與金額門檻</strong><br/>
+            依 2026 日本新制與機場規範，高單價或大量退稅品請先在機場完成 KIOSK 掃描與確認是否需海關抽查驗貨，再把行李箱拿去航空櫃台託運，才不會被取消退稅！
+          </p>
+        </div>
+
+        {/* 區塊 3: 行前小撇步 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-emerald-600" /> 3. 特派員實戰省錢小撇步
+        </h3>
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Coins className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">1. 去 OS Drug 記得準備足額日圓現金</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                多數 OS Drug 分店只收日幣現金（極少數支援刷卡或掃碼），逛阿美橫丁或心齋橋前先備好小鈔，買完直接省一筆！
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Luggage className="w-5 h-5 text-purple-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">2. 藥妝與乳液超級重！隨身帶行李秤</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                瓶瓶罐罐的化妝水、洗髮精與貼布非常壓秤，兩大袋就能輕鬆多出 6～8 公斤！回飯店打包時用電子行李秤確認重量，別在廉航櫃台多繳超重費。
+              </p>
+            </div>
+          </div>
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'tokyo-hakone-freepass-romancecar-owakudani-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 東京近郊箱根全攻略】箱根周遊券 ¥6,100 回本精算 vs 浪漫特快加價陷阱、水上鳥居免排2小時逆時針動線、大涌谷與蘆之湖海賊船末班避雷！',
