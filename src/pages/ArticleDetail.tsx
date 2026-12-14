@@ -59,13 +59,17 @@ export default function ArticleDetail() {
     const isKansai = /大阪|京都|關西|環球|osaka|kyoto|kansai|usj/i.test(text);
     const isShopping = /藥妝|退稅|電器|海關|行李|drugstore|tax-free|customs|baggage|appliances/i.test(text);
     const isHotel = /訂房|飯店|住宿|hotel/i.test(text);
+    const isDrive = /自駕|租車|etc|car-rental|self-drive/i.test(text);
+    const isTicket = /箱根|鎌倉|輕井澤|迪士尼|環球|吉卜力|周遊券|新幹線|hakone|kamakura|karuizawa|disney|usj|ghibli|haruka|icoca|pass/i.test(text);
 
     if (isKorea) {
       return {
         isShopping,
         isHotel,
+        isDrive,
+        isTicket,
         hotelLink: '/go/hotel-seoul',
-        hotelLabel: '首爾高評價住宿即時比價',
+        hotelLabel: 'Trip.com 首爾住宿',
         hkFlightLink: '/go/hk-seoul',
         hkFlightLabel: '🇭🇰 香港出發首爾特價'
       };
@@ -74,8 +78,10 @@ export default function ArticleDetail() {
       return {
         isShopping,
         isHotel,
+        isDrive,
+        isTicket,
         hotelLink: '/go/hotel-osaka',
-        hotelLabel: '大阪・京都飯店即時比價',
+        hotelLabel: 'Trip.com 大阪/京都飯店',
         hkFlightLink: '/go/hk-osaka',
         hkFlightLabel: '🇭🇰 香港出發大阪特價'
       };
@@ -83,8 +89,10 @@ export default function ArticleDetail() {
     return {
       isShopping,
       isHotel,
+      isDrive,
+      isTicket,
       hotelLink: '/go/hotel-tokyo',
-      hotelLabel: '東京高評價飯店即時比價',
+      hotelLabel: 'Trip.com 東京住宿',
       hkFlightLink: '/go/hk-tokyo',
       hkFlightLabel: '🇭🇰 香港出發東京特價'
     };
@@ -321,7 +329,49 @@ export default function ArticleDetail() {
 
         {/* 情境化行前小提示條 (非侵入式單行高轉換入口) */}
         <div className="mb-8 px-4 py-2.5 sketch-border bg-amber-50/60 border border-black flex flex-wrap items-center justify-between gap-2 text-xs">
-          {contextOffer.isShopping ? (
+          {contextOffer.isDrive ? (
+            <>
+              <span className="font-bold text-gray-800">
+                🚗 日本自駕必備比價（含雪胎 / ETC 免排隊方案）：
+              </span>
+              <div className="flex items-center gap-3 font-black">
+                <a href="/go/tocoo" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-rose-800 hover:text-black">
+                  TOCOO! 日本租車早鳥 →
+                </a>
+                <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
+                  導航吃到飽 eSIM →
+                </a>
+              </div>
+            </>
+          ) : contextOffer.isHotel ? (
+            <>
+              <span className="font-bold text-gray-800">
+                🏨 看完房型避坑後直接雙平台比價：
+              </span>
+              <div className="flex items-center gap-3 font-black">
+                <a href="/go/agoda" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black">
+                  Agoda 訂房優惠 →
+                </a>
+                <a href={contextOffer.hotelLink} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-emerald-800 hover:text-black">
+                  {contextOffer.hotelLabel} →
+                </a>
+              </div>
+            </>
+          ) : contextOffer.isTicket ? (
+            <>
+              <span className="font-bold text-gray-800">
+                🎟️ 提前線上買好交通周遊券／景點門票免現場排隊：
+              </span>
+              <div className="flex items-center gap-3 font-black">
+                <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-700 hover:text-black">
+                  Klook 票券優惠 →
+                </a>
+                <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
+                  吃到飽 eSIM →
+                </a>
+              </div>
+            </>
+          ) : contextOffer.isShopping ? (
             <>
               <span className="font-bold text-gray-800">
                 🧳 怕掃貨回程行李超重被罰錢？行前先備好必買裝備：
@@ -334,15 +384,6 @@ export default function ArticleDetail() {
                   吃到飽 eSIM →
                 </a>
               </div>
-            </>
-          ) : contextOffer.isHotel ? (
-            <>
-              <span className="font-bold text-gray-800">
-                🏨 看完房型避坑後順便比價，避開地雷商旅：
-              </span>
-              <a href={contextOffer.hotelLink} target="_blank" rel="noopener noreferrer" className="font-black underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black">
-                {contextOffer.hotelLabel} →
-              </a>
             </>
           ) : relevantDeals[0] ? (
             <>
@@ -413,7 +454,7 @@ export default function ArticleDetail() {
             ))}
           </div>
 
-          <div className="grid sm:grid-cols-2 gap-2.5 pt-1 text-xs">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-2.5 pt-1 text-xs">
             <a
               href={contextOffer.hotelLink}
               target="_blank"
@@ -423,6 +464,36 @@ export default function ArticleDetail() {
               <span>🏨 {contextOffer.hotelLabel}</span>
               <ArrowRight className="w-3.5 h-3.5 shrink-0" />
             </a>
+            <a
+              href="/go/agoda"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="sketch-border px-3 py-2 bg-blue-50/60 hover:bg-blue-100/80 transition-colors flex items-center justify-between font-bold text-blue-950"
+            >
+              <span>🛏️ Agoda 訂房比價</span>
+              <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+            </a>
+            {contextOffer.isDrive ? (
+              <a
+                href="/go/tocoo"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="sketch-border px-3 py-2 bg-rose-50/60 hover:bg-rose-100/80 transition-colors flex items-center justify-between font-bold text-rose-950"
+              >
+                <span>🚗 TOCOO! 日本租車</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+              </a>
+            ) : (
+              <a
+                href="/go/klook"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="sketch-border px-3 py-2 bg-orange-50/60 hover:bg-orange-100/80 transition-colors flex items-center justify-between font-bold text-orange-950"
+              >
+                <span>🎟️ Klook 票券/周遊券</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+              </a>
+            )}
             <a
               href={contextOffer.hkFlightLink}
               target="_blank"
