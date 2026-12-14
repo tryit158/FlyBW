@@ -61,6 +61,8 @@ export default function ArticleDetail() {
     const isHotel = /訂房|飯店|住宿|hotel/i.test(text);
     const isDrive = /自駕|租車|etc|car-rental|self-drive/i.test(text);
     const isTicket = /箱根|鎌倉|輕井澤|迪士尼|環球|吉卜力|周遊券|新幹線|hakone|kamakura|karuizawa|disney|usj|ghibli|haruka|icoca|pass/i.test(text);
+    const isEsim = /esim|網卡|上網|sim|wifi/i.test(text);
+    const isTour = /親子|滑雪|賞櫻|北海道|九州|沖繩|富國島|長輩|family|ski|sakura|hokkaido|kyushu|okinawa|phu-quoc/i.test(text);
 
     if (isKorea) {
       return {
@@ -68,6 +70,8 @@ export default function ArticleDetail() {
         isHotel,
         isDrive,
         isTicket,
+        isEsim,
+        isTour,
         hotelLink: '/go/hotel-seoul',
         hotelLabel: 'Trip.com 首爾住宿',
         hkFlightLink: '/go/hk-seoul',
@@ -80,6 +84,8 @@ export default function ArticleDetail() {
         isHotel,
         isDrive,
         isTicket,
+        isEsim,
+        isTour,
         hotelLink: '/go/hotel-osaka',
         hotelLabel: 'Trip.com 大阪/京都飯店',
         hkFlightLink: '/go/hk-osaka',
@@ -91,6 +97,8 @@ export default function ArticleDetail() {
       isHotel,
       isDrive,
       isTicket,
+      isEsim,
+      isTour,
       hotelLink: '/go/hotel-tokyo',
       hotelLabel: 'Trip.com 東京住宿',
       hkFlightLink: '/go/hk-tokyo',
@@ -329,7 +337,16 @@ export default function ArticleDetail() {
 
         {/* 情境化行前小提示條 (非侵入式單行高轉換入口) */}
         <div className="mb-8 px-4 py-2.5 sketch-border bg-amber-50/60 border border-black flex flex-wrap items-center justify-between gap-2 text-xs">
-          {contextOffer.isDrive ? (
+          {contextOffer.isEsim ? (
+            <>
+              <span className="font-bold text-gray-800">
+                📶 免換卡掃 QR Code 落地即上網！JOYTEL 日韓高速吃到飽特價中：
+              </span>
+              <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="font-black underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
+                立即選購 JOYTEL eSIM →
+              </a>
+            </>
+          ) : contextOffer.isDrive ? (
             <>
               <span className="font-bold text-gray-800">
                 🚗 日本自駕必備比價（含雪胎 / ETC 免排隊方案）：
@@ -481,6 +498,16 @@ export default function ArticleDetail() {
                 className="sketch-border px-3 py-2 bg-rose-50/60 hover:bg-rose-100/80 transition-colors flex items-center justify-between font-bold text-rose-950"
               >
                 <span>🚗 TOCOO! 日本租車</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+              </a>
+            ) : contextOffer.isTour ? (
+              <a
+                href="/go/lion"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="sketch-border px-3 py-2 bg-amber-50/80 hover:bg-amber-100 transition-colors flex items-center justify-between font-bold text-amber-950"
+              >
+                <span>🦁 雄獅機加酒/跟團</span>
                 <ArrowRight className="w-3.5 h-3.5 shrink-0" />
               </a>
             ) : (
