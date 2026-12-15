@@ -47,6 +47,206 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-supermarket-ok-store-lopia-half-price-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本超市掃貨＆半價貼紙全攻略】OK Store / Lopia / 業務超市 / AEON 誰最便宜？晚上幾點貼「半額」壽司和牛、買草莓伴手禮省一半與超市結帳避雷！',
+    author: '黑白飛特派團隊',
+    readTime: '12 分鐘',
+    image: 'https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本超市掃貨半價貼紙攻略OKStore業務超市LopiaAEON草莓和牛握壽司省錢實測',
+    badge: '在地省錢神招',
+    excerpt: '去日本旅遊只會逛 7-11、Lawson 跟百貨地下街嗎？其實日本在地主婦與省錢達人買草莓、和牛、生魚片、零食伴手禮，全都衝進「日本平價超市」！不僅白天原價就比超商便宜 30%～50%，每天晚上 19:00 後熟食、握壽司與便當更會陸續貼上「2割引 ➔ 3割引 ➔ 半額 (50% OFF)」貼紙，一盒黑毛和牛或豪華握壽司只要台幣一百元左右！本篇實測整理五大日本神級超市（OK Store / Lopia / 業務超市 / Life / AEON）強項對比、貼標黃金時段與只收現金/自備購物袋避坑指南！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            2026 在地主婦省錢術
+          </div>
+          <h3 className="font-bold text-lg text-amber-950 mb-2 flex items-center gap-2">
+            <ShoppingBag className="w-5 h-5 text-amber-700" /> 為什麼去日本買草莓、和牛、宵夜一定要改逛「在地超市」？
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            超商（7-11 / 全家 / Lawson）雖然方便，但飲料、水果與熟食定價較高；百貨地下街（Depachika）和牛與草莓又常貴得驚人。只要走進飯店周邊的日本平價超市，<strong>同樣產地的草莓、零食與現做熟食價格直接砍半</strong>！出發掃貨前先看懂這 3 大秘密：
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🍣 <strong>19:30～20:30 半價黃金期</strong>：熟食便當、炸物與生魚片壽司通常 19:00 起開始打 8 折，19:45 後直殺「半額 (5 折)」！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🥩 <strong>現金超市便宜到誇張</strong>：像「OK Store」與「Lopia」多數只收現金，卻把刷卡手續費直接壓低到商品售價上！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🍓 <strong>水果飲料伴手禮神價</strong>：超商賣 ¥170 的瓶裝茶，超市只要 ¥78～¥98；整盒新鮮日本草莓也只要百貨一半價！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: 五大日本神級超市比較表 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Tag className="w-6 h-6 text-indigo-600" /> 1. 日本五大必逛超市真實評比：OK Store / Lopia / 業務超市 / Life / AEON 買什麼最省？
+        </h3>
+        <div className="sketch-border p-4 bg-white border-2 border-black mb-8 overflow-x-auto">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-black bg-gray-100">
+                <th className="p-3 border-r-2 border-black font-black">超市品牌</th>
+                <th className="p-3 border-r-2 border-black font-black">付款方式</th>
+                <th className="p-3 border-r-2 border-black font-black">必買王牌商品</th>
+                <th className="p-3 font-black">特派員實測亮點</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y-2 divide-black text-xs">
+              <tr className="bg-emerald-50/40">
+                <td className="p-3 border-r-2 border-black font-bold text-emerald-900">
+                  OK Store（オーケー）<br/>
+                  <span className="font-normal text-emerald-700">（關東・東京超強低價王）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  現金享約 3% 折扣<br/>（亦可刷卡）
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  <strong>¥299 超平價現烤披薩、黑毛和牛、瓶裝飲料、明治/哈根達斯冰淇淋</strong>
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  日本連續多年顧客滿意度第一！「Everyday Low Price」策略，零食飲料價格幾乎全市最低，現烤手工披薩一個只要台幣 65 元！
+                </td>
+              </tr>
+              <tr className="bg-rose-50/40">
+                <td className="p-3 border-r-2 border-black font-bold text-rose-900">
+                  Lopia（ロピア）<br/>
+                  <span className="font-normal text-rose-700">（日本版 Costco・肉品天堂）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold text-red-700">
+                  多數分店僅收現金
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  <strong>A5 黑毛和牛燒肉片、超厚切鮭魚壽司、當季大顆草莓</strong>
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  肉店起家，和牛與生鮮壽司份量驚人且價格極甜！非常適合住有小廚房的公寓式飯店買和牛回來煎！
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-amber-900">
+                  業務超市（業務スーパー）
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  部分僅收現金 / 逐步支援刷卡
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  <strong>1 公升牛奶盒布丁、大包裝抹茶粉/咖啡豆、調理包、超平價醬料</strong>
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  批發價等級！買大包裝零食、日式咖哩塊、芝麻醬與冷凍甜點回台超划算（注意生鮮熟食較少，主打乾貨與冷凍食品）。
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-blue-900">
+                  Life（ライフ） / Summit / Maruetsu
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  可刷卡 / Apple Pay / 西瓜卡
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  <strong>現做熟食便當、烤雞串、綜合生魚片、當季水果</strong>
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  東京、大阪車站或住宅區最常見！很多分店開到 23:00～24:00，晚上回飯店前順路去搶半價宵夜最方便！
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-gray-900">
+                  AEON（永旺）/ MaxValu / 玉出超市
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  AEON 可刷卡免稅<br/>玉出多收現金
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  Topvalu 自有品牌零食、泡麵、草莓、大阪玉出 ¥1 元/超低價熟食
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  大型 AEON Mall 買滿額還能辦理退稅！大阪心齋橋/日本橋周邊則可體驗「玉出超市」的極致庶民低價。
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        {/* 區塊 2: 半價貼紙時間密碼 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Clock className="w-6 h-6 text-purple-600" /> 2. 日本超市「折扣貼紙」怎麼看？晚上幾點去搶「半額 (50% OFF)」最準！
+        </h3>
+        <div className="sketch-border p-5 bg-white border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            日本超市為了當天把生鮮熟食清完，會有非常規律的<strong>階段性降價貼標時間表</strong>（依各分店打烊時間微調，以下為 22:00 打烊店之常見節奏）：
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 font-mono">
+            <div className="p-3 bg-gray-50 sketch-border border border-black">
+              🏷️ <strong>18:30 ～ 19:15｜「2 割引」（打 8 折）</strong><br/>
+              <span className="text-gray-600 font-sans">品項最齊全！熱門壽司拼盤、唐揚雞、天婦羅都還在，怕被搶光的人 8 折就能先拿。</span>
+            </div>
+            <div className="p-3 bg-amber-50 sketch-border border border-black">
+              🏷️ <strong>19:30 ～ 20:00｜「3～4 割引」（打 6～7 折）</strong><br/>
+              <span className="text-gray-600 font-sans">上班族與主婦開始聚集在熟食區等待店員推車出來貼標！</span>
+            </div>
+            <div className="p-3 bg-rose-50 sketch-border border border-black">
+              🔥 <strong>20:15 ～ 打烊前｜「半額」（直接半價 5 折！）</strong><br/>
+              <span className="text-gray-600 font-sans">看到黃底紅字「半額」貼紙別猶豫直接放進籃子，晚 5 分鐘就被掃光！</span>
+            </div>
+          </div>
+          <p className="text-gray-600 pt-1">
+            💡 <strong>注意漢字差別</strong>：「<strong>2 割引</strong>」＝打 8 折（減 20%）；「<strong>20% OFF</strong>」也是打 8 折；「<strong>半額</strong>」＝直接半價 5 折！
+          </p>
+        </div>
+
+        {/* 區塊 3: 超市結帳 3 大避雷 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <AlertTriangle className="w-6 h-6 text-red-600" /> 3. 在日本超市結帳千萬別犯的 3 個錯誤（袋子/自助結帳/推車）
+        </h3>
+        <div className="sketch-border p-5 bg-rose-50 border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            🛍️ <strong>避雷 1：沒有自動給免費塑膠袋！而且店員不幫你裝袋</strong><br/>
+            日本實施塑膠袋全面收費，結帳時店員會問「袋はいりますか？（需要袋子嗎？）」，若不需要直接說「<strong>大丈夫です（Daijobu desu）</strong>」。付完錢後，<strong>請自己把整籃商品拿到後方的「自助裝袋台（サッカー台）」裝進環保袋</strong>，千萬別傻傻站在收銀台前等店員裝！
+          </p>
+          <p>
+            🛒 <strong>避雷 2：Lopia 推車要先投 ¥100 日圓硬幣！</strong><br/>
+            許多大型超市（如 Lopia）的購物推車需要投入 <strong>¥100 硬幣</strong>才能解鎖，還車插回鎖扣就會退幣；另外有些無現金專用自助結帳機只收信用卡/Suica，<strong>現金結帳請排「有人收銀台」或「精算機（Semi-Self）」</strong>！
+          </p>
+          <p>
+            🍓 <strong>避雷 3：日本草莓＆水果「嚴禁帶回台灣」！</strong><br/>
+            在超市買整盒超便宜的日本草莓、蜜柑或水蜜桃，<strong>一定要在日本飯店通通吃光</strong>！任何新鮮水果皆禁止攜帶入境台灣海關，被抓到會直接沒收並面臨高額罰款。
+          </p>
+        </div>
+
+        {/* 區塊 4: 行前裝備總結 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-emerald-600" /> 4. 去日本超市掃貨必帶 2 樣法寶
+        </h3>
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Luggage className="w-5 h-5 text-purple-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">1. 可折疊大容量環保袋 ＋ 隨身行李秤</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                在業務超市或 AEON 買一堆咖哩塊、芝麻醬、瓶裝飲料與零食很容易超重！自備環保袋省袋子錢，回程用行李秤控重最安心。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Smartphone className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">2. 日本雙網高速 eSIM（在飯店附近搜「スーパー」找最近超市）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                開 Google Maps 直接輸入「スーパー」或「OK Store / Life / Lopia」，搭配高速不斷線 eSIM，1 分鐘就能找到飯店巷口最近的半價宵夜基地！
+              </p>
+            </div>
+          </div>
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'japan-drugstore-os-drug-matsukiyo-donki-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 日本藥妝比價全攻略】OS Drug 不退稅卻更便宜真相！大國藥妝 vs 松本清 vs 唐吉訶德「買什麼最划算」分流清單、免稅拆封陷阱與回國 36 瓶規定！',
