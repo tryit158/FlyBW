@@ -47,6 +47,195 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-100yen-shop-daiso-seria-3coins-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本百元店＆3COINS 掃貨全攻略】大創 Daiso / Seria / Can★Do / 3COINS 誰最值得逛？出國必買 ¥110 壓縮袋、三麗鷗小物與「標價不含稅」避坑指南！',
+    author: '黑白飛特派團隊',
+    readTime: '12 分鐘',
+    image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本百元商店Daiso大創Seria3COINSStandardProducts出國必買省錢掃貨全攻略',
+    badge: '百元神物掃貨',
+    excerpt: '去日本不要只逛藥妝跟唐吉訶德！其實日本最強的「百元商店」與「3COINS（¥330）」才是隱藏版挖寶天堂：在台灣動輒賣台幣兩三百元的旅行壓縮袋、行李吊牌、磁吸手機支架、質感餐具與正版三麗鷗/迪士尼聯名小物，在日本竟然只要 ¥110（台幣 20 幾元）或 ¥330！本篇實測比較日本五大平價雜貨品牌（Daiso / Standard Products / Seria / Can★Do / 3COINS）必買清單、3COINS 推坑神物，以及結帳時「非 100 日圓標籤」與多數無免稅避雷提醒！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            台幣 20 元挖寶天堂
+          </div>
+          <h3 className="font-bold text-lg text-amber-950 mb-2 flex items-center gap-2">
+            <ShoppingBag className="w-5 h-5 text-amber-700" /> 日本百元店跟台灣賣的完全不一樣！3 大必逛省錢真相
+          </h3>
+          <p className="text-sm text-gray-800 leading-relaxed mb-3">
+            很多旅人覺得「台灣也有大創，去日本幹嘛逛大創？」——只要走進去一次就會徹底改觀！日本當地的大創與 <strong>Seria、3COINS、Standard Products</strong> 不僅品項是台灣的 5 倍以上，而且日圓匯率換算下來，<strong>台幣 23 元就能買到大量台灣買不到的「日本限定質感好物」</strong>！
+          </p>
+          <div className="grid md:grid-cols-3 gap-3 text-xs text-gray-800 font-mono">
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🎨 <strong>文青顏值選 Seria</strong>：全店幾乎統一 ¥110！聯名三麗鷗/迪士尼文具、露營餐具顏值最高！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              🧳 <strong>旅行神物選 3COINS</strong>：主打 ¥330（約台幣 70 元），可套在行李箱把手的防摔旅行袋、推車神器爆紅！
+            </div>
+            <div className="bg-white p-2.5 sketch-border border border-black">
+              ⚠️ <strong>多數無免稅・看清價格標</strong>：百元店多不辦退稅，且 Daiso 店內常混放 ¥300 / ¥500 商品，拿之前看清楚！
+            </div>
+          </div>
+        </div>
+
+        {/* 區塊 1: 五大百元店評比 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Tag className="w-6 h-6 text-indigo-600" /> 1. 日本五大平價雜貨店真實評比：Daiso / Seria / 3COINS 各自強在哪？
+        </h3>
+        <div className="sketch-border p-4 bg-white border-2 border-black mb-8 overflow-x-auto">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-black bg-gray-100">
+                <th className="p-3 border-r-2 border-black font-black">商店品牌</th>
+                <th className="p-3 border-r-2 border-black font-black">價格帶 (含稅)</th>
+                <th className="p-3 border-r-2 border-black font-black">最推薦必買品項</th>
+                <th className="p-3 font-black">特派員實測點評</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y-2 divide-black text-xs">
+              <tr className="bg-rose-50/40">
+                <td className="p-3 border-r-2 border-black font-bold text-rose-900">
+                  3COINS（スリーコインズ）<br/>
+                  <span className="font-normal text-rose-700">（車站百貨超常見！質感爆棚）</span>
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold">
+                  主打 ¥330 起<br/>（少數商品 ¥550～¥1,650）
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  <strong>行李箱拉桿掛袋、透氣洗衣收納袋、無線磁吸配件、應援小物、兒童雨具</strong>
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  <strong>台灣女生與自由行旅客最愛！</strong>設計完全像韓系/日系選物店（無印極簡大地色系），旅行包袋耐用度極高，大間分店叫「3COINS+plus」。
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-blue-900">
+                  Seria（セリア）
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono font-bold text-emerald-700">
+                  全店統一 ¥110！
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  <strong>三麗鷗/迪士尼/吉伊卡哇周邊、和風陶瓷碗盤、手帳貼紙、烘焙模具</strong>
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  日本公認「最有設計感」的百元店！且堅持全店幾乎都是 ¥110 不會買一買突然變 ¥550，逛起來最安心！
+                </td>
+              </tr>
+              <tr className="bg-amber-50/40">
+                <td className="p-3 border-r-2 border-black font-bold text-amber-900">
+                  Daiso（大創）＋ Standard Products
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  ¥110 ～ ¥1,100
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  <strong>旅行真空手捲壓縮袋、行李吊牌、指甲剪、Standard Products 無印風香氛與餐具</strong>
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  銀座旗艦店一次集結「Daiso ＋ Standard Products ＋ THREEPPY」三品牌！其中 Standard Products 被稱為「平價版無印良品」，質感超驚艷！
+                </td>
+              </tr>
+              <tr>
+                <td className="p-3 border-r-2 border-black font-bold text-gray-900">
+                  Can★Do（キャンドゥ）
+                </td>
+                <td className="p-3 border-r-2 border-black font-mono">
+                  ¥110 ～ ¥550
+                </td>
+                <td className="p-3 border-r-2 border-black text-gray-800">
+                  聯名角色襪子、創意廚房小物、輕便摺疊水壺與手機掛繩
+                </td>
+                <td className="p-3 text-gray-700 leading-relaxed">
+                  常推出與熱門動漫或網紅插畫家的獨家聯名，車站商場內經常能遇到。
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        {/* 區塊 2: 出國旅人必掃 6 大實用神物 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <Sparkles className="w-6 h-6 text-purple-600" /> 2. 出國第一天就先買！百元店 6 大「省空間又省錢」神物清單
+        </h3>
+        <div className="grid md:grid-cols-2 gap-4 mb-8 text-xs">
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-1.5">1. 免吸塵器「手捲式真空壓縮袋」(¥110)</h4>
+            <p className="text-gray-700 leading-relaxed">
+              冬天買了厚毛衣與羽絨衣塞不進行李箱？大創或 Seria 買幾張旅行手捲壓縮袋，把衣服放進去捲一捲空氣就排光，行李箱空間瞬間多出 50%！
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-1.5">2. 3COINS「大容量可摺疊拉桿袋」(¥330～¥550)</h4>
+            <p className="text-gray-700 leading-relaxed">
+              後面有專屬織帶可以直接套在登機箱拉桿上，買爆藥妝或伴手禮時打開裝進去，託運時也能當手提行李或備用袋（注意廉航手提件數限制！）。
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-1.5">3. 泡湯/溫泉必備「一次性壓縮毛巾＆髮圈」(¥110)</h4>
+            <p className="text-gray-700 leading-relaxed">
+              不佔空間的小圓錠遇水立刻膨脹成純棉洗臉巾/擦手巾，搭紅眼班機或去戶外極簡旅遊超級好用！
+            </p>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black">
+            <h4 className="font-bold text-sm text-gray-900 mb-1.5">4. 行李箱輪子防髒套 ＆ 防撞保護角 (¥110)</h4>
+            <p className="text-gray-700 leading-relaxed">
+              推著行李箱在日本街頭走一天輪子超髒，回飯店套上硅膠輪套就能直接推進房內不怕弄髒地毯！
+            </p>
+          </div>
+        </div>
+
+        {/* 區塊 3: 結帳與帶回台避雷 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <AlertTriangle className="w-6 h-6 text-red-600" /> 3. 逛日本百元店最容易忽略的 3 個結帳小地雷
+        </h3>
+        <div className="sketch-border p-5 bg-rose-50 border-2 border-black mb-8 space-y-3 text-xs text-gray-800 leading-relaxed">
+          <p>
+            🏷️ <strong>地雷 1：沒有貼標才是 ¥110，有貼「300 / 500」價格標的是高價品！</strong><br/>
+            大創（Daiso）與 Can★Do 現在越來越多 ¥220、¥330、¥550、¥1,100 的商品混在貨架上，結帳前看一眼商品背面或角落有沒有貼數字圓標！
+          </p>
+          <p>
+            🧾 <strong>地雷 2：多數百元商店「不提供免稅服務」＋ 自助結帳看付款方式</strong><br/>
+            除極少數開在大型百貨內的分店外，百元店大多不辦理免稅；且近年大量改為自助結帳機，部分機台可使用 Suica / 信用卡，部分僅收現金，排隊前看清機器上方標示。
+          </p>
+          <p>
+            🚫 <strong>地雷 3：修眉刀/剪刀/美工刀＆噴霧罐「必須放託運」！</strong><br/>
+            在百元店買了很紅的修容剪刀、指甲剪（帶鋒利銼刀）或迷你美工刀、防曬噴霧，過海關安檢前一定要放進託運行李箱，否則現場會直接被沒收！
+          </p>
+        </div>
+
+        {/* 區塊 4: 行前裝備總結 */}
+        <h3 className="text-2xl font-bold mt-8 mb-4 inline-flex items-center gap-2 sketch-border px-4 py-1.5 bg-gray-100">
+          <CheckCircle2 className="w-6 h-6 text-emerald-600" /> 4. 去日本掃貨雜貨必備 2 樣神器
+        </h3>
+        <div className="space-y-3 mb-8 text-sm">
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Luggage className="w-5 h-5 text-purple-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">1. 隨身電子行李秤（陶瓷碗盤很重別超重！）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                Seria 跟 Standard Products 的和風陶瓷餐盤超美又便宜，但幾個疊在一起重量驚人！回飯店打包時用行李秤控重最安全。
+              </p>
+            </div>
+          </div>
+          <div className="sketch-border p-4 bg-white border-2 border-black flex items-start gap-3">
+            <Smartphone className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-gray-900">2. 高速吃到飽 eSIM（即時搜「3COINS+plus」旗艦店位置）</strong>
+              <p className="text-xs text-gray-600 mt-1">
+                想買齊所有旅行神物一定要找大型店！用 Google Maps 搜尋「3COINS+plus」或「Seria 大型店」，搭配穩定 eSIM 導航直達不迷路。
+              </p>
+            </div>
+          </div>
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'japan-supermarket-ok-store-lopia-half-price-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 日本超市掃貨＆半價貼紙全攻略】OK Store / Lopia / 業務超市 / AEON 誰最便宜？晚上幾點貼「半額」壽司和牛、買草莓伴手禮省一半與超市結帳避雷！',
