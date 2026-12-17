@@ -221,20 +221,10 @@ export const articlesData: Article[] = [
             <Sparkles className="w-5 h-5 text-yellow-400" />
             黑白飛省錢小結：把力氣留在逛街，別留給樓梯
           </h4>
-          <p className="text-sm text-gray-200 leading-relaxed mb-3">
+          <p className="text-sm text-gray-200 leading-relaxed">
             花個 ¥800 預約 ecbo cloak，或花 ¥2,500 把 29 吋大行李箱直接寄去下一間飯店，換算台幣不過 170～500 多元，就能換來一整天不用扛箱子找電梯的自由度！搭紅眼廉航早到或晚回時尤其值得投資。
           </p>
-          <div className="flex flex-wrap gap-3">
-            <a href="/go/tokyo" target="_blank" rel="noopener" className="inline-block bg-white text-black px-4 py-2 text-sm font-bold sketch-border hover:bg-yellow-300 transition-colors">
-              查看東京含稅甜甜價 →
-            </a>
-            <a href="/go/osaka" target="_blank" rel="noopener" className="inline-block bg-yellow-400 text-black px-4 py-2 text-sm font-bold sketch-border hover:bg-yellow-300 transition-colors">
-              查看大阪含稅甜甜價 →
-            </a>
-          </div>
         </div>
-
-        <AffiliateFooter />
       </>
     )
   },

@@ -36,6 +36,7 @@
   * **軌道 3B（AI 懶人行程）**：`src/components/AIItineraryPlanner.tsx`，支援 8 大目的地、預算/步調客製、一鍵匯入 Google Maps 與 PDF。
   * **步驟 4（LINE 私域沉澱）**：官方帳號 `@349bnumb`（「黑白飛 Fly B&W」），右下角手繪懸浮按鈕與各文章 CTA 均導流至此。
 * **社群一鍵發文神器**：每篇專欄文章頁頂部與底部均提供「📢 一鍵複製 FB / Threads 導流貼文」，快速提取標題、精華、留言 +1 互動話術與 Hashtags。
+* **嚴禁文章內重複廣告鐵則**：`src/pages/ArticleDetail.tsx` 已統一於文末自動渲染「今日即時含稅甜甜價」與 `<AffiliateFooter />`（行前守護清單），**嚴禁**在 `src/data/articles.tsx` 的文章內容（`content`）中再手動置入 `<AffiliateFooter />` 或重複的機票/分潤廣告區塊，確保每篇文章版面乾淨不重複。
 
 ---
 
