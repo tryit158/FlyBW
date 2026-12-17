@@ -47,6 +47,198 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-luggage-storage-ecbo-cloak-yamato-delivery-guide-2026',
+    category: '行李圖解',
+    title: '【2026-2027 日本自由行寄放行李＆宅急便全攻略】車站置物櫃全滿怎麼辦？ecbo cloak 預約、黑貓宅急便 vs Airporter 當日飯店＆機場寄送實測！',
+    author: '黑白飛特派團隊',
+    readTime: '11 分鐘',
+    image: 'https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本自由行寄放行李車站置物櫃ecbo cloak黑貓宅急便Airporter當日機場寄送全攻略',
+    badge: '空手觀光神招',
+    excerpt: '去東京、京都、大阪自由行最崩潰的瞬間，絕對是拉著 29 吋大行李箱在車站繞了 20 分鐘卻發現大型置物櫃「全滿」！其實內行人都改用手機預約車站周邊店家寄放（ecbo cloak），或是直接用「黑貓宅急便 / Airporter」把行李從飯店當日直寄機場！本篇完整拆解 2026-2027 最新大型置物櫃價格與找櫃技巧、ecbo cloak 預約流程、超商＆飯店寄黑貓宅急便填單眉角，以及當日飯店寄機場省力實測！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            告別拖行李爬樓梯
+          </div>
+          <h4 className="text-lg font-bold mb-3 flex items-center gap-2">
+            <Luggage className="w-5 h-5 text-amber-700" />
+            一句話先看懂：日本寄放＆寄送行李 3 大黃金原則
+          </h4>
+          <ul className="space-y-2 text-sm text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>大站置物櫃早上 10 點後必滿：</strong>東京、新宿、京都、難波站能放 28～29 吋行李箱的大型櫃（¥700～¥1,000）極少，建議改用 <strong>ecbo cloak</strong> 提前預約周邊咖啡廳、漫畫店或百貨寄放（一律 ¥800/件）。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>跨城市移動用「黑貓宅急便」最輕鬆：</strong>從東京飯店寄 28 吋行李到大阪飯店約 <strong>¥2,300～¥2,800</strong>（隔天到），雙手空空搭新幹線完全不用搶「特大行李席」！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>最後一天推薦「Airporter / LuggAgent」當日寄機場：</strong>退房後把行李交給飯店櫃檯，當天傍晚直接到成田／羽田／關西機場領取，最後一天照樣輕鬆逛到起飛前！</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Coins className="w-6 h-6 text-black" />
+          一、日本 4 大行李寄放＆寄送方式比較表
+        </h3>
+        <p className="mb-4 text-gray-700 leading-relaxed">
+          很多人以為只有投幣式置物櫃（Coin Locker）能寄放行李，結果在新宿或京都車站推著 25 公斤大箱子走到懷疑人生。其實依照你的「停留時間」與「移動路線」，選對方式反而更便宜省力：
+        </p>
+
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">方式</th>
+                <th className="p-3 border border-black">參考費用（大型箱）</th>
+                <th className="p-3 border border-black">適合情境</th>
+                <th className="p-3 border border-black">優缺點實測</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">車站投幣置物櫃<br /><span className="text-xs font-normal text-gray-500">Coin Locker</span></td>
+                <td className="p-3 font-bold text-green-700">¥700～¥1,000 / 次</td>
+                <td className="p-3">同站短暫逛街 2～6 小時</td>
+                <td className="p-3">最直覺，但大櫃極少、上午 10 點後常全滿；部分舊櫃只收百元硬幣或 IC 卡。</td>
+              </tr>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">ecbo cloak 預約<br /><span className="text-xs font-normal text-amber-700">APP / 網頁預約</span></td>
+                <td className="p-3 font-bold text-amber-700">¥800 / 日（大型）<br /><span className="text-xs font-normal text-gray-500">¥500 / 日（包包）</span></td>
+                <td className="p-3">大站怕沒櫃子、想提前鎖定位置</td>
+                <td className="p-3">可指定日期時間預約，還能寄放嬰兒車、雪板等超大件；需留意店家營業時間。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">黑貓宅急便<br /><span className="text-xs font-normal text-gray-500">Yamato / 超商寄</span></td>
+                <td className="p-3 font-bold">約 ¥2,100～¥2,900<br /><span className="text-xs font-normal text-gray-500">（依尺寸與距離）</span></td>
+                <td className="p-3">跨縣市換飯店（如東京→京都）</td>
+                <td className="p-3">隔日送達（寄機場需提前 2 天），免扛行李搭新幹線或爬地鐵樓梯，CP 值極高。</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">當日飯店→機場<br /><span className="text-xs font-normal text-blue-700">Airporter / LuggAgent</span></td>
+                <td className="p-3 font-bold text-blue-700">約 ¥2,500～¥4,500 / 件</td>
+                <td className="p-3">回程班機在晚上，想空手逛到最後</td>
+                <td className="p-3">早上 9 點前放飯店櫃檯，當天下午/傍晚在機場領取，省時又不用回飯店拿。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Smartphone className="w-6 h-6 text-black" />
+          二、車站置物櫃滿了怎麼辦？3 招秒找空位
+        </h3>
+        <div className="grid md:grid-cols-3 gap-4 mb-8">
+          <div className="p-4 sketch-border bg-white">
+            <div className="font-bold text-base mb-2 flex items-center gap-2">
+              <MapPin className="w-4 h-4 text-red-600" />
+              1. 用「Locker Concierge」查空櫃
+            </div>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              JR 東日本與東京 Metro 多數電子置物櫃都有連線！出發前用手機搜尋「コインロッカーなび」或 JR 站內的觸控螢幕，就能即時看到哪個出口還有大型空櫃，不用盲目繞圈。
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white">
+            <div className="font-bold text-base mb-2 flex items-center gap-2">
+              <Train className="w-4 h-4 text-blue-600" />
+              2. 往「冷門小出口」或「下一站」找
+            </div>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              像新宿站東口／南口永遠爆滿，但往「新南口」或都營地下鐵通道走 3 分鐘就常有空櫃；京都站則是 B1 地下東口、八條口側邊比中央口更好找。
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white">
+            <div className="font-bold text-base mb-2 flex items-center gap-2">
+              <Building className="w-4 h-4 text-amber-600" />
+              3. 直接開 ecbo cloak 預約店家
+            </div>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              支援繁體中文介面與信用卡付款！合作據點遍布 JR 車站內服務中心、卡拉 OK、百貨服務台與連鎖咖啡廳，現場出示 QR Code 拍照存證即可，完全不怕被偷或沒位。
+            </p>
+          </div>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Truck className="w-6 h-6 text-black" />
+          三、黑貓宅急便「寄飯店 / 寄機場」實戰教學
+        </h3>
+        <p className="mb-4 text-gray-700 leading-relaxed">
+          日本飯店幾乎 9 成以上都支援代寄黑貓宅急便（日本叫「宅急便 たっきゅうびん」），7-Eleven 與 FamilyMart 也能寄！只要記住以下 3 個時間差與填單重點，絕對不會寄丟或來不及：
+        </p>
+
+        <div className="space-y-4 mb-8">
+          <div className="p-4 bg-gray-50 sketch-border">
+            <h4 className="font-bold text-base mb-1 flex items-center gap-2">
+              <Clock className="w-4 h-4 text-black" />
+              1. 飯店寄飯店：務必抓「前一天下午截單前」寄出
+            </h4>
+            <p className="text-sm text-gray-700 leading-relaxed">
+              關東⇄關西（例如東京寄大阪/京都）正常為<strong>隔天送達</strong>。建議在退房前一天傍晚 16:00 前拿到飯店櫃檯寄件，只留一個小背包過夜，隔天退房就能直接搭車玩透透，晚上到新飯店時行李已經在房間等你了！
+            </p>
+          </div>
+
+          <div className="p-4 bg-gray-50 sketch-border">
+            <h4 className="font-bold text-base mb-1 flex items-center gap-2">
+              <AlertTriangle className="w-4 h-4 text-red-600" />
+              2. 黑貓「機場宅急便」要提前 2～3 天寄！
+            </h4>
+            <p className="text-sm text-gray-700 leading-relaxed">
+              用傳統黑貓寄到成田、羽田或關西機場，通常有<strong>提前 2 天（部分偏遠地區 3 天）的截單規定</strong>！如果你是最後一天才退房想當天在機場拿到，請改用專門的當日配送服務（如 <strong>Airporter</strong>、<strong>LuggAgent</strong> 或東京/關西車站的當日配送櫃檯），才不會人到機場行李還在半路上。
+            </p>
+          </div>
+
+          <div className="p-4 bg-gray-50 sketch-border">
+            <h4 className="font-bold text-base mb-1 flex items-center gap-2">
+              <Package className="w-4 h-4 text-green-700" />
+              3. 填單必寫「入住日期＋訂房人英文拼音」
+            </h4>
+            <p className="text-sm text-gray-700 leading-relaxed">
+              寄件前建議先問一下下一間飯店是否可代收（部分純無人自助民宿不代收包裹）。託運單上除了寫飯店地址電話，一定要在備註欄寫清楚<strong>「Check-in Date（入住日）」與「與護照相同的訂房人英文姓名」</strong>，飯店櫃檯才方便核對收件。
+            </p>
+          </div>
+        </div>
+
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-8">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2 text-red-800">
+            <AlertTriangle className="w-5 h-5" />
+            寄送＆寄放行李絕對要避開的 3 個地雷
+          </h4>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
+            <li><strong>行動電源＆打火機別放託運行李箱：</strong>寄往機場的行李箱若會直接進機場託運，請務必先把行動電源、鋰電池與備用電池拿出來隨身攜帶，避免在機場安檢被攔下開箱。</li>
+            <li><strong>投幣置物櫃「跨日加價」與 3 天上限：</strong>多數車站置物櫃以「跨午夜 00:00」或「凌晨 02:00」計算新的一天費用，連續放超過 3 天會被車站人員清空集中保管。</li>
+            <li><strong>硬殼行李箱直接寄送會微刮傷：</strong>黑貓宅急便不會幫行李箱包紙箱（可加購簡易防塵套約 ¥600），若是高單價鋁框行李箱，建議自備彈性防塵套再交寄。</li>
+          </ul>
+        </div>
+
+        <div className="bg-black text-white p-5 sketch-border mb-8">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2">
+            <Sparkles className="w-5 h-5 text-yellow-400" />
+            黑白飛省錢小結：把力氣留在逛街，別留給樓梯
+          </h4>
+          <p className="text-sm text-gray-200 leading-relaxed mb-3">
+            花個 ¥800 預約 ecbo cloak，或花 ¥2,500 把 29 吋大行李箱直接寄去下一間飯店，換算台幣不過 170～500 多元，就能換來一整天不用扛箱子找電梯的自由度！搭紅眼廉航早到或晚回時尤其值得投資。
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <a href="/go/tokyo" target="_blank" rel="noopener" className="inline-block bg-white text-black px-4 py-2 text-sm font-bold sketch-border hover:bg-yellow-300 transition-colors">
+              查看東京含稅甜甜價 →
+            </a>
+            <a href="/go/osaka" target="_blank" rel="noopener" className="inline-block bg-yellow-400 text-black px-4 py-2 text-sm font-bold sketch-border hover:bg-yellow-300 transition-colors">
+              查看大阪含稅甜甜價 →
+            </a>
+          </div>
+        </div>
+
+        <AffiliateFooter />
+      </>
+    )
+  },
+  {
     id: 'japan-100yen-shop-daiso-seria-3coins-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 日本百元店＆3COINS 掃貨全攻略】大創 Daiso / Seria / Can★Do / 3COINS 誰最值得逛？出國必買 ¥110 壓縮袋、三麗鷗小物與「標價不含稅」避坑指南！',
