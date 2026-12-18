@@ -57,7 +57,8 @@ export default function ArticleDetail() {
     const text = `${article.id} ${cleanTitle}`;
     const isKorea = /韓國|首爾|釜山|korea|seoul|busan|olive|wowpass/i.test(text);
     const isKansai = /大阪|京都|關西|環球|osaka|kyoto|kansai|usj/i.test(text);
-    const isShopping = /藥妝|退稅|電器|海關|行李|drugstore|tax-free|customs|baggage|appliances/i.test(text);
+    const isLuggageDelivery = /寄放行李|宅急便|置物櫃|airporter|ecbo|yamato|luggage-storage/i.test(text);
+    const isShopping = /藥妝|退稅|電器|海關|行李|超市|百元|3coins|drugstore|tax-free|customs|baggage|appliances|supermarket|100yen/i.test(text);
     const isHotel = /訂房|飯店|住宿|hotel/i.test(text);
     const isDrive = /自駕|租車|etc|car-rental|self-drive/i.test(text);
     const isTicket = /箱根|鎌倉|輕井澤|迪士尼|環球|吉卜力|周遊券|新幹線|hakone|kamakura|karuizawa|disney|usj|ghibli|haruka|icoca|pass/i.test(text);
@@ -66,6 +67,7 @@ export default function ArticleDetail() {
 
     if (isKorea) {
       return {
+        isLuggageDelivery,
         isShopping,
         isHotel,
         isDrive,
@@ -80,6 +82,7 @@ export default function ArticleDetail() {
     }
     if (isKansai) {
       return {
+        isLuggageDelivery,
         isShopping,
         isHotel,
         isDrive,
@@ -93,6 +96,7 @@ export default function ArticleDetail() {
       };
     }
     return {
+      isLuggageDelivery,
       isShopping,
       isHotel,
       isDrive,
@@ -360,6 +364,23 @@ export default function ArticleDetail() {
                 </a>
               </div>
             </>
+          ) : contextOffer.isLuggageDelivery ? (
+            <>
+              <span className="font-bold text-gray-800">
+                🧳 不想扛行李擠電車？線上直接預訂機場快線 / 行李配送或可代收飯店：
+              </span>
+              <div className="flex items-center gap-3 font-black flex-wrap">
+                <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-700 hover:text-black">
+                  Klook 行李配送・機場快線 →
+                </a>
+                <a href="/go/agoda" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black">
+                  Agoda 飯店比價 →
+                </a>
+                <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
+                  吃到飽 eSIM →
+                </a>
+              </div>
+            </>
           ) : contextOffer.isHotel ? (
             <>
               <span className="font-bold text-gray-800">
@@ -517,7 +538,7 @@ export default function ArticleDetail() {
                 rel="noopener noreferrer"
                 className="sketch-border px-3 py-2 bg-orange-50/60 hover:bg-orange-100/80 transition-colors flex items-center justify-between font-bold text-orange-950"
               >
-                <span>🎟️ Klook 票券/周遊券</span>
+                <span>{contextOffer.isLuggageDelivery ? '🧳 Klook 行李寄送/接送' : '🎟️ Klook 票券/周遊券'}</span>
                 <ArrowRight className="w-3.5 h-3.5 shrink-0" />
               </a>
             )}
