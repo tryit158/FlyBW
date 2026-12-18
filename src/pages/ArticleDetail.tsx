@@ -58,7 +58,7 @@ export default function ArticleDetail() {
     const isKorea = /韓國|首爾|釜山|korea|seoul|busan|olive|wowpass/i.test(text);
     const isKansai = /大阪|京都|關西|環球|osaka|kyoto|kansai|usj/i.test(text);
     const isLuggageDelivery = /寄放行李|宅急便|置物櫃|airporter|ecbo|yamato|luggage-storage/i.test(text);
-    const isShopping = /藥妝|退稅|電器|海關|行李|超市|百元|3coins|drugstore|tax-free|customs|baggage|appliances|supermarket|100yen/i.test(text);
+    const isShopping = /藥妝|退稅|電器|海關|行李|超市|百元|3coins|防寒|滑雪|打包|手提|託運|超重|7kg|drugstore|tax-free|customs|baggage|appliances|supermarket|100yen|winter|ski|packing|carry-on/i.test(text);
     const isHotel = /訂房|飯店|住宿|hotel/i.test(text);
     const isDrive = /自駕|租車|etc|car-rental|self-drive/i.test(text);
     const isTicket = /箱根|鎌倉|輕井澤|迪士尼|環球|吉卜力|周遊券|新幹線|hakone|kamakura|karuizawa|disney|usj|ghibli|haruka|icoca|pass/i.test(text);
@@ -367,11 +367,14 @@ export default function ArticleDetail() {
           ) : contextOffer.isLuggageDelivery ? (
             <>
               <span className="font-bold text-gray-800">
-                🧳 不想扛行李擠電車？線上直接預訂機場快線 / 行李配送或可代收飯店：
+                🧳 寄行李怕刮傷／想直接機場配送？行前先備齊：
               </span>
               <div className="flex items-center gap-3 font-black flex-wrap">
                 <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-700 hover:text-black">
                   Klook 行李配送・機場快線 →
+                </a>
+                <a href="/go/luggage" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black">
+                  行李防塵套・電子秤 (蝦皮) →
                 </a>
                 <a href="/go/agoda" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black">
                   Agoda 飯店比價 →
@@ -412,11 +415,11 @@ export default function ArticleDetail() {
           ) : contextOffer.isShopping ? (
             <>
               <span className="font-bold text-gray-800">
-                🧳 怕掃貨回程行李超重被罰錢？行前先備好必買裝備：
+                🧳 怕掃貨超重被罰錢或防寒裝備還沒買齊？行前先備好：
               </span>
-              <div className="flex items-center gap-3 font-black">
+              <div className="flex items-center gap-3 font-black flex-wrap">
                 <a href="/go/luggage" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black">
-                  隨身行李秤優惠 →
+                  行李箱防塵套・壓縮袋・電子秤 (蝦皮) →
                 </a>
                 <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
                   吃到飽 eSIM →
