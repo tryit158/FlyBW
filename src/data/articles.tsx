@@ -27,9 +27,9 @@ export const AffiliateFooter = () => (
 
     <div className="grid md:grid-cols-3 gap-4 mb-8">
       <a href="/go/luggage" target="_blank" rel="noopener" className="sketch-border p-4 hover:bg-yellow-50 transition-colors bg-white group">
-        <div className="font-bold text-lg mb-2 text-yellow-700">1. 行李秤 & 收納神器</div>
-        <p className="text-sm text-gray-600 mb-4">不想在櫃檯前大粒汗小粒汗？帶個行李秤最安心，超生火的壓縮袋/早鳥旅遊神物都在這！</p>
-        <span className="text-sm font-bold underline decoration-wavy underline-offset-4 group-hover:text-yellow-600">探索早鳥優惠區</span>
+        <div className="font-bold text-lg mb-2 text-yellow-700">1. 行李防塵套 & 壓縮收納神器</div>
+        <p className="text-sm text-gray-600 mb-4">寄黑貓怕刮傷箱子、怕廉航超重被罰錢？電子行李秤、真空壓縮袋與防塵保護套行前先備齊！</p>
+        <span className="text-sm font-bold underline decoration-wavy underline-offset-4 group-hover:text-yellow-600">看蝦皮熱銷旅遊裝備 →</span>
       </a>
       <a href="/go/esim" target="_blank" rel="noopener" className="sketch-border p-4 hover:bg-blue-50 transition-colors bg-white group">
         <div className="font-bold text-lg mb-2 text-blue-700">2. 吃到飽網卡/eSIM</div>
