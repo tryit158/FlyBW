@@ -47,6 +47,157 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-yen-coins-self-checkout-suica-clear-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本零錢硬幣清零全攻略】回國前 1 円、5 円硬幣堆滿錢包怎麼花？超商/超市自助結帳機直接「整把倒進去」、Suica 10 円加值與免被白眼神招！',
+    author: '黑白飛特派團隊',
+    readTime: '9 分鐘',
+    image: 'https://images.unsplash.com/photo-1580519542036-c47de6196ba5?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本旅遊日圓硬幣1円5円零錢清零攻略超商超市自助結帳機Suica加值',
+    badge: '零錢清零神招',
+    excerpt: '去日本旅遊最後一天最崩潰的困擾之一，就是錢包裡塞滿超重的 1 円、5 円、10 円日圓硬幣，帶回台灣銀行又不能換！其實根本不用在櫃檯一個一個數錢怕店員白眼：7-Eleven 的半自助結帳機、日本超市自助收銀機都有「硬幣投入口」，可以直接把整把零錢倒進去自動數錢；還有 JR 車站售票機 ¥10 起跳儲值 Suica/PASMO、機場扭蛋與伴手禮補差額實戰技巧，一篇教你回國前把日圓硬幣清到 0 元！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            告別超重零錢包
+          </div>
+          <h4 className="text-lg font-bold mb-3 flex items-center gap-2">
+            <Coins className="w-5 h-5 text-amber-700" />
+            一句話先看懂：日本 1 円、5 円零錢最快清零 3 招
+          </h4>
+          <ul className="space-y-2 text-sm text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>第一名神招「超商 / 超市自助結帳機」：</strong>7-Eleven 的「半自助付款機」與 AEON、Lopia、Life 等日本超市自助收銀台，都有寬口硬幣投入口，可以<strong>整把零錢直接倒進去</strong>自動點算！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>第二名「車站儲值 Suica / PASMO」：</strong>10 円、50 円、100 円、500 円硬幣，在支援「10 円單位加值」的藍色/紫色 JR 或私鐵售票機（或精算機），能一次全部存進交通卡！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>台灣銀行不收外幣硬幣：</strong>回台灣後銀行<strong>只收紙鈔、不收任何日圓硬幣</strong>，一定要在進機場安檢前把硬幣花光或存進 IC 卡。</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <ShoppingBag className="w-6 h-6 text-black" />
+          一、日本 5 種日圓硬幣清零管道實測比較
+        </h3>
+        <p className="mb-4 text-gray-700 leading-relaxed">
+          日本消費稅常出現 ¥108、¥216、¥538 這類尾數，只要付一次大鈔就會找回一堆 1 円、5 円鋁幣與銅幣。回國前一天只要依照你手上的硬幣種類選對管道，1 分鐘就能讓錢包變輕：
+        </p>
+
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">處理方式</th>
+                <th className="p-3 border border-black">可消化硬幣</th>
+                <th className="p-3 border border-black">操作難易度</th>
+                <th className="p-3 border border-black">實測心得與限制</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">超商 / 超市自助機<br /><span className="text-xs font-normal text-amber-700">7-11・AEON・Life</span></td>
+                <td className="p-3 font-bold text-green-700">1円～500円 全收</td>
+                <td className="p-3 font-bold">★ 最簡單</td>
+                <td className="p-3">店員刷完條碼後自己到螢幕旁投幣，不用面對店員數錢壓力；注意單次上限約 20～30 枚避免卡幣。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">交通卡 10 円加值<br /><span className="text-xs font-normal text-gray-500">Suica / PASMO / ICOCA</span></td>
+                <td className="p-3 font-bold">10円 / 50円 / 100円 / 500円</td>
+                <td className="p-3">★ 簡單</td>
+                <td className="p-3">部分東京 Metro / 私鐵售票機或便利商店櫃檯支援 ¥10 起跳儲值，不收 1 円與 5 円。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">機場免稅店「零錢＋刷卡」<br /><span className="text-xs font-normal text-gray-500">伴手禮/星巴克</span></td>
+                <td className="p-3 font-bold">1円～500円 全收</td>
+                <td className="p-3">★★ 中等</td>
+                <td className="p-3">出境後最後一關！買白色戀人、ROYCE 或星巴克時先把硬幣全付掉，剩下差額直接刷信用卡。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">Pocket Change 兌換機<br /><span className="text-xs font-normal text-gray-500">機場/車站設置</span></td>
+                <td className="p-3 font-bold">1円～500円 全收</td>
+                <td className="p-3">★ 最無腦</td>
+                <td className="p-3">直接把硬幣倒進機器，可轉成 Suica（實體卡）或公益捐款，但換匯匯率偏低、較適合清少量小幣。</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">機場扭蛋 / 募捐箱<br /><span className="text-xs font-normal text-gray-500">出境大廳前</span></td>
+                <td className="p-3 font-bold">100円（扭蛋）<br /><span className="text-xs font-normal text-gray-500">1円・5円（捐款）</span></td>
+                <td className="p-3">★ 簡單</td>
+                <td className="p-3">100 円多剛好拿來扭最後幾顆機場限定扭蛋；零星 1 円、5 円可直接投入安檢旁的紅十字捐款箱。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Lightbulb className="w-6 h-6 text-black" />
+          二、超商＆超市「倒零錢不卡機」3 個內行細節
+        </h3>
+        <div className="grid md:grid-cols-3 gap-4 mb-8">
+          <div className="p-4 sketch-border bg-white">
+            <div className="font-bold text-base mb-2 flex items-center gap-2">
+              <Receipt className="w-4 h-4 text-amber-700" />
+              1. 認明 7-11「半自助機」
+            </div>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              日本 7-Eleven 多數門市都已換成「店員掃條碼、客人自己按螢幕付款」的半自助機台。選「現金（Cash）」後直接把零錢投入右下方投幣槽，多出來的錢機器還會自動幫你把小硬幣合併找成大面額（例如投 15 個 1 円找回 1 個 10 円 + 1 個 5 円）！
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white">
+            <div className="font-bold text-base mb-2 flex items-center gap-2">
+              <AlertTriangle className="w-4 h-4 text-red-600" />
+              2. 一次別倒超過 20～30 枚
+            </div>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              很多自助結帳機設有「單次投幣枚數上限」（日本法律規定同面額硬幣單筆支付上限也是 20 枚）。如果整把倒超過 30 枚容易造成感應器卡幣亮紅燈，建議分兩把慢慢倒進去最順暢！
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white">
+            <div className="font-bold text-base mb-2 flex items-center gap-2">
+              <CreditCard className="w-4 h-4 text-blue-600" />
+              3. 超額部分可「現金＋刷卡」嗎？
+            </div>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              注意！多數超商自助機<strong>不支援</strong>「先投零錢再刷信用卡補差額」，必須整筆用現金（零錢＋紙鈔）結清；只有百貨公司、藥妝店或機場免稅店人工櫃檯，才可請店員先收走全部零錢、餘額改刷信用卡。
+            </p>
+          </div>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Train className="w-6 h-6 text-black" />
+          三、Suica / ICOCA 零錢加值密技（10 円起跳！）
+        </h3>
+        <div className="p-5 bg-gray-50 sketch-border mb-8 space-y-3 text-sm text-gray-800 leading-relaxed">
+          <p>
+            很多人以為儲值西瓜卡（Suica / PASMO / ICOCA）一次最少都要 ¥1,000，其實不對！
+          </p>
+          <ul className="list-disc pl-5 space-y-1.5">
+            <li><strong>私鐵與地鐵售票機：</strong>像東京 Metro、都營地下鐵、東急電鐵等部分機台，點選「チャージ（Charge）」後會有<strong>「10 円單位指定加值」</strong>按鈕，可以把手上的 10 円、50 円、100 円硬幣全部投進去儲值！</li>
+            <li><strong>超商櫃檯儲值（更直覺）：</strong>在 7-Eleven 或 Lawson 結帳前跟店員說「Suica Charge（スイカ チャージ）」，直接把整把 10 円／50 円／100 円拿出來算好金額（例如 ¥380）儲進卡裡，之後綁在 iPhone Apple Pay 裡就能一直用，完全不會過期浪費！</li>
+            <li><strong>實體卡精算機小技巧：</strong>進站搭車若刷餘額不足，去「のりこし精算機」補票時也可以把零錢投進去抵扣。</li>
+          </ul>
+        </div>
+
+        <div className="bg-black text-white p-5 sketch-border mb-4">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2">
+            <Sparkles className="w-5 h-5 text-yellow-400" />
+            黑白飛省錢小結：日本購物其實能直接「零錢變無感」
+          </h4>
+          <p className="text-sm text-gray-200 leading-relaxed">
+            平常逛街買飲料或搭車盡量用 iPhone 綁定 Suica 或高回饋信用卡感應，就能少拿 8 成的找零硬幣；最後兩天真的累積了一堆 1 円、5 円，進一趟 7-Eleven 或超市自助結帳機直接整把倒進去買宵夜飲料，回國前就能輕鬆把零錢包清空到 0 元！
+          </p>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'japan-luggage-storage-ecbo-cloak-yamato-delivery-guide-2026',
     category: '行李圖解',
     title: '【2026-2027 日本自由行寄放行李＆宅急便全攻略】車站置物櫃全滿怎麼辦？ecbo cloak 預約、黑貓宅急便 vs Airporter 當日飯店＆機場寄送實測！',
