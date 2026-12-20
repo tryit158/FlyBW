@@ -58,7 +58,7 @@ export default function ArticleDetail() {
     const isKorea = /韓國|首爾|釜山|korea|seoul|busan|olive|wowpass/i.test(text);
     const isKansai = /大阪|京都|關西|環球|osaka|kyoto|kansai|usj/i.test(text);
     const isLuggageDelivery = /寄放行李|宅急便|置物櫃|airporter|ecbo|yamato|luggage-storage/i.test(text);
-    const isShopping = /藥妝|退稅|電器|海關|行李|超市|百元|3coins|防寒|滑雪|打包|手提|託運|超重|7kg|drugstore|tax-free|customs|baggage|appliances|supermarket|100yen|winter|ski|packing|carry-on/i.test(text);
+    const isShopping = /藥妝|退稅|電器|海關|行李|超市|百元|3coins|防寒|滑雪|打包|手提|託運|超重|7kg|行動電源|充電|鋰電池|drugstore|tax-free|customs|baggage|appliances|supermarket|100yen|winter|ski|packing|carry-on|powerbank/i.test(text);
     const isHotel = /訂房|飯店|住宿|hotel/i.test(text);
     const isDrive = /自駕|租車|etc|car-rental|self-drive/i.test(text);
     const isTicket = /箱根|鎌倉|輕井澤|迪士尼|環球|吉卜力|周遊券|新幹線|hakone|kamakura|karuizawa|disney|usj|ghibli|haruka|icoca|pass/i.test(text);

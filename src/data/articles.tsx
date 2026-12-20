@@ -47,6 +47,146 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-korea-powerbank-flight-rules-wh-chargespot-2026',
+    category: '行李圖解',
+    title: '【2026-2027 日韓行動電源上飛機全攻略】禁放頭頂置物櫃、強制夾鏈袋＆Wh 換算表！沒印規格直接被沒收，附日本 ChargeSPOT 租借實測！',
+    author: '黑白飛特派團隊',
+    readTime: '10 分鐘',
+    image: 'https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本韓國行動電源鋰電池上飛機規定Wh換算夾鏈袋ChargeSPOT租借攻略',
+    badge: '搭機防沒收必讀',
+    excerpt: '飛韓國、日本注意了！2026 年起日韓與台灣多家航空全面收緊行動電源上機規範：飛韓國（大韓、韓亞、濟州、釜山、德威等）嚴禁把行動電源放進頭頂上方置物櫃，且必須用透明夾鏈袋或絕緣保護套個別裝好；日本安檢則是只要機身「沒有清楚印出 Wh 或 mAh 標示」（包含字體磨損看不見），現場直接沒收不准帶上機！本篇完整整理 Wh 瓦時換算公式、100Wh～160Wh 數量限制、充電線／無線電捲棒避雷，以及忘記帶時日本超商 ChargeSPOT 租借實測！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            安檢現場最常被丟
+          </div>
+          <h4 className="text-lg font-bold mb-3 flex items-center gap-2">
+            <BatteryCharging className="w-5 h-5 text-amber-700" />
+            一句話先看懂：2026-2027 帶行動電源飛日韓 3 大鐵則
+          </h4>
+          <ul className="space-y-2 text-sm text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>一律「只能手提隨身」，嚴禁託運＋禁放頭頂櫃：</strong>所有行動電源與備用鋰電池都<strong>不能放託運行李箱</strong>；飛韓國航班更規定<strong>不能放上方頭頂行李架</strong>，必須放隨身包包或前方座椅下，且在機上禁止使用或對行動電源充電（視各航司最新公告）。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>機身「沒有清楚標示 Wh / mAh」直接沒收：</strong>日本與台灣機場安檢都會翻看行動電源背面印刷！字體磨光、雜牌無標示、或買來就沒印容量的款式，安檢有權現場丟棄。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>飛韓國建議自備「透明夾鏈袋」或絕緣套：</strong>韓國航空規定每顆行動電源需單獨絕緣包裝（透明夾鏈袋、保護套或貼絕緣膠帶遮住 USB 接孔），避免金屬摩擦短路。</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Zap className="w-6 h-6 text-black" />
+          一、行動電源容量（Wh）怎麼算？帶幾顆才安全？
+        </h3>
+        <p className="mb-4 text-gray-700 leading-relaxed">
+          民航局與國際航空規範都是看<strong>「瓦時（Wh）」</strong>而不是只看 mAh！換算公式非常簡單：<strong>Wh ＝ (mAh ÷ 1,000) × 電壓 (V)</strong>（一般行動電源內部電芯標稱電壓多為 <code>3.7V</code> 或 <code>3.85V</code>）：
+        </p>
+
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">常見標示容量</th>
+                <th className="p-3 border border-black">換算瓦時（以 3.7V 計）</th>
+                <th className="p-3 border border-black">航空攜帶規定</th>
+                <th className="p-3 border border-black">實務建議</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">10,000 mAh</td>
+                <td className="p-3 font-bold text-green-700">約 37 Wh</td>
+                <td className="p-3">≤ 100 Wh 免申請可帶</td>
+                <td className="p-3">最推薦尺寸！輕巧好放隨身包，一般限帶多顆（通常 2～5 顆內依各航司規定）。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">20,000 mAh</td>
+                <td className="p-3 font-bold text-green-700">約 74 Wh</td>
+                <td className="p-3">≤ 100 Wh 免申請可帶</td>
+                <td className="p-3">免申報的甜蜜上限，兩支手機出國整天夠充，注意背面字體別磨花。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">27,000 mAh ～ 30,000 mAh</td>
+                <td className="p-3 font-bold text-amber-700">約 100 ～ 111 Wh</td>
+                <td className="p-3">100～160 Wh 需航空公司同意</td>
+                <td className="p-3"><strong>地雷區！</strong>超過 100 Wh 最多只能帶 2 顆且須在報到櫃檯申報核准，飛韓國部分廉航甚至不收超過 100Wh！</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">40,000 mAh 以上 / 露營電源</td>
+                <td className="p-3 font-bold text-red-700">超過 160 Wh</td>
+                <td className="p-3 font-bold text-red-700">嚴禁手提＆嚴禁託運</td>
+                <td className="p-3">完全無法帶上任何客機，買前務必看清楚規格。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Plane className="w-6 h-6 text-black" />
+          二、韓國 vs 日本搭機最新差別（2026-2027 實戰重點）
+        </h3>
+        <div className="grid md:grid-cols-2 gap-4 mb-8">
+          <div className="p-5 sketch-border bg-white">
+            <div className="font-bold text-lg mb-2 flex items-center gap-2 text-indigo-900">
+              🇰🇷 飛韓國（仁川 / 金浦 / 釜山）最新規定
+            </div>
+            <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-700 leading-relaxed">
+              <li><strong>禁放頭頂置物櫃：</strong>韓國國土交通部與各大韓籍航空（大韓、韓亞、濟州、釜山、德威、易斯達、真航空）嚴格要求行動電源必須放在<strong>隨身口袋、座位前方置物袋或腳邊隨身包</strong>，方便機組員第一時間發現異常。</li>
+              <li><strong>強制單獨絕緣保護：</strong>每顆行動電源需裝入<strong>獨立透明夾鏈袋</strong>，或保護套／用膠帶封住金屬插孔，不能跟鑰匙、硬幣混丟在包裡。</li>
+              <li><strong>機上禁止充放電：</strong>部分韓籍航司已禁止在機上使用行動電源替手機充電，也禁止插機上 USB 孔替行動電源充電，建議登機前先充飽手機。</li>
+            </ul>
+          </div>
+          <div className="p-5 sketch-border bg-white">
+            <div className="font-bold text-lg mb-2 flex items-center gap-2 text-rose-900">
+              🇯🇵 飛日本（成田 / 羽田 / 關西 / 福岡）實測重點
+            </div>
+            <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-700 leading-relaxed">
+              <li><strong>無規格標示直接丟棄：</strong>日本安檢對「機身外殼印刷」抓得非常嚴，如果外殼沒有清楚寫明 <code>mAh</code> 與 <code>Wh</code>（或外殼貼滿貼紙蓋住規格、字跡磨損），安檢人員會直接請你放棄丟棄。</li>
+              <li><strong>自帶「不可拆卸電池」無線離子夾：</strong>日本安檢最大地雷！<strong>內建鋰電池無法拔除的無線離子夾／電捲棒</strong>，既不能託運也不能手提（直接沒收），一定要帶<strong>插電式</strong>或<strong>電池可拔出隨身帶</strong>的款式。</li>
+              <li><strong>手持小風扇（含鋰電池）：</strong>可手提上機，但同樣不能放託運行李箱（若電池可拆卸需拆下隨身帶）。</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Smartphone className="w-6 h-6 text-black" />
+          三、如果行動電源被沒收或忘了帶：日本「ChargeSPOT」救命實測
+        </h3>
+        <div className="p-5 bg-gray-50 sketch-border mb-8 space-y-3 text-sm text-gray-800 leading-relaxed">
+          <p>
+            萬一行動電源在機場安檢被攔下，或在日本玩到一半手機快沒電，<strong>完全不用花台幣 1,000 多元在電器行重買一顆</strong>！日本各地便利商店、車站跟百貨公司到處都有共享行動電源 <strong>ChargeSPOT</strong>：
+          </p>
+          <ul className="list-disc pl-5 space-y-1.5">
+            <li><strong>台灣手機直接免下載 App 借：</strong>用台灣的 <strong>LINE（LINE 內建 ChargeSPOT 小程式）</strong> 或事先下載 ChargeSPOT App 綁定信用卡／Apple Pay，到日本 7-Eleven、FamilyMart、Lawson 就能直接掃 QR Code 租借！</li>
+            <li><strong>自帶三合一線超方便：</strong>機身內建 Lightning、USB-C（Type-C）與 Micro-USB 線，iPhone 15/16/17 與舊款都能直接充。</li>
+            <li><strong>參考費用：</strong>日本租借前 1 小時內約 ¥165（未滿 3 小時約 ¥330～¥430），還可以直接<strong>甲地借、乙地還</strong>，回飯店或車站找一台機器插回去就結束計費，比買一顆只用兩天的雜牌行動電源划算太多。</li>
+          </ul>
+        </div>
+
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-4">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2 text-red-800">
+            <ShieldAlert className="w-5 h-5" />
+            出門前 10 秒檢查清單：避免在機場當場心痛丟掉
+          </h4>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
+            <li><strong>翻到背面看一次：</strong>確認 <code>Wh</code> 或 <code>mAh</code>＋<code>V</code> 印刷清晰沒被磨掉（若快磨掉，趁出發前換一顆有國家認證＋清楚標示的 10,000mAh 行動電源）。</li>
+            <li><strong>準備 2 個透明夾鏈袋：</strong>把行動電源與備用相機電池各裝一袋放進隨身背包，過台灣與日韓安檢一秒過關。</li>
+            <li><strong>檢查電動牙刷／刮鬍刀／無線美髮器：</strong>含鋰電池且不能拔電池的家電，務必看清楚航空規定；最保險就是帶<strong>插電式</strong>或<strong>傳統 3 號/4 號乾電池款</strong>。</li>
+          </ul>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'japan-yen-coins-self-checkout-suica-clear-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 日本零錢硬幣清零全攻略】回國前 1 円、5 円硬幣堆滿錢包怎麼花？超商/超市自助結帳機直接「整把倒進去」、Suica 10 円加值與免被白眼神招！',
