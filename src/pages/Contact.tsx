@@ -42,7 +42,7 @@ export default function Contact() {
           <Mail className="w-8 h-8 mb-3 text-indigo-600" />
           <h3 className="font-bold text-lg mb-1">電子郵件</h3>
           <p className="text-gray-600 text-xs mb-3">商業合作邀約與品牌推廣：</p>
-          <a href="mailto:Tryit158@gmail.com?subject=%E3%80%90%E9%BB%91%E7%99%BD%E9%A3%9B%E5%90%88%E4%BD%9C%E6%B4%BD%E8%A9%A2%E3%80%91" className="text-indigo-600 font-bold hover:underline text-sm mt-auto">Tryit158@gmail.com</a>
+          <a href="mailto:lisathy44@gmail.com?subject=%E3%80%90%E9%BB%91%E7%99%BD%E9%A3%9B%E5%90%88%E4%BD%9C%E6%B4%BD%E8%A9%A2%E3%80%91" className="text-indigo-600 font-bold hover:underline text-sm mt-auto">lisathy44@gmail.com</a>
         </div>
       </div>
 
@@ -58,7 +58,7 @@ export default function Contact() {
             const message = (form.elements.namedItem('message') as HTMLTextAreaElement)?.value || '';
             const subject = encodeURIComponent(`【黑白飛網站留言】來自 ${name} 的訊息`);
             const body = encodeURIComponent(`姓名：${name}\n電子信箱：${email}\n\n留言內容：\n${message}`);
-            window.location.href = `mailto:Tryit158@gmail.com?subject=${subject}&body=${body}`;
+            window.location.href = `mailto:lisathy44@gmail.com?subject=${subject}&body=${body}`;
           }}
         >
           <div>
