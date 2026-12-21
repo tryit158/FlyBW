@@ -47,6 +47,134 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-hotel-coin-laundry-packing-7kg-guide-2026',
+    category: '行李圖解',
+    title: '【2026-2027 日本自助洗衣全攻略】玩 7 天只帶 3 套衣服免買託運！飯店洗烘衣機 vs 街邊 Coin Laundry 實測、日文按鈕圖解與不烘縮水避雷！',
+    author: '黑白飛特派團隊',
+    readTime: '10 分鐘',
+    image: 'https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本自助洗衣飯店投幣洗衣機CoinLaundry日文按鈕圖解省行李託運攻略',
+    badge: '7kg免託運神招',
+    excerpt: '搭廉航飛日本不想多花 NT$ 2,500～3,500 買來回託運行李？其實日本幾乎所有商務飯店（東橫INN、APA、Dormy Inn、相鐵）與街邊巷口都有超乾淨的投幣式自助洗烘衣機（Coin Laundry）！只要帶 3 天份換洗衣物，花 ¥400～¥600 洗＋烘 1 小時直接穿出門，不僅行李箱空出大半空間塞戰利品，回國還不用洗一大堆臭衣服！本篇一次教你看懂日本洗烘機日文按鈕、自動投入洗劑判定、房間電視看剩餘時間密技，以及防縮水＆防被拿走避雷！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            省下 NT$3,000 託運費
+          </div>
+          <h4 className="text-lg font-bold mb-3 flex items-center gap-2">
+            <RefreshCw className="w-5 h-5 text-amber-700" />
+            一句話先看懂：日本自助洗衣 3 大省錢省力真相
+          </h4>
+          <ul className="space-y-2 text-sm text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>只帶 3 套衣服＋善用洗烘，7 天行程照樣輕裝 7kg 出門：</strong>冬天大衣外套重複穿，貼身衣物與上衣每 3 天洗一次，省下的行李空間全部拿來裝日本藥妝與零食！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>多數新式機台「洗劑自動投入」免自己買：</strong>現代連鎖飯店（如東橫INN、Dormy Inn、三井花園、相鐵 Fresa Inn）與 24H 街邊 Coin Laundry 多已內建自動加洗劑功能，投幣按下就開始，不必特地買大罐洗衣精。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>街邊 24H「Coin Laundry」烘衣火力完勝飯店：</strong>如果帶比較厚的帽 T 或牛仔褲，巷口大型獨立自助洗衣店（¥100 烘 8～10 分鐘）比飯店小型機更容易一次全乾！</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Building className="w-6 h-6 text-black" />
+          一、飯店洗衣機 vs 街邊 Coin Laundry 怎麼選？
+        </h3>
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">比較項目</th>
+                <th className="p-3 border border-black">商務飯店投幣洗衣機</th>
+                <th className="p-3 border border-black">街邊 24H Coin Laundry</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">參考價格</td>
+                <td className="p-3">洗衣 ¥300～¥400<br />烘衣 ¥100 / 30 分鐘（或洗脫烘一體 ¥500～¥600）</td>
+                <td className="p-3">洗脫烘一體中型機約 ¥700～¥1,000<br />單獨大型烘乾機 ¥100 / 8～10 分鐘</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">最大優點</td>
+                <td className="p-3 font-bold text-green-700">穿著睡衣搭電梯就能洗！部分飯店還能從房間電視看「剩餘幾分鐘」＆「哪台空著」。</td>
+                <td className="p-3 font-bold text-blue-700">工業級瓦斯烘衣機火力超猛，厚帽 T、羽絨衣、全家四天份衣物 30 分鐘徹底烘乾！</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">常見痛點</td>
+                <td className="p-3">晚上 21:00～23:00 尖峰時段常排滿；小台烘衣機烘 30 分鐘領口袖口常還微濕。</td>
+                <td className="p-3">需走去附近巷口（Google Maps 搜「コインランドリー」即找得到），且多為純日文或簡圖介面。</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">推薦對象</td>
+                <td className="p-3">1～2 人輕裝旅遊、只洗貼身衣物與薄上衣</td>
+                <td className="p-3">親子家庭 3～4 人、冬天厚衣物、飯店機台全滿時</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Sparkles className="w-6 h-6 text-black" />
+          二、日本投幣洗衣機「日文按鈕＆功能」秒懂對照表
+        </h3>
+        <p className="mb-4 text-gray-700 leading-relaxed">
+          面對全機日文面板不用慌！只要認得下面這幾個核心漢字與假名，10 秒就能操作完成：
+        </p>
+        <div className="grid sm:grid-cols-2 gap-4 mb-8">
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base border-b border-dashed border-gray-300 pb-1">
+              🧼 常見行程模式（コース）
+            </div>
+            <p><strong>• 洗濯＋乾燥（標準）：</strong>全自動「洗＋脫＋烘」，最省事（約 100～120 分鐘）。</p>
+            <p><strong>• 洗濯のみ：</strong>只洗脫不烘（約 35 分鐘），怕縮水的衣服選這個，回房開除濕機/冷氣吹一晚就乾。</p>
+            <p><strong>• 乾燥のみ：</strong>純烘衣（通常 ¥100 可烘 10～30 分鐘）。</p>
+            <p><strong>• 槽洗浄 / ドラム洗浄：</strong>「免費洗淨洗衣槽」按鈕！投幣前按一次會先沖洗滾筒 1～2 分鐘再放衣服，潔癖族必用！</p>
+          </div>
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base border-b border-dashed border-gray-300 pb-1">
+              🔐 密碼鎖與洗劑（暗証番号・洗剤）
+            </div>
+            <p><strong>• 洗剤自動投入：</strong>表示機器會自己加洗衣精與柔軟精，<strong>千萬不要自己再倒洗衣粉</strong>，會滿出泡泡！</p>
+            <p><strong>• 暗証番号（あんしょうばんごう）：</strong>飯店滾筒機常見的 4 位數取衣密碼鎖！設定好密碼才不會被下一個急著洗的人打開拿出來。</p>
+            <p><strong>• 両替機（りょうがえき）：</strong>兌幣機，只收 ¥1,000 鈔票換 ¥100 硬幣（部分新機已支援 Suica/PayPay）。</p>
+          </div>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Clock className="w-6 h-6 text-black" />
+          三、內行人私藏 3 招：洗得更乾淨、不怕縮水又不浪費時間
+        </h3>
+        <div className="p-5 bg-gray-50 sketch-border mb-8 space-y-3 text-sm text-gray-800 leading-relaxed">
+          <ul className="list-disc pl-5 space-y-2">
+            <li><strong>先用房間電視看「ランドリー使用状況」：</strong>像 APA、Dormy Inn、東橫INN 等多數分店，打開房間電視首頁就能即時看到「幾號機還要幾分鐘完成」，不用白跑一趟洗衣間乾等！</li>
+            <li><strong>自備 2 個小洗衣袋＋折疊衣架：</strong>從台灣帶 2 個平價網狀洗衣袋，把貼身衣物與襪子裝袋再丟進公用洗衣機，既衛生又能防止勾紗變形；怕高溫烘乾縮水的發熱衣或針織衫，洗完直接拿回房間掛在空調出風口或浴室抽風機下，一晚就全乾。</li>
+            <li><strong>設定手機倒數計時提早 3 分鐘下樓：</strong>飯店洗衣間尖峰時間常有人等機台，若洗完超過 15 分鐘沒人領，有的飯店工作人員或下一位房客會幫忙拿出來放籃子，設個鬧鐘準時取衣最安心。</li>
+          </ul>
+        </div>
+
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-4">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2 text-red-800">
+            <AlertTriangle className="w-5 h-5" />
+            使用日本自助洗衣一定要避開的 3 個地雷
+          </h4>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
+            <li><strong>塞太滿一定烘不乾：</strong>洗衣量建議只裝到滾筒 <strong>6～7 分滿</strong>，塞爆不僅洗不乾淨，烘衣熱風吹不進去，多投好幾個 ¥100 還是濕的。</li>
+            <li><strong>先確認口袋有沒有日圓硬幣／發票／護唇膏：</strong>日本感熱紙收據或 1 円硬幣掉進機台容易卡住排水閥，丟進去前務必翻一次口袋。</li>
+            <li><strong>部分街邊舊店「不找零」且兌幣機只吃千圓鈔：</strong>身上不要只帶 ¥10,000 大鈔去洗衣店，記得先在超商買瓶水找開成 ¥1,000 紙鈔或 ¥100 硬幣。</li>
+          </ul>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'japan-korea-powerbank-flight-rules-wh-chargespot-2026',
     category: '行李圖解',
     title: '【2026-2027 日韓行動電源上飛機全攻略】禁放頭頂置物櫃、強制夾鏈袋＆Wh 換算表！沒印規格直接被沒收，附日本 ChargeSPOT 租借實測！',
