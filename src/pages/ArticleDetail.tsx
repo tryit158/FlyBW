@@ -79,7 +79,9 @@ export default function ArticleDetail() {
         hotelLink: '/go/hotel-seoul',
         hotelLabel: 'Trip.com 首爾住宿',
         hkFlightLink: '/go/hk-seoul',
-        hkFlightLabel: '🇭🇰 香港出發首爾特價'
+        hkFlightLabel: '🇭🇰 香港出發首爾特價',
+        esimLink: '/go/esim',
+        esimLabel: 'JOYTEL 韓國/日韓 eSIM'
       };
     }
     if (isKansai) {
@@ -95,7 +97,9 @@ export default function ArticleDetail() {
         hotelLink: '/go/hotel-osaka',
         hotelLabel: 'Trip.com 大阪/京都飯店',
         hkFlightLink: '/go/hk-osaka',
-        hkFlightLabel: '🇭🇰 香港出發大阪特價'
+        hkFlightLabel: '🇭🇰 香港出發大阪特價',
+        esimLink: '/go/esim-jp',
+        esimLabel: 'JOYTEL 日本吃到飽 eSIM'
       };
     }
     return {
@@ -110,7 +114,9 @@ export default function ArticleDetail() {
       hotelLink: '/go/hotel-tokyo',
       hotelLabel: 'Trip.com 東京住宿',
       hkFlightLink: '/go/hk-tokyo',
-      hkFlightLabel: '🇭🇰 香港出發東京特價'
+      hkFlightLabel: '🇭🇰 香港出發東京特價',
+      esimLink: '/go/esim-jp',
+      esimLabel: 'JOYTEL 日本吃到飽 eSIM'
     };
   }, [article.id, cleanTitle]);
 
@@ -350,7 +356,7 @@ export default function ArticleDetail() {
               <span className="font-bold text-gray-800">
                 📶 免換卡掃 QR Code 落地即上網！JOYTEL 日韓高速吃到飽特價中：
               </span>
-              <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="font-black underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
+              <a href={contextOffer.esimLink} target="_blank" rel="noopener noreferrer" className="font-black underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
                 立即選購 JOYTEL eSIM →
               </a>
             </>
@@ -363,7 +369,7 @@ export default function ArticleDetail() {
                 <a href="/go/tocoo" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-rose-800 hover:text-black">
                   TOCOO! 日本租車早鳥 →
                 </a>
-                <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
+                <a href={contextOffer.esimLink} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
                   導航吃到飽 eSIM →
                 </a>
               </div>
@@ -383,7 +389,7 @@ export default function ArticleDetail() {
                 <a href="/go/agoda" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black">
                   Agoda 飯店比價 →
                 </a>
-                <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
+                <a href={contextOffer.esimLink} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
                   吃到飽 eSIM →
                 </a>
               </div>
@@ -411,7 +417,7 @@ export default function ArticleDetail() {
                 <a href={contextOffer.isHaruka ? '/go/klook-haruka' : '/go/klook'} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-700 hover:text-black">
                   {contextOffer.isHaruka ? 'Klook 關西 HARUKA 特快車票 →' : 'Klook 票券優惠 →'}
                 </a>
-                <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
+                <a href={contextOffer.esimLink} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
                   吃到飽 eSIM →
                 </a>
               </div>
@@ -425,7 +431,7 @@ export default function ArticleDetail() {
                 <a href="/go/luggage" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black">
                   行李箱防塵套・壓縮袋・電子秤 (蝦皮) →
                 </a>
-                <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
+                <a href={contextOffer.esimLink} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
                   吃到飽 eSIM →
                 </a>
               </div>
