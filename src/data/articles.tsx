@@ -155,7 +155,7 @@ export const articlesData: Article[] = [
         <div className="p-5 bg-gray-50 sketch-border mb-8 space-y-3 text-sm text-gray-800 leading-relaxed">
           <ul className="list-disc pl-5 space-y-2">
             <li><strong>先用房間電視看「ランドリー使用状況」：</strong>像 APA、Dormy Inn、東橫INN 等多數分店，打開房間電視首頁就能即時看到「幾號機還要幾分鐘完成」，不用白跑一趟洗衣間乾等！</li>
-            <li><strong>自備 2 個小洗衣袋＋折疊衣架：</strong>從台灣帶 2 個平價網狀洗衣袋，把貼身衣物與襪子裝袋再丟進公用洗衣機，既衛生又能防止勾紗變形；怕高溫烘乾縮水的發熱衣或針織衫，洗完直接拿回房間掛在空調出風口或浴室抽風機下，一晚就全乾。</li>
+            <li><strong>自備 2 個小洗衣袋＋折疊衣架：</strong>從台灣帶 2 個<a href="/go/laundry-bag" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-800 hover:text-black font-bold">平價旅行細網洗衣袋（蝦皮挑款） →</a>，把貼身衣物與襪子裝袋再丟進公用洗衣機，既衛生又能防止勾紗變形；怕高溫烘乾縮水的發熱衣或針織衫，洗完直接拿回房間掛在空調出風口或浴室抽風機下，一晚就全乾。</li>
             <li><strong>設定手機倒數計時提早 3 分鐘下樓：</strong>飯店洗衣間尖峰時間常有人等機台，若洗完超過 15 分鐘沒人領，有的飯店工作人員或下一位房客會幫忙拿出來放籃子，設個鬧鐘準時取衣最安心。</li>
           </ul>
         </div>
