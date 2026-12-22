@@ -58,6 +58,7 @@ export default function ArticleDetail() {
     const isKorea = /韓國|首爾|釜山|korea|seoul|busan|olive|wowpass/i.test(text);
     const isKansai = /大阪|京都|關西|環球|osaka|kyoto|kansai|usj/i.test(text);
     const isLuggageDelivery = /寄放行李|宅急便|置物櫃|airporter|ecbo|yamato|luggage-storage/i.test(text);
+    const isHaruka = /haruka|關西機場|關空|kix|icoca/i.test(text);
     const isShopping = /藥妝|退稅|電器|海關|行李|超市|百元|3coins|防寒|滑雪|打包|手提|託運|超重|7kg|行動電源|充電|鋰電池|drugstore|tax-free|customs|baggage|appliances|supermarket|100yen|winter|ski|packing|carry-on|powerbank/i.test(text);
     const isHotel = /訂房|飯店|住宿|hotel/i.test(text);
     const isDrive = /自駕|租車|etc|car-rental|self-drive/i.test(text);
@@ -68,6 +69,7 @@ export default function ArticleDetail() {
     if (isKorea) {
       return {
         isLuggageDelivery,
+        isHaruka,
         isShopping,
         isHotel,
         isDrive,
@@ -83,6 +85,7 @@ export default function ArticleDetail() {
     if (isKansai) {
       return {
         isLuggageDelivery,
+        isHaruka,
         isShopping,
         isHotel,
         isDrive,
@@ -97,6 +100,7 @@ export default function ArticleDetail() {
     }
     return {
       isLuggageDelivery,
+      isHaruka,
       isShopping,
       isHotel,
       isDrive,
@@ -370,8 +374,8 @@ export default function ArticleDetail() {
                 🧳 寄行李怕刮傷／想直接機場配送？行前先備齊：
               </span>
               <div className="flex items-center gap-3 font-black flex-wrap">
-                <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-700 hover:text-black">
-                  Klook 行李配送・機場快線 →
+                <a href="/go/klook-luggage" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-700 hover:text-black">
+                  Klook 行李當日配送預訂 →
                 </a>
                 <a href="/go/luggage" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black">
                   行李防塵套・電子秤 (蝦皮) →
@@ -404,8 +408,8 @@ export default function ArticleDetail() {
                 🎟️ 提前線上買好交通周遊券／景點門票免現場排隊：
               </span>
               <div className="flex items-center gap-3 font-black">
-                <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-700 hover:text-black">
-                  Klook 票券優惠 →
+                <a href={contextOffer.isHaruka ? '/go/klook-haruka' : '/go/klook'} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-700 hover:text-black">
+                  {contextOffer.isHaruka ? 'Klook 關西 HARUKA 特快車票 →' : 'Klook 票券優惠 →'}
                 </a>
                 <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
                   吃到飽 eSIM →
@@ -536,12 +540,12 @@ export default function ArticleDetail() {
               </a>
             ) : (
               <a
-                href="/go/klook"
+                href={contextOffer.isLuggageDelivery ? '/go/klook-luggage' : contextOffer.isHaruka ? '/go/klook-haruka' : '/go/klook'}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="sketch-border px-3 py-2 bg-orange-50/60 hover:bg-orange-100/80 transition-colors flex items-center justify-between font-bold text-orange-950"
               >
-                <span>{contextOffer.isLuggageDelivery ? '🧳 Klook 行李寄送/接送' : '🎟️ Klook 票券/周遊券'}</span>
+                <span>{contextOffer.isLuggageDelivery ? '🧳 Klook 行李當日配送' : contextOffer.isHaruka ? '🚄 Klook 關西 HARUKA 車票' : '🎟️ Klook 票券/周遊券'}</span>
                 <ArrowRight className="w-3.5 h-3.5 shrink-0" />
               </a>
             )}
