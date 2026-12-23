@@ -47,6 +47,145 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-airport-express-skyliner-nex-haruka-nankai-guide-2026',
+    category: '票券攻略',
+    title: '【2026-2027 日本機場鐵路直達終極比較】成田 Skyliner vs N’EX、關西 HARUKA vs 南海電鐵誰最快最省？QR Code 免排隊進站與劃位避雷！',
+    author: '黑白飛特派團隊',
+    readTime: '11 分鐘',
+    image: 'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本機場鐵路比較成田SkylinerNEX關西HARUKA南海電鐵QRCode進站攻略',
+    badge: '第100篇里程碑',
+    excerpt: '飛東京成田或大阪關西機場，下飛機最怕在售票機前排隊 40 分鐘才發現買錯車票、多花冤枉錢！其實只要記住「住哪一區就搭哪一條」：東京住上野/淺草選京成 Skyliner（36 分鐘進日暮里）、住新宿/東京車站選 N’EX 成田特快；關西去京都/新大阪直衝 JR HARUKA（免排人工櫃檯直接刷 QR Code 或自動機領票）、住難波心齋橋選南海電鐵 Rapi:t！本篇實測比較四大機場特急票價、時間、行李放置與現場掃碼免排隊撇步！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            下飛機 3 分鐘直接上車
+          </div>
+          <h4 className="text-lg font-bold mb-3 flex items-center gap-2">
+            <Train className="w-5 h-5 text-amber-700" />
+            一句話先看懂：東京・關西機場快線不買錯黃金公式
+          </h4>
+          <ul className="space-y-2 text-sm text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>飛東京成田（NRT）：</strong>住「上野、日暮里、淺草」選 <strong>京成 Skyliner</strong>（36～41 分鐘最快最省）；住「東京車站、新宿、澀谷、品川、橫濱」選 <strong>JR N’EX 成田特快</strong>（直達免轉乘）。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>飛大阪關西（KIX）：</strong>去「天王寺、新大阪、京都」唯一推薦 <a href="/go/klook-haruka" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black font-bold">JR HARUKA 關空特急（線上買免排人工櫃檯） →</a>；住「難波、心齋橋、道頓堀」選 <strong>南海電鐵 Rapi:t</strong>（直達南海難波站）。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>現場買最虧、線上買最快：</strong>不論 Skyliner、HARUKA 還是 Rapi:t，<strong>在 Klook 提前用外國人優惠買</strong>，價格比現場原價便宜約 10%～30%，而且不用在綠窗口排到天荒地老！</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Clock className="w-6 h-6 text-black" />
+          一、東京成田機場（NRT）：Skyliner vs N’EX 終極比較
+        </h3>
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">比較項目</th>
+                <th className="p-3 border border-black">京成電鐵 Skyliner</th>
+                <th className="p-3 border border-black">JR N’EX 成田特快</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">直達終點＆時間</td>
+                <td className="p-3 font-bold text-green-700">日暮里 36 分 / 京成上野 41 分</td>
+                <td className="p-3">東京車站 53 分 / 品川・新宿約 75～85 分</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">參考票價（線上優惠）</td>
+                <td className="p-3 font-bold">單程約 ¥2,300～¥2,580<br /><span className="text-xs font-normal text-gray-500">（搭配地鐵 24/48/72H 套票更划算）</span></td>
+                <td className="p-3">單程 ¥3,070 起<br /><span className="text-xs font-normal text-gray-500">（買外國人「東京去回車票」來回 ¥5,000 最省）</span></td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">行李放置＆座位</td>
+                <td className="p-3">全車對號座，車廂連結處有寬敞大型行李架。</td>
+                <td className="p-3">全車指定席、行李架附密碼鎖，座位較寬敞。</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">最適合誰</td>
+                <td className="p-3">住上野、淺草、押上（晴空塔）或想轉山手線去池袋的人。</td>
+                <td className="p-3">住新宿、澀谷、東京車站、橫濱且帶 29 吋大行李不想在車站轉車的人。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Ticket className="w-6 h-6 text-black" />
+          二、大阪關西機場（KIX）：HARUKA vs 南海電鐵 Rapi:t 怎麼選？
+        </h3>
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">比較項目</th>
+                <th className="p-3 border border-black">JR 關空特急 HARUKA</th>
+                <th className="p-3 border border-black">南海電鐵 Rapi:t</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">直達站點＆時間</td>
+                <td className="p-3 font-bold text-orange-800">天王寺 35 分 / 大阪(梅田) 47 分 / 新大阪 50 分 / 京都 80 分</td>
+                <td className="p-3 font-bold text-indigo-800">天下茶屋 34 分 / 新今宮 36 分 / 南海難波 38 分</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">線上優惠票價</td>
+                <td className="p-3 font-bold text-green-700">外國人優惠約 ¥1,300～¥2,200 起（比現場原價省近一半！）</td>
+                <td className="p-3">線上優惠約 ¥1,100～¥1,350 起</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">進站方式（重要！）</td>
+                <td className="p-3">支援 <strong>Klook 買好直接 QR Code 感應進站</strong>（或綠色機台掃護照領票），完全免排人工窗口！</td>
+                <td className="p-3">線上買好憑 QR Code 至南海電鐵專用掃碼機／窗口換車票進站。</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">誰不要搭錯？</td>
+                <td className="p-3"><strong>去京都／梅田／天王寺</strong>選這台！<br /><a href="/go/klook-haruka" target="_blank" rel="noopener noreferrer" className="underline text-orange-700 font-bold">立即看 HARUKA 優惠票 →</a></td>
+                <td className="p-3"><strong>住難波／心齋橋／道頓堀</strong>選這台！千萬別搭去新大阪再轉地鐵，會多繞半小時。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <QrCode className="w-6 h-6 text-black" />
+          三、內行人才知道的 3 個機場搭車省時間密技
+        </h3>
+        <div className="p-5 bg-gray-50 sketch-border mb-8 space-y-3 text-sm text-gray-800 leading-relaxed">
+          <ul className="list-disc pl-5 space-y-2">
+            <li><strong>別去排 JR 綠色人工櫃檯（みどりの窓口）：</strong>關西機場與成田機場的 JR 人工櫃檯常常大排長龍 40～60 分鐘！現在買 <a href="/go/klook-haruka" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black font-bold">HARUKA 電子票</a> 可以直接在手機選好班次劃位，或用白色「WEST QR」專用閘門掃碼進站，下飛機拿完行李 5 分鐘內就坐上車了！</li>
+            <li><strong>Skyliner 下飛機在行李轉盤旁就能先上網買：</strong>班機延誤怕趕不上固定班次？其實在等行李時連上 <a href="/go/esim-jp" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black font-bold">日本 eSIM</a> 打開 Klook 下單即可，拿到憑證再去「Skyliner 自動售票機」掃 QR Code 就能直接選最近一班車的座位。</li>
+            <li><strong>東京 N’EX 來回票「14 天內有效」超省：</strong>如果你去東京超過 5 天、住新宿或東京車站且來回都搭 N’EX，直接買外國人限定「N’EX 東京去回車票（¥5,000）」，單程只要 ¥2,500，比單買兩張省下超過 ¥1,100！</li>
+          </ul>
+        </div>
+
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-4">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2 text-red-800">
+            <AlertTriangle className="w-5 h-5" />
+            機場鐵路最容易踩的 3 個冤枉錢地雷
+          </h4>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
+            <li><strong>只刷 Suica / ICOCA 直接進站坐特急：</strong>特急列車（Skyliner、N’EX、HARUKA、Rapi:t）除了基本車資外<strong>還需要另購「特急券（指定席券）」</strong>！只刷 IC 卡上車會被車長當場補收原價特急費（還可能沒位子坐）。</li>
+            <li><strong>紅眼／深夜班機沒查末班車時間：</strong>這 4 條機場快線末班車多在 <strong>22:30～23:10</strong> 之間，若搭深夜紅眼班機降落，請改搭深夜利木津巴士或先預約機場接送。</li>
+            <li><strong>HARUKA 買錯區間站點：</strong>買優惠票時要選對下車區域（「天王寺」、「大阪・新大阪」與「京都」票價不同），坐過站補票會以原價計算。</li>
+          </ul>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'japan-hotel-coin-laundry-packing-7kg-guide-2026',
     category: '行李圖解',
     title: '【2026-2027 日本自助洗衣全攻略】玩 7 天只帶 3 套衣服免買託運！飯店洗烘衣機 vs 街邊 Coin Laundry 實測、日文按鈕圖解與不烘縮水避雷！',
