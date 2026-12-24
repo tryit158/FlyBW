@@ -47,6 +47,138 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'tokyo-shibuya-sky-teamlab-tickets-sunset-guide-2026',
+    category: '票券攻略',
+    title: '【2026-2027 東京兩大搶票神級景點】SHIBUYA SKY 日落場 vs teamLab 怎麼搶？現場買不到票、帽子置物櫃＆下雨關閉退改全攻略！',
+    author: '黑白飛特派團隊',
+    readTime: '11 分鐘',
+    image: 'https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027東京SHIBUYASKY日落場teamLabPlanetsBorderless搶票攻略避坑指南',
+    badge: '日落搶票神招',
+    excerpt: '去東京自由行最常發生的後悔清單第一名，就是到現場才發現「SHIBUYA SKY」跟「teamLab」當日票早就賣光，只能站在樓下乾瞪眼！尤其 SHIBUYA SKY 傍晚 16:00～17:30 的「日落黃金時段」，開賣當天 10 分鐘內就會秒殺；teamLab 則分豐洲 Planets（涉水赤腳版）與麻布台 Borderless（無界光影版），穿錯衣服或沒帶防水袋超尷尬！本篇完整拆解開賣時間、日落時段抓法、SHIBUYA SKY 頂樓強制寄物規定，以及遇到下雨停飛能不能退票！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            現場買不到票
+          </div>
+          <h4 className="text-lg font-bold mb-3 flex items-center gap-2">
+            <Ticket className="w-5 h-5 text-amber-700" />
+            一句話先看懂：SHIBUYA SKY &amp; teamLab 搶票 3 大鐵則
+          </h4>
+          <ul className="space-y-2 text-sm text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>SHIBUYA SKY 日落時段提前 2 週（14 天前）開搶：</strong>2026 年起 SHIBUYA SKY 官網與 Klook 僅開放<strong>14 天前</strong>購票（日本時間 00:00 / 台灣時間 23:00 釋票），想看夕陽＋夜景請搶「日落前 40 分鐘」入場場次！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>teamLab 兩館別跑錯：</strong>「<strong>豊洲 Planets</strong>」會赤腳踩進及膝水池（<strong>別穿長裙、緊身牛仔褲</strong>）；「<strong>麻布台之丘 Borderless</strong>」全乾地免脫鞋、看得到東京鐵塔，適合穿美美拍照！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>兩者皆建議在 <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black font-bold">Klook 線上預訂電子票 →</a>：</strong>支援台幣結帳、繁體中文選場次與手機 QR Code 直接掃描入場，不必擔心日本官網刷台灣信用卡被擋！</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Clock className="w-6 h-6 text-black" />
+          一、SHIBUYA SKY 日落場怎麼抓時間才完美？（季節時間表）
+        </h3>
+        <p className="mb-4 text-gray-700 leading-relaxed">
+          SHIBUYA SKY 入場有嚴格的「20 分鐘梯次限制」，但<strong>進場後不限停留時間</strong>！想一次拍到「白天富士山遠景 ➔ 金黃夕陽 ➔ 藍色魔幻時刻 ➔ 東京百萬夜景」，進場時間要抓在<strong>「日落前 40～60 分鐘」</strong>（因排隊搭電梯與寄放包包約需 15～20 分鐘）：
+        </p>
+
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">前往季節</th>
+                <th className="p-3 border border-black">東京大概日落時間</th>
+                <th className="p-3 border border-black">最推薦搶購的入場場次</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">冬季（11 月～2 月）</td>
+                <td className="p-3">約 16:30 ～ 17:15</td>
+                <td className="p-3 font-bold text-orange-800">15:40 ～ 16:20 場次（空氣最清澈、最容易看到富士山！）</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">春秋（3～5 月、9～10 月）</td>
+                <td className="p-3">約 17:30 ～ 18:30</td>
+                <td className="p-3 font-bold text-orange-800">16:40 ～ 17:40 場次</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">夏季（6 月～8 月）</td>
+                <td className="p-3">約 18:30 ～ 19:00</td>
+                <td className="p-3 font-bold text-orange-800">17:40 ～ 18:20 場次</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Sparkles className="w-6 h-6 text-black" />
+          二、teamLab Planets（豐洲）vs Borderless（麻布台）怎麼選？
+        </h3>
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">比較項目</th>
+                <th className="p-3 border border-black">teamLab Planets（豐洲）</th>
+                <th className="p-3 border border-black">teamLab Borderless（麻布台之丘）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">展覽最大特色</td>
+                <td className="p-3">赤腳涉水走在錦鯉光影水池、巨大蘭花漂浮空間，體感互動最強。</td>
+                <td className="p-3">沒有地圖的無界美術館，作品會在房間之間流動，視覺華麗好拍。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">穿搭禁忌</td>
+                <td className="p-3 font-bold text-red-700">地板多鏡面＋水深到小腿肚！嚴禁穿短裙、不易捲起的緊身褲。</td>
+                <td className="p-3 font-bold text-green-700">免脫鞋、不濕腳，只有部分鏡面地板建議穿褲裝或長裙。</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">周邊順遊</td>
+                <td className="p-3">豐洲市場吃海鮮、台場購物逛街。</td>
+                <td className="p-3">麻布台之丘免費景觀層、步行可拍東京鐵塔。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Umbrella className="w-6 h-6 text-black" />
+          三、SHIBUYA SKY 上頂樓前必知的 3 個嚴格規定＆下雨對策
+        </h3>
+        <div className="p-5 bg-gray-50 sketch-border mb-8 space-y-3 text-sm text-gray-800 leading-relaxed">
+          <ul className="list-disc pl-5 space-y-2">
+            <li><strong>「包包、帽子、自拍棒、飲料」全部不准帶上頂樓露天區：</strong>為了防止 229 公尺高空強風吹落物品砸傷路人，46 樓設有投幣退還式置物櫃（需準備 <strong>¥100 硬幣</strong>，取物會退還）。只允許帶「手機、有背帶或放口袋的相機」，且<strong>手機沒掛繩不能靠在最外側玻璃欄杆拍</strong>！</li>
+            <li><strong>沒搶到日落票怎麼辦？買「早上 10:00～11:00」或「晚上 19:40 後」：</strong>白天場順光拍富士山超清楚，晚上 8 點後看整片渋谷十字路口夜景人潮少一半，在手扶梯拍照也不用排隊 30 分鐘！</li>
+            <li><strong>下雨或強風關閉露天頂樓能退票嗎？</strong>如果因為天氣惡劣導致「屋頂露天展望台（SKY STAGE）」全面關閉，但室內層（46 樓 SKY GALLERY）仍開放，通常可依購買平台規定申請改期或部分/全額處理（請務必出發前看清楚所購票券方案的取消條款；建議等天氣預報穩定再或選可免費改期方案）。</li>
+          </ul>
+        </div>
+
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-4">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2 text-red-800">
+            <AlertTriangle className="w-5 h-5" />
+            東京搶票最後提醒：別在 100% 沒票時跑去現場排
+          </h4>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
+            <li><strong>當日現場櫃檯幾乎沒票：</strong>SHIBUYA SKY 只要線上售罄，現場就會直接立牌「Sold Out」，排隊也沒票可買，千萬別賭運氣。</li>
+            <li><strong>遲到超過梯次時間會進不去：</strong>無論是 SHIBUYA SKY 還是 teamLab，旺季若遲到超過指定入場區間（例如 SHIBUYA SKY 規定入場時段 20 分鐘內），工作人員有權拒絕入場，請提早 15 分鐘抵達渋谷 Scramble Square 14 樓電梯口。</li>
+          </ul>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'japan-airport-express-skyliner-nex-haruka-nankai-guide-2026',
     category: '票券攻略',
     title: '【2026-2027 日本機場鐵路直達終極比較】成田 Skyliner vs N’EX、關西 HARUKA vs 南海電鐵誰最快最省？QR Code 免排隊進站與劃位避雷！',
