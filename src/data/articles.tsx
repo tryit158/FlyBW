@@ -78,7 +78,7 @@ export const articlesData: Article[] = [
             </li>
             <li className="flex items-start gap-2">
               <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
-              <span><strong>兩者皆建議在 <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black font-bold">Klook 線上預訂電子票 →</a>：</strong>支援台幣結帳、繁體中文選場次與手機 QR Code 直接掃描入場，不必擔心日本官網刷台灣信用卡被擋！</span>
+              <span><strong>兩者皆建議在 <a href="/go/klook-shibuya" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black font-bold">Klook 線上預訂 SHIBUYA SKY 日落場電子票 →</a>：</strong>支援台幣結帳、繁體中文選場次與手機 QR Code 直接掃描入場，不必擔心日本官網刷台灣信用卡被擋！</span>
             </li>
           </ul>
         </div>
