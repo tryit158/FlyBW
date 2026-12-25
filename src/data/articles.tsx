@@ -164,6 +164,7 @@ export const articlesData: Article[] = [
             <li><strong>「上車點」別設在大路口紅綠燈或禁止臨停區：</strong>用 GO 或 Uber 叫車時，把大頭針插在<strong>「大馬路旁的巷口、便利商店門口或飯店車道」</strong>，避免司機不能停靠被開罰單而直接取消你的訂單。</li>
             <li><strong>深夜 22:00～清晨 05:00 會加收 20% 夜間加成：</strong>晚上十點後跳錶速度會變快 2 成，長距離移動要注意時間。</li>
             <li><strong>「迎車費（お迎え料金）」怎麼看：</strong>透過 App 叫車除了原本跳錶費外，常會加上 ¥300～¥500 迎車費（加上部分 App 服務費）；如果是大馬路邊看得到空車，<strong>直接路邊招手最省錢</strong>！</li>
+            <li><strong>4 人以上從機場直奔飯店別直接跳錶：</strong>成田／關西機場距離市區遠，跳錶常破 ¥25,000～¥30,000；若帶長輩小孩或大箱子不想轉電車，建議提前預訂 <a href="/go/klook-transfer" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black font-bold">Klook 日本機場專車接送（固定價免怕塞車跳錶） →</a>。</li>
           </ul>
         </div>
       </>
