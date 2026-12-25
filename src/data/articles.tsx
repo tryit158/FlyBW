@@ -47,6 +47,129 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-taxi-go-app-uber-comparison-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本叫計程車實測攻略】GO App vs Uber 誰比較便宜？3～4 人短程分攤竟然比地鐵划算！預約手續費與「上車地點別亂設」避雷！',
+    author: '黑白飛特派團隊',
+    readTime: '10 分鐘',
+    image: 'https://images.unsplash.com/photo-1554797589-7241bb691973?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本叫計程車攻略GOAppUber比較車資分攤夜間加成避雷指南',
+    badge: '3人分攤超省',
+    excerpt: '很多人以為去日本搭計程車一定貴到爆，其實這是 10 年前的舊觀念！在東京、大阪、京都短程 2～3 公里內（例如逛完百貨拿滿戰利品、帶長輩小孩回飯店），跳錶往往只要 ¥900～¥1,300（台幣 200 多元），如果 3～4 個人平分，每個人只要台幣 60～70 元，比轉兩趟地鐵還便宜又不用爬樓梯！本篇實測比較日本兩大叫車 App「GO」vs「Uber」誰車最多、台灣門號註冊限制、手配料（派車費）怎麼算，以及日本計程車「禁止路邊亂停」與自動開門避雷！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            人均 NT$60 免爬樓梯
+          </div>
+          <h4 className="text-lg font-bold mb-3 flex items-center gap-2">
+            <Car className="w-5 h-5 text-amber-700" />
+            一句話先看懂：日本叫計程車 3 大省錢與避雷真相
+          </h4>
+          <ul className="space-y-2 text-sm text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>3～4 人短程移動比地鐵還便宜：</strong>東京市區起跳 ¥500（約 1.096 km）、大阪起跳約 ¥500～¥600。2.5 公里短程總車資約 <strong>¥1,000～¥1,300</strong>，4 個人平分每人只要台幣 55～70 元，直接從超市或百貨門口坐回飯店！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>叫車雙雄「GO App」車最多、「Uber」免台灣收簡訊最順：</strong>日本本地龍頭 <strong>GO（舊 JapanTaxi）</strong> 叫車速度最快；但若怕在台灣沒先開漫遊收不到簡訊驗證碼，直接用台灣原本裝好的 <strong>Uber App</strong> 也能在東京/大阪/京都叫到合作計程車，還常有新戶折價券！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>一定要有穩定網路才能街邊叫車：</strong>在地下街出口或巷弄定位上車點極吃定位精準度，建議手機先備好高速 <a href="/go/esim-jp" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black font-bold">JOYTEL 日本吃到飽 eSIM →</a>，免怕路邊卡住叫不到車。</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Smartphone className="w-6 h-6 text-black" />
+          一、日本叫車「GO App」vs「Uber」vs「路邊攔車」實測比較
+        </h3>
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">叫車方式</th>
+                <th className="p-3 border border-black">派車範圍與速度</th>
+                <th className="p-3 border border-black">額外費用 / 優惠</th>
+                <th className="p-3 border border-black">實測建議與限制</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">GO App<br /><span className="text-xs font-normal text-amber-700">日本市佔第一</span></td>
+                <td className="p-3 font-bold text-green-700">全日本覆蓋最廣、1～3 分鐘就有車</td>
+                <td className="p-3">部分地區加收 App 手配料 ¥100～¥500（依車行迎車費而定）</td>
+                <td className="p-3">支援台灣手機門號註冊＋Apple Pay / 信用卡綁定，但<strong>建議在台灣出發前先註冊綁卡完成</strong>，到日本直接叫。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">Uber<br /><span className="text-xs font-normal text-blue-700">台灣直接能用</span></td>
+                <td className="p-3">東京、大阪、京都、札幌、沖繩等主要城市皆可叫</td>
+                <td className="p-3">有時有乘車折扣券，亦會計入迎車費</td>
+                <td className="p-3"><strong>免重載 App、介面全中文</strong>，派來的其實就是日本合法計程車；二線鄉下城市車較少。</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">路邊招手 / 計程車招呼站</td>
+                <td className="p-3">大車站出口、百貨門口隨時有排班</td>
+                <td className="p-3 font-bold text-green-700">免「迎車費」與 App 手配料（最省！）</td>
+                <td className="p-3">車頭燈亮紅字「<strong>空車</strong>」才能攔；若在車站門口，務必走到「タクシー乗り場（計程車乘車處）」排隊。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Coins className="w-6 h-6 text-black" />
+          二、日本搭計程車什麼時候最划算？（3 個必搭黃金場景）
+        </h3>
+        <div className="grid md:grid-cols-3 gap-4 mb-8">
+          <div className="p-4 sketch-border bg-white">
+            <div className="font-bold text-base mb-2 flex items-center gap-2">
+              <MapPin className="w-4 h-4 text-red-600" />
+              1. 飯店⇄車站（有大行李）
+            </div>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              從東京車站／京都車站／博多站搭到 2 公里內的飯店，4 個人帶 4 個行李箱直接攔一台大車（或叫兩台一般車），免拖行李在地下鐵找無障礙電梯！
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white">
+            <div className="font-bold text-base mb-2 flex items-center gap-2">
+              <Clock className="w-4 h-4 text-amber-700" />
+              2. 帶長輩或小孩走不動時
+            </div>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              京都清水寺、嵐山或東京明治神宮逛完腳快斷掉，若剛好 3～4 人同行，地鐵一個人也要 ¥210～¥280（4 人就 ¥1,000），直接搭計程車送到餐廳門口價錢幾乎一樣！
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white">
+            <div className="font-bold text-base mb-2 flex items-center gap-2">
+              <Sparkles className="w-4 h-4 text-indigo-600" />
+              3. 超市 / 唐吉訶德買爆後
+            </div>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              晚上去 Lopia、OK Store 或唐吉訶德掃了一大袋草莓、泡麵與飲料，花 ¥1,000 直接把戰利品塞進後車廂送回飯店，爽度滿分。
+            </p>
+          </div>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <AlertTriangle className="w-6 h-6 text-black" />
+          三、日本搭計程車一定要知道的 4 個潛規則（別被司機拒載）
+        </h3>
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-4">
+          <ul className="list-disc pl-5 space-y-2 text-sm text-gray-800 leading-relaxed">
+            <li><strong>左後車門是「全自動開關」，千萬別自己硬拉硬關：</strong>日本計程車駕駛座會控制左後門自動開啟與關閉，乘客只要站著等門開就好，下車也不要伸手去甩車門，會把自動門機構弄壞！</li>
+            <li><strong>「上車點」別設在大路口紅綠燈或禁止臨停區：</strong>用 GO 或 Uber 叫車時，把大頭針插在<strong>「大馬路旁的巷口、便利商店門口或飯店車道」</strong>，避免司機不能停靠被開罰單而直接取消你的訂單。</li>
+            <li><strong>深夜 22:00～清晨 05:00 會加收 20% 夜間加成：</strong>晚上十點後跳錶速度會變快 2 成，長距離移動要注意時間。</li>
+            <li><strong>「迎車費（お迎え料金）」怎麼看：</strong>透過 App 叫車除了原本跳錶費外，常會加上 ¥300～¥500 迎車費（加上部分 App 服務費）；如果是大馬路邊看得到空車，<strong>直接路邊招手最省錢</strong>！</li>
+          </ul>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'tokyo-shibuya-sky-teamlab-tickets-sunset-guide-2026',
     category: '票券攻略',
     title: '【2026-2027 東京兩大搶票神級景點】SHIBUYA SKY 日落場 vs teamLab 怎麼搶？現場買不到票、帽子置物櫃＆下雨關閉退改全攻略！',
