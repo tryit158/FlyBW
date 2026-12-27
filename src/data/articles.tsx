@@ -47,6 +47,112 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-restaurant-reservation-tabelog-google-maps-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本餐廳訂位不求人全攻略】不會講日文怎麼訂燒肉／居酒屋？Tabelog vs Google Maps 免費預約、日本手機號碼卡關與「No-show 扣款」防雷！',
+    author: '黑白飛特派團隊',
+    readTime: '11 分鐘',
+    image: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本餐廳訂位不求人TabelogGoogleMaps預約燒肉居酒屋免日文防雷攻略',
+    badge: '不會日文也能訂',
+    excerpt: '去日本最崩潰的瞬間之一，就是冒著寒風排隊 1 小時才被店員告知「今晚預約已滿（予約で満席）」！其實現在根本不用會講日文打電話，也不用花冤枉錢找代訂：只要學會「Tabelog 中文版」、「Google Maps 一鍵訂位」與「HotPepper / AutoReserve 避坑」，30 秒就能用台灣門號或信箱訂到敘敘苑、利久牛舌、熱門燒肉與居酒屋！本篇實測比較日本四大免費訂位平台、破解「沒有日本手機門號怎麼填」、以及訂位放鳥（No-show）高額取消費地雷！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            免講日文 30 秒訂位
+          </div>
+          <h4 className="text-lg font-bold mb-3 flex items-center gap-2">
+            <Utensils className="w-5 h-5 text-amber-700" />
+            一句話先看懂：日本餐廳線上訂位 3 大黃金原則
+          </h4>
+          <ul className="space-y-2 text-sm text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>首選「Google Maps 訂位」或「Tabelog（食べログ）」：</strong>全繁體中文介面、免手續費、即時確認位置！尤其是 Tabelog 2026 年繁中／英文預約系統已支援多數熱門燒肉與居酒屋。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>沒日本門號也能訂的秘密：</strong>遇上必須填日本電話的訂位表單，若系統不用收簡訊驗證（SMS），可填<strong>「入住飯店的電話號碼」</strong>並在備註寫明入住旅客姓名；需要驗證的則改用 Tabelog 繁中版或 <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black font-bold">Klook 餐廳訂位 / 美食餐券 →</a>！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>千萬別放鳥（No-show）或臨時少人：</strong>日本許多中高價餐廳會綁定信用卡預授權，當天沒到或未提前取消會直接扣<strong>全額套餐費或每人 ¥3,000～¥10,000 違約金</strong>！</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Smartphone className="w-6 h-6 text-black" />
+          一、日本 4 大線上訂位平台實測比較（免會日文）
+        </h3>
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">平台名稱</th>
+                <th className="p-3 border border-black">語言與門檻</th>
+                <th className="p-3 border border-black">手續費</th>
+                <th className="p-3 border border-black">最適合訂什麼餐廳＆避雷提醒</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">Google Maps<br /><span className="text-xs font-normal text-green-700">直接點「預訂」</span></td>
+                <td className="p-3">全中文介面<br />只需 Google 帳號＋台灣電話/信箱</td>
+                <td className="p-3 font-bold text-green-700">免費（$0）</td>
+                <td className="p-3">最無腦！實際會串接 Tabelog / HotPepper / ぐるなび，一分鐘完成訂位並自動寫入行事曆。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">Tabelog（食べログ）<br /><span className="text-xs font-normal text-amber-700">日本最大美食網</span></td>
+                <td className="p-3">有繁體中文版<br />部分名店需收取系統使用費（約 ¥440/人）</td>
+                <td className="p-3">免費～¥440/人<br /><span className="text-xs font-normal text-gray-500">（外國人預約系統）</span></td>
+                <td className="p-3"><strong>燒肉、壽喜燒、居酒屋、百名店數量最多！</strong>建議優先看「席のみ予約（僅訂位）」就不用先被綁死套餐。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">Klook 美食預訂<br /><span className="text-xs font-normal text-orange-700">中文＋台幣結帳</span></td>
+                <td className="p-3">全中文客服<br />免日本門號、免煩惱溝通</td>
+                <td className="p-3">含於餐券/預約費內</td>
+                <td className="p-3">適合<strong>敘敘苑、蟹道樂、高級和牛/懷石料理</strong>等搶手名店，買好套餐直接給 QR Code 報到！<br /><a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline text-orange-700 font-bold">查看 Klook 日本人氣餐廳預約 →</a></td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">TableCheck / OMAKASE</td>
+                <td className="p-3">英文 / 繁中<br />多數需綁信用卡預授權</td>
+                <td className="p-3">依店家而定（約 ¥0～¥390）</td>
+                <td className="p-3"><strong>高級壽司、板前料理、米其林餐廳</strong>專用，務必看清楚取消期限（常為 48～72 小時前）。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <CreditCard className="w-6 h-6 text-black" />
+          二、訂位填表必看！台灣人最常卡關的 3 個問題
+        </h3>
+        <div className="p-5 bg-gray-50 sketch-border mb-8 space-y-3 text-sm text-gray-800 leading-relaxed">
+          <ul className="list-disc pl-5 space-y-2">
+            <li><strong>1. 日文片假名（フリガナ / カナ）名字怎麼填？</strong><br />如果用日文版網頁訂位，系統會要求填「全形片假名」。只要用 Google 搜「中文轉片假名（Name變換君）」，把你的護照英文名或中文翻成片假名貼進去（例如 <code>ワン</code>）即可過關，到現場給店員看訂位確認信的英文姓名或預約編號就好。</li>
+            <li><strong>2. 只有支援電話訂位的名店怎麼辦？</strong><br />部分老字號燒肉店沒有網路訂位，這時可<strong>請入住的日本飯店櫃檯人員幫忙打電話預約</strong>（尤其有附禮賓服務的中高階飯店），或者使用信用卡秘書服務（如 Visa / Mastercard 御璽卡白金秘書）免費代訂！</li>
+            <li><strong>3. 到現場連上網出示預約畫面：</strong><br />很多餐廳門口確認預約信時需要即時載入網頁或 Email 憑證，記得手機先裝好穩定的 <a href="/go/esim-jp" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black font-bold">JOYTEL 日本吃到飽 eSIM →</a>，別在地下室居酒屋門口轉圈圈找不到確認信。</li>
+          </ul>
+        </div>
+
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-4">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2 text-red-800">
+            <AlertTriangle className="w-5 h-5" />
+            千萬別踩！日本餐廳訂位 3 個高機率扣款地雷
+          </h4>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
+            <li><strong>訂位時間遲到超過 15 分鐘：</strong>日本餐廳非常準時，遲到 15 分鐘未主動致電告知，系統會直接視為 No-show 取消座位並扣取違約金。</li>
+            <li><strong>同時段多訂兩家「先佔位」忘記取消：</strong>若行程改變，務必在規定截止前（通常 1～3 天前）從確認信裡的取消連結點選「キャンセル（Cancel）」，否則不僅被扣信用卡費，還會讓該門號或帳號被黑名單。</li>
+            <li><strong>別把「幾歲小孩」漏算進人數：</strong>日本居酒屋與燒肉店大多依人頭算座位甚至有「お通し（小菜費）」，帶嬰幼兒或兒童務必在訂位時如實填入人數並勾選兒童需求。</li>
+          </ul>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'japan-taxi-go-app-uber-comparison-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 日本叫計程車實測攻略】GO App vs Uber 誰比較便宜？3～4 人短程分攤竟然比地鐵划算！預約手續費與「上車地點別亂設」避雷！',
