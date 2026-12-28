@@ -47,6 +47,109 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'seoul-incheon-airport-arex-bus-night-transit-guide-2026',
+    category: '票券攻略',
+    title: '【2026-2027 首爾仁川機場進市區全攻略】AREX 直達車 vs 普通車 vs 機場巴士 6001/6015 實測！深夜紅眼班機回明洞弘大怎麼搭最省？',
+    author: '黑白飛特派團隊',
+    readTime: '11 分鐘',
+    image: 'https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027首爾仁川機場進市區AREX直達車機場巴士60016015深夜紅眼交通攻略',
+    badge: '紅眼班機救星',
+    excerpt: '飛韓國首爾仁川機場（ICN），下飛機後去弘大、明洞、東大門到底該搭「AREX 機場快線直達車」、「普通車」還是「機場巴士 6001 / 6015」？其實去弘大千萬別買 AREX 直達車（根本不停弘大，直接刷 T-money 或氣候同行卡搭普通車只要 ₩4,450 還免對號！）；帶 29 吋大行李住明洞、乙支路、東大門，直接搭機場巴士免爬地鐵樓梯最爽！本篇實測比較三大交通費用、停靠站、深夜 N6001/N6701 夜間巴士時刻與紅眼班機進市區解法！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            弘大別買直達車
+          </div>
+          <h4 className="text-lg font-bold mb-3 flex items-center gap-2">
+            <Train className="w-5 h-5 text-amber-700" />
+            一句話先看懂：仁川機場進首爾市區「不搭錯」口訣
+          </h4>
+          <ul className="space-y-2 text-sm text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>住「弘大入口」選 AREX 普通車：</strong>直達車<strong>不停弘大</strong>！搭一般「普通車（All Stop Train）」刷 T-money / WOWPASS / 氣候同行卡，53 分鐘直達弘大只要約 <strong>₩4,450</strong>（台幣約 100 元），班次又超多！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>住「首爾站 / 需接轉 KTX」選 AREX 直達車：</strong>仁川機場 T1 43 分鐘／T2 51 分鐘直達首爾站不中停，全車對號座、有獨立大行李架，提前在 <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black font-bold">Klook 線上買優惠票 →</a> 比現場買更划算！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>住「明洞 / 乙支路 / 東大門 / 江南」選機場巴士 6001/6015/6002：</strong>韓國地鐵換線很多樓梯沒手扶梯！搭機場巴士上車司機幫你扛行李放車底，直接送到飯店門口（單程約 ₩17,000）。</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Coins className="w-6 h-6 text-black" />
+          一、仁川機場（T1 / T2）進市區 3 大方式實測比較
+        </h3>
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">交通工具</th>
+                <th className="p-3 border border-black">參考車資＆時間</th>
+                <th className="p-3 border border-black">停靠重點站</th>
+                <th className="p-3 border border-black">優缺點實測</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">AREX 普通車<br /><span className="text-xs font-normal text-green-700">藍線・每站都停</span></td>
+                <td className="p-3 font-bold text-green-700">約 ₩4,450～₩5,050<br />（53～66 分鐘）</td>
+                <td className="p-3">金浦機場、數位媒體城、<strong>弘大入口</strong>、孔德、首爾站</td>
+                <td className="p-3">最便宜！但像捷運橫排座位沒有專屬行李架，拿 29 吋大箱尖峰時段較擠。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">AREX 直達車<br /><span className="text-xs font-normal text-orange-700">橘線・對號快車</span></td>
+                <td className="p-3 font-bold">約 ₩11,000（線上優惠約 NT$210～250）<br />（T1 43 分 / T2 51 分）</td>
+                <td className="p-3"><strong>只停首爾站</strong>（中間完全不停！）</td>
+                <td className="p-3">對號座超舒適＋有免費 Wi-Fi＆大行李架，回程還可在首爾站辦「市區預辦登機＋先託運行李」！</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">機場高級巴士<br /><span className="text-xs font-normal text-blue-700">6001 / 6015 / 6002</span></td>
+                <td className="p-3 font-bold">約 ₩17,000<br />（65～90 分鐘）</td>
+                <td className="p-3"><strong>6015</strong> 明洞・乙支路<br /><strong>6001</strong> 明洞・東大門<br /><strong>6002</strong> 弘大・新村・鐘路</td>
+                <td className="p-3">大沙發座椅超好睡、行李放車腹免扛樓梯；唯一缺點是上下班時間進市區可能微塞車。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Moon className="w-6 h-6 text-black" />
+          二、搭紅眼班機「凌晨降落仁川」怎麼回市區？
+        </h3>
+        <div className="p-5 bg-gray-50 sketch-border mb-8 space-y-3 text-sm text-gray-800 leading-relaxed">
+          <p>
+            AREX 地鐵末班車大約在 <strong>23:30～23:50</strong> 就收班了！如果你搭廉航紅眼班機在半夜 00:00～04:30 才出關，還有這 3 種解法：
+          </p>
+          <ul className="list-disc pl-5 space-y-2">
+            <li><strong>1. 深夜機場巴士（N6000 / N6001 / N6701 / N6703）：</strong><br />專為紅眼旅客開的夜間巴士！其中 <strong>N6001</strong> 開往首爾站（部分班次可接市區），<strong>N6701</strong> 直達市廳／乙支路／東大門 DDP，票價同樣約 ₩17,000（部分路線需先在 T-money / 售票機／APP 購票）。</li>
+            <li><strong>2. 機場 24 小時汗蒸幕 / 膠囊旅館（Spa On Air / Darakhyu）：</strong><br />凌晨 2 點進市區其實很多飯店也不能提前入住，直接在仁川機場 T1 B1 的「Spa On Air」或 T1/T2 膠囊旅館「閣樓休（Darakhyu）」洗澡補眠到早上 6 點，再搭首班 AREX 普通車進市區超省力！</li>
+            <li><strong>3. 3～4 人同行直接預約機場專車接送：</strong><br />半夜出關累到不想等夜間巴士（1～2 小時才一班），3～4 人平分包車從仁川直達弘大或明洞飯店門口，半夜不塞車只要 50 分鐘就躺上床！</li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <AlertTriangle className="w-6 h-6 text-black" />
+          三、仁川機場搭車必避的 3 個新手地雷
+        </h3>
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-4">
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
+            <li><strong>別刷「氣候同行卡」直接搭 AREX 去機場：</strong>氣候同行卡（Climate Card）<strong>可以使用於「市區 ➔ 仁川機場」的 AREX 普通車</strong>，但要注意過去部分外圍路段規範異動，且<strong>絕對不能拿來搭橘色 AREX 直達車</strong>，上車前務必確認閘門顏色（藍色普通車 vs 橘色直達車）！</li>
+            <li><strong>T1（第一航廈）與 T2（第二航廈）別跑錯：</strong>大韓航空、真航空、華航在 T2；長榮、星宇、虎航、韓亞、濟州、德威、釜山航空在 T1。搭機場巴士或買 AREX 車票時航廈要選對。</li>
+            <li><strong>機場巴士要先看「現金還是刷 T-money / 買票」：</strong>仁川機場出來在客運售票機或櫃檯買票劃位最穩，T-money 餘額不足 ₩17,000 會被司機請下車儲值；出發前建議先備好 <a href="/go/esim" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black font-bold">韓國上網 eSIM →</a>，在機場用 Naver Map 查巴士即時到站時間超準！</li>
+          </ul>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'japan-restaurant-reservation-tabelog-google-maps-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 日本餐廳訂位不求人全攻略】不會講日文怎麼訂燒肉／居酒屋？Tabelog vs Google Maps 免費預約、日本手機號碼卡關與「No-show 扣款」防雷！',
