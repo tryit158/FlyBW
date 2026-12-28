@@ -70,11 +70,11 @@ export const articlesData: Article[] = [
           <ul className="space-y-2 text-sm text-gray-800">
             <li className="flex items-start gap-2">
               <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
-              <span><strong>住「弘大入口」選 AREX 普通車：</strong>直達車<strong>不停弘大</strong>！搭一般「普通車（All Stop Train）」刷 T-money / WOWPASS / 氣候同行卡，53 分鐘直達弘大只要約 <strong>₩4,450</strong>（台幣約 100 元），班次又超多！</span>
+              <span><strong>住「弘大入口」選 AREX 普通車：</strong>直達車<strong>不停弘大</strong>！搭一般「普通車（All Stop Train）」刷 T-money / <a href="/go/klook-wowpass" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black font-bold">WOWPASS（仁川機場領取預約） →</a> / 氣候同行卡，53 分鐘直達弘大只要約 <strong>₩4,450</strong>（台幣約 100 元），班次又超多！</span>
             </li>
             <li className="flex items-start gap-2">
               <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
-              <span><strong>住「首爾站 / 需接轉 KTX」選 AREX 直達車：</strong>仁川機場 T1 43 分鐘／T2 51 分鐘直達首爾站不中停，全車對號座、有獨立大行李架，提前在 <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black font-bold">Klook 線上買優惠票 →</a> 比現場買更划算！</span>
+              <span><strong>住「首爾站 / 需接轉 KTX」選 AREX 直達車：</strong>仁川機場 T1 43 分鐘／T2 51 分鐘直達首爾站不中停，全車對號座、有獨立大行李架，提前在 <a href="/go/klook-arex" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black font-bold">Klook 線上買 AREX 優惠票 →</a> 比現場買更划算！</span>
             </li>
             <li className="flex items-start gap-2">
               <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
