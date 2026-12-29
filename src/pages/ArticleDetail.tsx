@@ -62,6 +62,7 @@ export default function ArticleDetail() {
     const isShibuya = /shibuya-sky|shibuya|澀谷|渋谷/i.test(text);
     const isTaxi = /taxi|計程車|叫車|uber|go-app/i.test(text);
     const isArex = /arex|incheon|仁川機場/i.test(text);
+    const isWinter = /冬天|防寒|滑雪|雪地|冰爪|winter|ski|snow/i.test(text);
     const isShopping = /藥妝|退稅|電器|海關|行李|超市|百元|3coins|防寒|滑雪|打包|手提|託運|超重|7kg|行動電源|充電|鋰電池|drugstore|tax-free|customs|baggage|appliances|supermarket|100yen|winter|ski|packing|carry-on|powerbank/i.test(text);
     const isHotel = /訂房|飯店|住宿|hotel/i.test(text);
     const isDrive = /自駕|租車|etc|car-rental|self-drive/i.test(text);
@@ -76,6 +77,7 @@ export default function ArticleDetail() {
         isShibuya,
         isTaxi,
         isArex,
+        isWinter,
         isShopping,
         isHotel,
         isDrive,
@@ -97,6 +99,7 @@ export default function ArticleDetail() {
         isShibuya,
         isTaxi,
         isArex,
+        isWinter,
         isShopping,
         isHotel,
         isDrive,
@@ -117,6 +120,7 @@ export default function ArticleDetail() {
       isShibuya,
       isTaxi,
       isArex,
+      isWinter,
       isShopping,
       isHotel,
       isDrive,
@@ -445,8 +449,8 @@ export default function ArticleDetail() {
                 🧳 怕掃貨超重被罰錢或防寒裝備還沒買齊？行前先備好：
               </span>
               <div className="flex items-center gap-3 font-black flex-wrap">
-                <a href="/go/luggage" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black">
-                  行李箱防塵套・壓縮袋・電子秤 (蝦皮) →
+                <a href={contextOffer.isWinter ? '/go/winter-gear' : '/go/luggage'} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black">
+                  {contextOffer.isWinter ? '雪地防滑鞋套・壓縮袋・防寒裝備 (蝦皮) →' : '行李箱防塵套・壓縮袋・電子秤 (蝦皮) →'}
                 </a>
                 <a href={contextOffer.esimLink} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
                   吃到飽 eSIM →

@@ -78,7 +78,7 @@ export const articlesData: Article[] = [
             </li>
             <li className="flex items-start gap-2">
               <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
-              <span><strong>厚外套與羽絨用「壓縮袋」打包省一半空間：</strong>出發前先用 <a href="/go/luggage" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black font-bold">手捲式壓縮袋＆旅遊裝備（蝦皮挑款） →</a> 收納，才不會兩件外套就把 28 吋行李箱塞爆！</span>
+              <span><strong>厚外套與羽絨用「壓縮袋」打包省一半空間：</strong>出發前先用 <a href="/go/winter-gear" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black font-bold">手捲式壓縮袋＆冬季防寒裝備（蝦皮挑款） →</a> 收納，才不會兩件外套就把 28 吋行李箱塞爆！</span>
             </li>
           </ul>
         </div>
@@ -119,7 +119,7 @@ export const articlesData: Article[] = [
           <div className="p-4 sketch-border bg-white space-y-2 text-sm">
             <div className="font-bold text-base">🥾 1. 簡易橡膠防滑冰爪（雪地必備）</div>
             <p className="text-gray-600 leading-relaxed">
-              札幌、小樽或輕井澤融雪後的地面會變成透明「黑冰（Black Ice）」，穿一般球鞋或雪靴一樣會滑到四腳朝天！出發前在蝦皮或當地便利商店買一組 <strong>可套鞋底的簡易防滑鞋套（約台幣 100～200 元）</strong>，進室內前拆下來收進小袋子就好（切記：穿釘子冰爪踩進飯店大理石或木地板會滑倒且刮傷地板）。
+              札幌、小樽或輕井澤融雪後的地面會變成透明「黑冰（Black Ice）」，穿一般球鞋或雪靴一樣會滑到四腳朝天！出發前在蝦皮或當地便利商店買一組 <a href="/go/winter-gear" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black font-bold">可套鞋底的簡易防滑鞋套（點此挑款） →</a>，進室內前拆下來收進小袋子就好（切記：穿釘子冰爪踩進飯店大理石或木地板會滑倒且刮傷地板）。
             </p>
           </div>
           <div className="p-4 sketch-border bg-white space-y-2 text-sm">
