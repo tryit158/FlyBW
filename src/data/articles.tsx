@@ -47,6 +47,116 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-winter-outfit-layering-heattech-snow-gear-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本冬天穿搭＆防寒裝備實測】去東京大阪／北海道別穿厚毛衣！玉米式穿法、雪地防滑鞋套與「室內暖氣熱到爆」避雷！',
+    author: '黑白飛特派團隊',
+    readTime: '10 分鐘',
+    image: 'https://images.unsplash.com/photo-1542640244-7e672d6cef4e?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本冬天穿搭防寒裝備實測東京大阪北海道玉米式穿法雪地防滑避雷攻略',
+    badge: '防寒免帶厚重',
+    excerpt: '冬天去東京、大阪、首爾或北海道最常犯的錯誤，就是穿了一堆超厚高領毛衣跟發熱衣出門——結果室外 3 度剛剛好，一走進電車、百貨公司或居酒屋，暖氣直接開到 26 度，全身悶汗又脫不掉超痛苦！其實日韓冬天內行人一律採用「玉米式穿法（內層排汗薄長袖＋外層防風厚羽絨）」，進室內只要脫掉一件外套就涼爽，行李箱體積也直接少一半！本篇整理東京/關西 vs 北海道/韓國零下溫差穿法、雪地防滑鞋底對策與必備輕量防寒小物！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            別穿高領厚毛衣
+          </div>
+          <h4 className="text-lg font-bold mb-3 flex items-center gap-2">
+            <Snowflake className="w-5 h-5 text-amber-700" />
+            一句話先看懂：冬天飛日韓 3 大穿衣黃金鐵則
+          </h4>
+          <ul className="space-y-2 text-sm text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>改用「玉米式穿法」別穿「洋蔥式 4～5 層」：</strong>日韓電車、飯店與餐廳冬天暖氣極強（常達 24～27°C）！內層穿「輕薄長袖／圓領一般發熱衣」，外層直接套一件「防風長版羽絨或大衣」，進室內一秒脫外套最舒服，不會在百貨公司脫到滿手衣服。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>東京／大阪（3～10°C）千萬別穿「極暖/超極暖發熱衣」：</strong>都市逛街走路＋搭地鐵一直進出室內，穿極暖發熱衣流汗後走出室外吹冷風反而更容易感冒！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>厚外套與羽絨用「壓縮袋」打包省一半空間：</strong>出發前先用 <a href="/go/luggage" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black font-bold">手捲式壓縮袋＆旅遊裝備（蝦皮挑款） →</a> 收納，才不會兩件外套就把 28 吋行李箱塞爆！</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Flame className="w-6 h-6 text-black" />
+          一、東京／大阪 vs 北海道／首爾：冬天怎麼穿才對？
+        </h3>
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">地區＆冬季氣溫</th>
+                <th className="p-3 border border-black">上身玉米式搭配</th>
+                <th className="p-3 border border-black">下身＆鞋子重點</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">東京 / 大阪 / 京都 / 福岡<br /><span className="text-xs font-normal text-gray-500">約 2°C ～ 11°C（乾冷）</span></td>
+                <td className="p-3"><strong>內：</strong>一般款 Heattech 或純棉薄長袖<br /><strong>中：</strong>薄針織衫 / 大學 T<br /><strong>外：</strong>防風短羽絨或羊毛大衣</td>
+                <td className="p-3">牛仔褲／寬褲即可（免穿發熱褲），搭配好走防潑水運動鞋＋中筒厚襪。</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">北海道 / 東北 / 首爾<br /><span className="text-xs font-normal text-blue-700">約 -8°C ～ 2°C（會下雪）</span></td>
+                <td className="p-3"><strong>內：</strong>中階或極暖發熱衣（忌不透氣）<br /><strong>中：</strong>抓絨刷毛或輕羽絨背心<br /><strong>外：</strong>防風防水長版羽絨（蓋過屁股）</td>
+                <td className="p-3 font-bold text-red-700">發熱褲＋防風外褲；鞋子務必防潑水＋深紋止滑鞋底（或外掛冰爪）！</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Footprints className="w-6 h-6 text-black" />
+          二、比冷更可怕的是「結冰滑倒」＆「乾燥靜電」！4 個必備救命小物
+        </h3>
+        <div className="grid md:grid-cols-2 gap-4 mb-8">
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">🥾 1. 簡易橡膠防滑冰爪（雪地必備）</div>
+            <p className="text-gray-600 leading-relaxed">
+              札幌、小樽或輕井澤融雪後的地面會變成透明「黑冰（Black Ice）」，穿一般球鞋或雪靴一樣會滑到四腳朝天！出發前在蝦皮或當地便利商店買一組 <strong>可套鞋底的簡易防滑鞋套（約台幣 100～200 元）</strong>，進室內前拆下來收進小袋子就好（切記：穿釘子冰爪踩進飯店大理石或木地板會滑倒且刮傷地板）。
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">🧣 2. 可拆式圍巾＋觸控防風手套＋毛帽</div>
+            <p className="text-gray-600 leading-relaxed">
+              日本冬天室外體感冷，90% 是因為「脖子、耳朵跟手指吹風」！帶這三樣小配件比穿三件毛衣更有用，進室內或電車一秒塞進包包，手機查 Google Maps 時不用脫手套手凍僵。
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">💧 3. 高保濕護唇膏＋護手霜＋靜電噴霧</div>
+            <p className="text-gray-600 leading-relaxed">
+              日本冬季濕度常低於 30%（飯店開暖氣更乾），每天摸金屬門把或拉行李箱拉桿都會被電到尖叫！睡前飯店房間記得放一條濕毛巾或開加濕器，護唇膏隨身帶。
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">🔥 4. 貼式暖暖包別「直接貼」或進機場託運</div>
+            <p className="text-gray-600 leading-relaxed">
+              去北海道建議貼在「肩胛骨中間」或買「鞋墊式暖暖包」貼襪底；另外提醒：傳統鐵粉一次性暖暖包可手提也能託運（少量自用），但<strong>充電式鋰電池暖手寶只能手提隨身、嚴禁放進託運行李</strong>！
+            </p>
+          </div>
+        </div>
+
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-4">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2 text-red-800">
+            <AlertTriangle className="w-5 h-5" />
+            冬天飛日韓穿衣絕對要避開的 3 個地雷
+          </h4>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
+            <li><strong>別穿「刷毛厚褲＋發熱褲」兩層去東京大阪：</strong>在戶外走 15 分鐘進百貨公司會熱到雙腿發癢冒汗，完全沒地方脫！</li>
+            <li><strong>別在雪地穿「白色帆布鞋／網布慢跑鞋」：</strong>雪水融化滲進鞋面半小時整雙腳就濕透凍傷，務必噴防水噴霧或穿防水靴／Gore-Tex 鞋款。</li>
+            <li><strong>大外套別全塞進 7kg 手提登機箱：</strong>搭廉航不想超重，出發與回程時把最厚重的外套直接穿在身上或掛在手臂上過登機門，能多省下 1.5～2 公斤行李額度！</li>
+          </ul>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'seoul-incheon-airport-arex-bus-night-transit-guide-2026',
     category: '票券攻略',
     title: '【2026-2027 首爾仁川機場進市區全攻略】AREX 直達車 vs 普通車 vs 機場巴士 6001/6015 實測！深夜紅眼班機回明洞弘大怎麼搭最省？',
