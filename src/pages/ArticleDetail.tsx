@@ -479,6 +479,56 @@ export default function ArticleDetail() {
           {article.content}
         </div>
 
+        {/* 延伸閱讀：相關攻略推薦（緊接正文，拉高站內互轉） */}
+        {relatedArticles.length > 0 && (
+          <section aria-label="相關攻略推薦" className="mt-10 pt-8 border-t-2 border-black border-dashed space-y-4">
+            <div className="flex items-center justify-between">
+              <h3 className="text-lg md:text-xl font-black flex items-center gap-2 text-gray-900">
+                <BookOpen className="w-5 h-5 text-indigo-600" /> 旅伴都在看：相關避坑推薦
+              </h3>
+              <Link to="/articles" className="text-xs font-bold underline underline-offset-4 hover:text-indigo-700">
+                看全部 {articlesData.length} 篇 →
+              </Link>
+            </div>
+            <div className="grid md:grid-cols-3 gap-4">
+              {relatedArticles.map((rel) => {
+                const relTitle = rel.title.replace(/<[^>]+>/g, '');
+                return (
+                  <Link
+                    key={rel.id}
+                    to={`/articles/${rel.id}`}
+                    className="sketch-border bg-white hover:bg-gray-50 transition-colors overflow-hidden flex flex-col group"
+                  >
+                    <div className="aspect-video w-full overflow-hidden border-b-2 border-black bg-gray-100">
+                      <img
+                        src={rel.image}
+                        alt={rel.imageAlt}
+                        loading="lazy"
+                        referrerPolicy="no-referrer"
+                        className="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-300"
+                      />
+                    </div>
+                    <div className="p-3.5 flex flex-col flex-grow justify-between gap-2">
+                      <div>
+                        <div className="flex items-center justify-between gap-2 mb-1.5 text-[11px] font-bold text-gray-500">
+                          <span className="bg-gray-100 text-black px-2 py-0.5 sketch-border">{rel.category}</span>
+                          <span>{rel.readTime}</span>
+                        </div>
+                        <h4 className="font-bold text-sm leading-snug text-gray-900 line-clamp-2 group-hover:underline">
+                          {relTitle}
+                        </h4>
+                      </div>
+                      <span className="text-xs font-black text-indigo-700 inline-flex items-center gap-1">
+                        閱讀攻略 <ArrowRight className="w-3 h-3" />
+                      </span>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
         {/* 即時含稅甜甜價機票小卡 + AI 行程規劃入口 */}
         <section
           aria-label="即時機票優惠與行程規劃"
@@ -651,56 +701,6 @@ export default function ArticleDetail() {
             )}
           </button>
         </section>
-
-        {/* 延伸閱讀：相關攻略推薦 */}
-        {relatedArticles.length > 0 && (
-          <section aria-label="相關攻略推薦" className="mt-10 pt-8 border-t-2 border-black border-dashed space-y-4">
-            <div className="flex items-center justify-between">
-              <h3 className="text-lg md:text-xl font-black flex items-center gap-2 text-gray-900">
-                <BookOpen className="w-5 h-5 text-indigo-600" /> 旅伴都在看：相關避坑推薦
-              </h3>
-              <Link to="/articles" className="text-xs font-bold underline underline-offset-4 hover:text-indigo-700">
-                看全部 {articlesData.length} 篇 →
-              </Link>
-            </div>
-            <div className="grid md:grid-cols-3 gap-4">
-              {relatedArticles.map((rel) => {
-                const relTitle = rel.title.replace(/<[^>]+>/g, '');
-                return (
-                  <Link
-                    key={rel.id}
-                    to={`/articles/${rel.id}`}
-                    className="sketch-border bg-white hover:bg-gray-50 transition-colors overflow-hidden flex flex-col group"
-                  >
-                    <div className="aspect-video w-full overflow-hidden border-b-2 border-black bg-gray-100">
-                      <img
-                        src={rel.image}
-                        alt={rel.imageAlt}
-                        loading="lazy"
-                        referrerPolicy="no-referrer"
-                        className="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-300"
-                      />
-                    </div>
-                    <div className="p-3.5 flex flex-col flex-grow justify-between gap-2">
-                      <div>
-                        <div className="flex items-center justify-between gap-2 mb-1.5 text-[11px] font-bold text-gray-500">
-                          <span className="bg-gray-100 text-black px-2 py-0.5 sketch-border">{rel.category}</span>
-                          <span>{rel.readTime}</span>
-                        </div>
-                        <h4 className="font-bold text-sm leading-snug text-gray-900 line-clamp-2 group-hover:underline">
-                          {relTitle}
-                        </h4>
-                      </div>
-                      <span className="text-xs font-black text-indigo-700 inline-flex items-center gap-1">
-                        閱讀攻略 <ArrowRight className="w-3 h-3" />
-                      </span>
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
-          </section>
-        )}
 
         <footer className="mt-10 pt-6 border-t-2 border-black border-dashed flex justify-between items-center flex-wrap gap-4">
           <Link 

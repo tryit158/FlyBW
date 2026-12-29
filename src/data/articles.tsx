@@ -137,7 +137,7 @@ export const articlesData: Article[] = [
           <div className="p-4 sketch-border bg-white space-y-2 text-sm">
             <div className="font-bold text-base">🔥 4. 貼式暖暖包別「直接貼」或進機場託運</div>
             <p className="text-gray-600 leading-relaxed">
-              去北海道建議貼在「肩胛骨中間」或買「鞋墊式暖暖包」貼襪底；另外提醒：傳統鐵粉一次性暖暖包可手提也能託運（少量自用），但<strong>充電式鋰電池暖手寶只能手提隨身、嚴禁放進託運行李</strong>！
+              去北海道建議貼在「肩胛骨中間」或買「鞋墊式暖暖包」貼襪底；另外提醒：傳統鐵粉一次性暖暖包可手提也能託運（少量自用），但<strong>充電式鋰電池暖手寶只能手提隨身、嚴禁放進託運行李</strong>（出發前順手檢查：<a href="/articles/japan-korea-powerbank-flight-rules-wh-chargespot-2026" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black font-bold">日韓行動電源 Wh 數值與託運安檢紅線 →</a>）！
             </p>
           </div>
         </div>
@@ -150,7 +150,7 @@ export const articlesData: Article[] = [
           <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
             <li><strong>別穿「刷毛厚褲＋發熱褲」兩層去東京大阪：</strong>在戶外走 15 分鐘進百貨公司會熱到雙腿發癢冒汗，完全沒地方脫！</li>
             <li><strong>別在雪地穿「白色帆布鞋／網布慢跑鞋」：</strong>雪水融化滲進鞋面半小時整雙腳就濕透凍傷，務必噴防水噴霧或穿防水靴／Gore-Tex 鞋款。</li>
-            <li><strong>大外套別全塞進 7kg 手提登機箱：</strong>搭廉航不想超重，出發與回程時把最厚重的外套直接穿在身上或掛在手臂上過登機門，能多省下 1.5～2 公斤行李額度！</li>
+            <li><strong>大外套別全塞進 7kg 手提登機箱：</strong>搭廉航不想超重，出發與回程時把最厚重的外套直接穿在身上或掛在手臂上過登機門，能多省下 1.5～2 公斤行李額度（想只帶登機箱玩一週？看這篇 <a href="/articles/japan-hotel-coin-laundry-packing-7kg-guide-2026" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black font-bold">日本飯店投幣洗衣機＋7kg 輕裝打包攻略 →</a>）！</li>
           </ul>
         </div>
       </>
