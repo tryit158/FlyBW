@@ -47,6 +47,121 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-onsen-sento-etiquette-tattoo-rules-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本溫泉＆錢湯避坑全攻略】毛巾能下水嗎？刺青怎麼辦、混浴年齡新制、150 日圓入湯稅與泡湯防暈地雷一次搞懂！',
+    author: '黑白飛特派團隊',
+    readTime: '9 分鐘',
+    image: 'https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本溫泉錢湯禮儀刺青遮蓋混浴年齡入湯稅避雷攻略',
+    badge: '冬日泡湯必讀',
+    excerpt: '冬天飛日本泡溫泉、住溫泉飯店或體驗在地錢湯，最怕一腳踏進去踩到當地人白眼的潛規則！小毛巾到底要放頭頂還是池邊？有小刺青一定不能泡嗎？帶小孩進男女湯的混浴年齡上限現在很多縣市已經降到 6 歲／120cm？還有吃飽喝啤酒馬上泡湯超危險的「熱休克」、以及退房多收的 150 日圓入湯稅！本篇把 2026 最新日本大浴場、傳統錢湯與私人湯屋禮儀一次整理好！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            泡湯別踩白眼雷
+          </div>
+          <h3 className="text-xl font-bold mb-3 flex items-center gap-2 text-amber-950">
+            <Sparkles className="w-5 h-5 text-amber-700" />
+            先看結論：日本泡湯 3 個最容易被誤會的規矩
+          </h3>
+          <ul className="space-y-2.5 text-sm md:text-base text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>小毛巾絕對不能泡進溫泉水裡：</strong>進浴池前必須先在淋浴區坐著沖洗乾淨；小毛巾可以<strong>摺好放在頭頂、池邊乾燥石頭上，或留在置物籃</strong>，千萬別拿去池裡搓澡或擰乾！</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>小刺青不是完全沒救，但先看場所：</strong>傳統「公營錢湯（如東京澡堂）」大多允許刺青者入場；但多數「溫泉飯店大浴場」仍禁止外露刺青，需用膚色防水遮蓋貼布（僅限巴掌內大小）或直接預約「貸切風呂（私人湯屋）」。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>吃飽／喝酒別立刻下水，小心「熱休克」：</strong>日本冬天浴室與更衣室溫差大，飯後 1 小時內或飲酒後泡高溫湯容易血壓驟降頭暈，進池前先用溫水從腳底、手腳慢慢潑身體適應溫度。</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <BedDouble className="w-6 h-6 text-black" />
+          一、溫泉飯店大浴場 vs 街邊錢湯 vs 貸切湯屋：差別一次看懂
+        </h3>
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">泡湯類型</th>
+                <th className="p-3 border border-black">費用＆毛巾備品</th>
+                <th className="p-3 border border-black">刺青＆入湯稅重點</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">溫泉飯店大浴場<br /><span className="text-xs font-normal text-gray-500">箱根、河口湖、多美迎等</span></td>
+                <td className="p-3">房客免費（少數需在房間拿大小毛巾帶去，務必先看房內說明）。</td>
+                <td className="p-3">多數禁止刺青外露；入住或退房現場會另收<strong>每人每晚約 150 日圓「入湯稅」</strong>（不含在線上房價內）。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">街邊傳統錢湯<br /><span className="text-xs font-normal text-gray-500">東京、大阪在地澡堂</span></td>
+                <td className="p-3">約 <strong>500～550 日圓</strong>（投幣買券），多數只提供熱水池／電氣浴，毛巾與洗沐需自備或現場加購（約 100～300 日圓）。</td>
+                <td className="p-3 text-emerald-800 font-bold">多數錢湯對刺青友善（公眾浴場法規範），但仍以門口公告為準，免收飯店入湯稅。</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">貸切風呂／私人湯屋<br /><span className="text-xs font-normal text-gray-500">情侶、親子、刺青族首選</span></td>
+                <td className="p-3">計時制（約 45～60 分鐘 <strong>2,500～5,000 日圓</strong>，部分溫泉旅館房客免費預約）。</td>
+                <td className="p-3"><strong>刺青完全不受限</strong>、全家人可一起泡不受混浴年齡限制；也可透過 <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black font-bold">Klook 預訂日歸溫泉／萬葉俱樂部門票 →</a> 省排隊。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <ShowerHead className="w-6 h-6 text-black" />
+          二、日本泡湯最常踩的 4 個潛規則（90% 初次去都會搞錯）
+        </h3>
+        <div className="grid md:grid-cols-2 gap-4 mb-8">
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">🧼 1. 沖洗區一定要「坐著洗」</div>
+            <p className="text-gray-600 leading-relaxed">
+              日本浴場淋浴蓮蓬頭旁都會附小矮凳與水瓢。務必<strong>坐著沖洗</strong>，避免站著沖水把泡沫濺到旁邊正在洗澡的客人；洗完記得把矮凳與水瓢沖乾淨放回原位、蓮蓬頭掛好。
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">👧 2. 親子混浴年齡上限已收緊至 6 歲</div>
+            <p className="text-gray-600 leading-relaxed">
+              近年東京、京都、北海道等地陸續修訂條例，<strong>多數浴場已將可隨異性家長入場的年齡上限從 9～10 歲下修至「6 歲以下（未就學）」或「身高 120cm 以下」</strong>，帶國小生出遊務必先看門口標示或改約貸切湯屋。
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">👟 3. 拖鞋夾與置物櫃鑰匙手環</div>
+            <p className="text-gray-600 leading-relaxed">
+              進大浴場門口的「公用拖鞋」長得都一樣，非常容易被別人穿錯！建議用浴場提供的<strong>號碼夾子夾好自己的拖鞋</strong>，或記住置放格編號；更衣室置物櫃的鑰匙手環直接套在手腕或腳踝下水即可。
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">📱 4. 更衣室嚴禁滑手機＆長髮要盤起</div>
+            <p className="text-gray-600 leading-relaxed">
+              就算沒在拍照，在更衣室拿出手機滑也是大忌（避免誤會偷拍）；進池前長髮務必用髮圈綁高，不要讓髮尾飄進池水裡。泡完回房間前記得多喝水或來瓶冰牛奶補水分！
+            </p>
+          </div>
+        </div>
+
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-4">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2 text-red-800">
+            <AlertTriangle className="w-5 h-5" />
+            出發泡湯前必看的 3 個避坑提醒
+          </h4>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
+            <li><strong>別穿著泳衣、內褲進傳統大浴場：</strong>除非標明「水着着用（穿泳衣區）」（如箱根小涌園ユネッサン），否則日本溫泉與錢湯一律全裸入浴（也禁止帶浴巾包身上進池）。</li>
+            <li><strong>生理期或剛做完醫美／有傷口避免泡大眾池：</strong>除了衛生考量，高溫溫泉水也容易刺激傷口或引起不適，可改選房間內附設的半露天風呂（露天風呂付客室）。</li>
+            <li><strong>冬天泡完湯走回車站別著涼：</strong>剛泡完身體微熱、毛孔全開，走出暖氣房吹冷風最容易感冒！建議搭配 <a href="/articles/japan-winter-outfit-layering-heattech-snow-gear-guide-2026" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black font-bold">日本冬天玉米式穿法＆防風外套指南 →</a>，也順便參考 <a href="/articles/tokyo-hakone-freepass-romancecar-owakudani-guide-2026" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black font-bold">東京箱根溫泉周遊券省錢路線 →</a>！</li>
+          </ul>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'japan-winter-outfit-layering-heattech-snow-gear-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 日本冬天穿搭＆防寒裝備實測】去東京大阪／北海道別穿厚毛衣！玉米式穿法、雪地防滑鞋套與「室內暖氣熱到爆」避雷！',
