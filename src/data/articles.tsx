@@ -47,6 +47,119 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-hair-iron-cordless-flight-voltage-guide-2026',
+    category: '行李圖解',
+    title: '【2026-2027 離子夾＆吹風機帶去日本全攻略】無線離子夾「手提＆託運」全禁！日本 100V 電壓會燒壞 Dyson 嗎？機場安檢紅線一次看懂！',
+    author: '黑白飛特派團隊',
+    readTime: '8 分鐘',
+    image: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027離子夾電捲棒吹風機帶去日本航空安檢與100V電壓規定攻略',
+    badge: '安檢紅線必讀',
+    excerpt: '飛日本最容易在機場安檢被當場沒收銷毀的東西，除了行動電源，第二名就是「無線充電式離子夾／電捲棒」！依日本國土交通省航空規定，內建不可拆卸鋰電池的無線離子夾「禁止手提上機、也禁止放進託運行李」，從日本回台灣安檢抓超嚴！此外，台灣帶去的 110V Dyson 吹風機插上日本 100V 插座為什麼會閃紅燈不能吹？本篇幫你一次整理有線／無線離子夾安檢規定與日韓電壓實測！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            回程日本安檢抓超嚴
+          </div>
+          <h3 className="text-xl font-bold mb-3 flex items-center gap-2 text-amber-950">
+            <Sparkles className="w-5 h-5 text-amber-700" />
+            先看結論：帶整髮器／吹風機飛日本 3 條鐵則
+          </h3>
+          <ul className="space-y-2.5 text-sm md:text-base text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>電池不可拆的「無線離子夾／電捲棒」完全不能飛：</strong>不管放手提還是託運通通禁止！去程台灣安檢有時沒攔，但<strong>從日本回台灣（成田／關西／新千歲）100% 攔截沒收</strong>，千萬別抱僥倖心態。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>帶「有線插電式」最穩：</strong>只要有電線、無內建鋰電池的離子夾、電捲棒與吹風機，<strong>手提或託運都沒有限制</strong>（建議優先選標示 <code>100V–240V</code> 國際雙電壓款）。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>台灣買的 110V Dyson 吹風機別帶去日本：</strong>日本電壓只有 100V，高瓦數台灣版 Dyson 常會觸發低電壓保護直接<strong>閃紅燈無法啟動</strong>，而且日本商務飯店多半已經配有 Panasonic / ReFa / Salonia 吹風機。</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Plane className="w-6 h-6 text-black" />
+          一、離子夾／電捲棒／吹風機：2026 航空安檢對照表
+        </h3>
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">整髮電器類型</th>
+                <th className="p-3 border border-black">手提上機</th>
+                <th className="p-3 border border-black">託運行李</th>
+                <th className="p-3 border border-black">實戰建議</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-red-50/40">
+                <td className="p-3 font-bold">無線離子夾／電捲棒<br /><span className="text-xs font-normal text-red-700">內建「不可拆卸」鋰電池</span></td>
+                <td className="p-3 font-bold text-red-700">❌ 禁止</td>
+                <td className="p-3 font-bold text-red-700">❌ 禁止</td>
+                <td className="p-3">日本國土交通省明文禁止攜帶（包含 Dyson Corrale 飛航鎖定也常在部分日本機場被拒，不建議賭）。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">無線離子夾<br /><span className="text-xs font-normal text-gray-500">電池「可完全拔下」且 ≤160Wh</span></td>
+                <td className="p-3 text-emerald-800 font-bold">✅ 電池必須手提</td>
+                <td className="p-3">✅ 拔掉電池後機身可託運</td>
+                <td className="p-3">安檢時主動把拆下來的電池拿出來過 X 光，避免海關誤判整支沒收。</td>
+              </tr>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">有線插電式離子夾／電捲棒<br /><span className="text-xs font-normal text-gray-500">支援 100V–240V 國際電壓</span></td>
+                <td className="p-3 text-emerald-800 font-bold">✅ 可以</td>
+                <td className="p-3 text-emerald-800 font-bold">✅ 可以</td>
+                <td className="p-3"><strong>最推薦！</strong>無電池限制，放託運最省事，出發前確認機身標示 <code>100-240V</code> 即可（可參考 <a href="/go/luggage" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black font-bold">防燙收納袋與旅遊打包裝備 →</a>）。</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">韓國、泰國買插頭注意<br /><span className="text-xs font-normal text-gray-500">日本 100V 兩孔扁插</span></td>
+                <td className="p-3 text-emerald-800 font-bold">✅ 可以</td>
+                <td className="p-3 text-emerald-800 font-bold">✅ 可以</td>
+                <td className="p-3">日本插頭與台灣完全通用（兩孔扁腳），但韓國是 220V 兩圓腳，去韓國記得帶萬國轉接頭並看清楚是否支援 220V。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Zap className="w-6 h-6 text-black" />
+          二、日本 100V vs 台灣 110V：到底會不會燒壞電器？
+        </h3>
+        <div className="grid md:grid-cols-2 gap-4 mb-8">
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">🔌 1. 台灣電器帶去日本：沒那麼熱或閃紅燈</div>
+            <p className="text-gray-600 leading-relaxed">
+              台灣標示單一電壓 <code>110V</code> 的傳統離子夾／吹風機帶去日本 <code>100V</code> 使用，通常不會馬上燒壞，但因為電壓略低，會出現<strong>升溫變慢、風力變小</strong>；而精密溫控的台灣版 Dyson 吹風機則常直接感測低壓保護而<strong>無法啟動</strong>。
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">⚠️ 2. 日本買電器帶回台灣：小心高功率跳電</div>
+            <p className="text-gray-600 leading-relaxed">
+              日本買回來的 <code>100V</code> 高功率發熱電器（吹風機、快煮鍋、水波爐）插在台灣 <code>110V</code>（實測常達 115V）插座長期使用，發熱元件容易過載減壽，詳細清單可看 <a href="/articles/japan-appliances-bring-back-taiwan-customs-guide-2026" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black font-bold">日本電器帶回台灣海關與電壓實測 →</a>。
+            </p>
+          </div>
+        </div>
+
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-4">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2 text-red-800">
+            <AlertTriangle className="w-5 h-5" />
+            最常被現場沒收的 3 個地雷
+          </h4>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
+            <li><strong>「只帶去程沒事，回程被日本安檢丟掉」：</strong>日本機場 X 光對圓柱狀發熱金屬＋鋰電池非常敏感，平價 USB 無線玉米鬚夾／瀏海夾是近年被沒收冠軍。</li>
+            <li><strong>「瓦斯／丁烷加熱式離子夾」一樣禁止：</strong>早期免插電的瓦斯罐加熱捲髮棒，依航空危險物品規範一樣<strong>嚴禁手提與託運</strong>。</li>
+            <li><strong>「飯店浴室插座只有 1200W 上限」：</strong>在日本商務飯店同時插兩支高功率電器容易跳電，想順便檢查行動電源規定可看 <a href="/articles/japan-korea-powerbank-flight-rules-wh-chargespot-2026" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black font-bold">日韓行動電源 Wh 數值與託運安檢紅線 →</a>！</li>
+          </ul>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'japan-onsen-sento-etiquette-tattoo-rules-guide-2026',
     category: '必讀攻略',
     title: '【2026-2027 日本溫泉＆錢湯避坑全攻略】毛巾能下水嗎？刺青怎麼辦、混浴年齡新制、150 日圓入湯稅與泡湯防暈地雷一次搞懂！',
