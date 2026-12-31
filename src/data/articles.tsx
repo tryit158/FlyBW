@@ -187,7 +187,7 @@ export const articlesData: Article[] = [
             </li>
             <li className="flex items-start gap-2">
               <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
-              <span><strong>小刺青不是完全沒救，但先看場所：</strong>傳統「公營錢湯（如東京澡堂）」大多允許刺青者入場；但多數「溫泉飯店大浴場」仍禁止外露刺青，需用膚色防水遮蓋貼布（僅限巴掌內大小）或直接預約「貸切風呂（私人湯屋）」。</span>
+              <span><strong>小刺青不是完全沒救，但先看場所：</strong>傳統「公營錢湯（如東京澡堂）」大多允許刺青者入場；但多數「溫泉飯店大浴場」仍禁止外露刺青，需用 <a href="/go/onsen-gear" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black font-bold">膚色防水遮蓋貼布／泡湯收納袋（蝦皮挑款） →</a>（僅限巴掌內大小）或直接預約「貸切風呂（私人湯屋）」。</span>
             </li>
             <li className="flex items-start gap-2">
               <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />

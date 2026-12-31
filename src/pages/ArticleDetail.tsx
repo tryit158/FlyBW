@@ -63,6 +63,7 @@ export default function ArticleDetail() {
     const isTaxi = /taxi|計程車|叫車|uber|go-app/i.test(text);
     const isArex = /arex|incheon|仁川機場/i.test(text);
     const isWinter = /冬天|防寒|滑雪|雪地|冰爪|winter|ski|snow/i.test(text);
+    const isOnsen = /溫泉|錢湯|泡湯|湯屋|刺青|onsen|sento/i.test(text);
     const isShopping = /藥妝|退稅|電器|海關|行李|超市|百元|3coins|防寒|滑雪|打包|手提|託運|超重|7kg|行動電源|充電|鋰電池|drugstore|tax-free|customs|baggage|appliances|supermarket|100yen|winter|ski|packing|carry-on|powerbank/i.test(text);
     const isHotel = /訂房|飯店|住宿|hotel/i.test(text);
     const isDrive = /自駕|租車|etc|car-rental|self-drive/i.test(text);
@@ -78,6 +79,7 @@ export default function ArticleDetail() {
         isTaxi,
         isArex,
         isWinter,
+        isOnsen,
         isShopping,
         isHotel,
         isDrive,
@@ -100,6 +102,7 @@ export default function ArticleDetail() {
         isTaxi,
         isArex,
         isWinter,
+        isOnsen,
         isShopping,
         isHotel,
         isDrive,
@@ -121,6 +124,7 @@ export default function ArticleDetail() {
       isTaxi,
       isArex,
       isWinter,
+      isOnsen,
       isShopping,
       isHotel,
       isDrive,
@@ -440,6 +444,20 @@ export default function ArticleDetail() {
                 )}
                 <a href={contextOffer.esimLink} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
                   吃到飽 eSIM →
+                </a>
+              </div>
+            </>
+          ) : contextOffer.isOnsen ? (
+            <>
+              <span className="font-bold text-gray-800">
+                ♨️ 準備去日本泡溫泉／錢湯？防水遮蓋貼與泡湯裝備先備好：
+              </span>
+              <div className="flex items-center gap-3 font-black flex-wrap">
+                <a href="/go/onsen-gear" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black">
+                  泡湯防水遮蓋貼・收納裝備 (蝦皮) →
+                </a>
+                <a href="/go/klook" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-orange-800 hover:text-black">
+                  Klook 日歸溫泉門票 →
                 </a>
               </div>
             </>
