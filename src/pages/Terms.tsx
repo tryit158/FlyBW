@@ -7,7 +7,7 @@ export default function Terms() {
       <Helmet>
         <title>服務條款 | 黑白飛 Fly B&W</title>
         <meta name="description" content="黑白飛 Fly B&W 的使用者服務條款與免責聲明。" />
-        <link rel="canonical" href="https://flybw.qzz.io/terms" />
+        <link rel="canonical" href="https://flybw.qzz.io/terms/" />
       </Helmet>
 
     <motion.div 

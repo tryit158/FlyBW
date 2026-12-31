@@ -65,7 +65,7 @@ export default function ArticlesList() {
       <Helmet>
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
-        <link rel="canonical" href="https://flybw.qzz.io/articles" />
+        <link rel="canonical" href="https://flybw.qzz.io/articles/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 
         <meta property="og:title" content={pageTitle} />

@@ -9,7 +9,7 @@ export default function ItineraryPlannerPage() {
       <Helmet>
         <title>AI 智能行程規劃師 | 黑白飛 Fly B&W 日韓東南亞懶人客製路書</title>
         <meta name="description" content="黑白飛 AI 智能行程規劃師：不想動腦排行程？一鍵自選東京、關西、沖繩、首爾、釜山、富國島，自動生成順遊時間軸、在地避坑秘笈、門票比價與 Google Maps 景點包！" />
-        <link rel="canonical" href="https://flybw.qzz.io/itinerary-planner" />
+        <link rel="canonical" href="https://flybw.qzz.io/itinerary-planner/" />
         <meta name="robots" content="index, follow" />
         <meta property="og:title" content="AI 智能行程規劃師 | 黑白飛 Fly B&W 日韓東南亞懶人客製路書" />
         <meta property="og:description" content="專為小資與親子設計！一秒產出東京、關西、首爾、富國島每日行程表、交通換乘與避坑秘笈。" />

@@ -116,10 +116,10 @@ const siteNavHtml = `
     <a href="/" class="font-bold text-xl">黑白飛 Fly B&amp;W</a>
     <nav class="flex gap-4 text-sm">
       <a href="/">首頁觀測儀</a>
-      <a href="/articles">全部 ${articlesData.length} 篇攻略</a>
-      <a href="/itinerary-planner">AI 行程規劃</a>
-      <a href="/about">關於我們</a>
-      <a href="/contact">聯絡我們</a>
+      <a href="/articles/">全部 ${articlesData.length} 篇攻略</a>
+      <a href="/itinerary-planner/">AI 行程規劃</a>
+      <a href="/about/">關於我們</a>
+      <a href="/contact/">聯絡我們</a>
     </nav>
   </header>
 `;
@@ -127,7 +127,7 @@ const siteNavHtml = `
 const siteFooterHtml = `
   <footer class="max-w-5xl mx-auto p-6 mt-12 border-t border-gray-200 text-sm text-gray-600">
     <p>© 2026 黑白飛 Fly B&amp;W | 日韓廉航含稅機票觀測、行李規範與實測自由行攻略</p>
-    <p>聯絡信箱：<a href="mailto:lisathy44@gmail.com">lisathy44@gmail.com</a> | <a href="/about">關於我們</a> | <a href="/contact">聯絡我們</a> | <a href="/privacy">隱私權政策</a> | <a href="/terms">服務條款</a></p>
+    <p>聯絡信箱：<a href="mailto:lisathy44@gmail.com">lisathy44@gmail.com</a> | <a href="/about/">關於我們</a> | <a href="/contact/">聯絡我們</a> | <a href="/privacy/">隱私權政策</a> | <a href="/terms/">服務條款</a></p>
   </footer>
 `;
 
@@ -135,10 +135,11 @@ console.log(`🔄 開始靜態預渲染 (Pre-render) 全站 ${articlesData.lengt
 
 let renderedCount = 0;
 
-for (const article of articlesData) {
+for (let idx = 0; idx < articlesData.length; idx++) {
+  const article = articlesData[idx];
   const cleanTitle = stripTags(article.title);
   const pageTitle = `${cleanTitle} | 黑白飛 Fly B&W`;
-  const canonical = `${BASE_URL}/articles/${article.id}`;
+  const canonical = `${BASE_URL}/articles/${article.id}/`;
 
   let contentHtml = '';
   try {
@@ -147,6 +148,15 @@ for (const article of articlesData) {
     console.warn(`⚠️ 文章 ${article.id} 預渲染內容失敗，改用摘要 fallback:`, (err as Error).message);
     contentHtml = `<p>${escapeHtml(article.excerpt)}</p>`;
   }
+
+  const relatedList = articlesData
+    .filter((a) => a.id !== article.id && a.category === article.category)
+    .slice(0, 3);
+  const relatedHtml = relatedList.length
+    ? `<section aria-label="相關攻略推薦"><h2>延伸閱讀：相關避坑攻略</h2><ul>${relatedList
+        .map((r) => `<li><a href="/articles/${escapeHtml(r.id)}/">${escapeHtml(stripTags(r.title))}</a></li>`)
+        .join('')}</ul></section>`
+    : '';
 
   const structuredDataGraph = {
     '@context': 'https://schema.org',
@@ -162,7 +172,7 @@ for (const article of articlesData) {
           '@type': 'Person',
           name: article.author,
           jobTitle: '旅遊情報專欄作家',
-          url: `${BASE_URL}/about`,
+          url: `${BASE_URL}/about/`,
         },
         publisher: {
           '@type': 'Organization',
@@ -185,7 +195,7 @@ for (const article of articlesData) {
         '@id': `${canonical}#breadcrumb`,
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: '首頁', item: `${BASE_URL}/` },
-          { '@type': 'ListItem', position: 2, name: '專欄文章', item: `${BASE_URL}/articles` },
+          { '@type': 'ListItem', position: 2, name: '專欄文章', item: `${BASE_URL}/articles/` },
           { '@type': 'ListItem', position: 3, name: cleanTitle, item: canonical },
         ],
       },
@@ -195,7 +205,7 @@ for (const article of articlesData) {
   const articleBody = `
     ${siteNavHtml}
     <main class="max-w-4xl mx-auto p-6 bg-white">
-      <nav aria-label="Breadcrumb"><a href="/">首頁</a> / <a href="/articles">專欄文章</a> / <span>${escapeHtml(article.category)}</span></nav>
+      <nav aria-label="Breadcrumb"><a href="/">首頁</a> / <a href="/articles/">專欄文章</a> / <span>${escapeHtml(article.category)}</span></nav>
       <article>
         <header>
           <h1>${escapeHtml(cleanTitle)}</h1>
@@ -204,6 +214,7 @@ for (const article of articlesData) {
         </header>
         <img src="${escapeHtml(article.image)}" alt="${escapeHtml(article.imageAlt)}" />
         <div class="markdown-body">${contentHtml}</div>
+        ${relatedHtml}
       </article>
     </main>
     ${siteFooterHtml}
@@ -229,7 +240,7 @@ for (const article of articlesData) {
 const articlesIndexLinks = articlesData
   .map((a) => {
     const t = escapeHtml(stripTags(a.title));
-    return `<li><h2><a href="/articles/${escapeHtml(a.id)}">${t}</a></h2><p>${escapeHtml(a.excerpt)}</p></li>`;
+    return `<li><h2><a href="/articles/${escapeHtml(a.id)}/">${t}</a></h2><p>${escapeHtml(a.excerpt)}</p></li>`;
   })
   .join('\n');
 
@@ -237,7 +248,7 @@ const articlesIndexHtml = injectRootContent(
   buildHeadMeta(templateHtml, {
     title: `日韓自由行攻略總覽（共 ${articlesData.length} 篇實測指南）| 黑白飛 Fly B&W`,
     description: `收錄 ${articlesData.length} 篇 2026-2027 日本、韓國自由行避坑指南、廉航行李規範、交通票券與超市百元店省錢實測。`,
-    canonical: `${BASE_URL}/articles`,
+    canonical: `${BASE_URL}/articles/`,
     image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1200&auto=format&fit=crop',
   }),
   `${siteNavHtml}
@@ -327,7 +338,7 @@ for (const page of staticPages) {
     buildHeadMeta(templateHtml, {
       title: page.title,
       description: page.description,
-      canonical: `${BASE_URL}/${page.route}`,
+      canonical: `${BASE_URL}/${page.route}/`,
       image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1200&auto=format&fit=crop',
     }),
     `${siteNavHtml}
@@ -351,7 +362,7 @@ const latestArticlesHtml = articlesData
   .slice(0, 24)
   .map((a) => {
     const t = escapeHtml(stripTags(a.title));
-    return `<article><h3><a href="/articles/${escapeHtml(a.id)}">${t}</a></h3><p>${escapeHtml(a.excerpt)}</p></article>`;
+    return `<article><h3><a href="/articles/${escapeHtml(a.id)}/">${t}</a></h3><p>${escapeHtml(a.excerpt)}</p></article>`;
   })
   .join('\n');
 
@@ -370,7 +381,7 @@ const homeBodyHtml = `
     <section>
       <h2>最新實測專欄精選（全站共 ${articlesData.length} 篇）</h2>
       ${latestArticlesHtml}
-      <p><a href="/articles">查看全部 ${articlesData.length} 篇日韓旅遊攻略 →</a></p>
+      <p><a href="/articles/">查看全部 ${articlesData.length} 篇日韓旅遊攻略 →</a></p>
     </section>
   </main>
   ${siteFooterHtml}
@@ -379,7 +390,7 @@ const homeBodyHtml = `
 const homeHtml = injectRootContent(
   buildHeadMeta(templateHtml, {
     title: '黑白飛 Fly B&W | 日韓廉航攻略、特價觀測機與親子出國裝備表',
-    description: '黑白飛 Fly B&W 提供最新日韓廉航機票觀測、行李超重避雷圖解、AI 行程規劃工具，以及 99 篇實測自由行省錢攻略。',
+    description: `黑白飛 Fly B&W 提供最新日韓廉航機票觀測、行李超重避雷圖解、AI 行程規劃工具，以及 ${articlesData.length} 篇實測自由行省錢攻略。`,
     canonical: `${BASE_URL}/`,
     image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1200&auto=format&fit=crop',
   }),

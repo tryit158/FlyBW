@@ -32,13 +32,13 @@ try {
 }
 
 const staticRoutes = [
-  { path: '', priority: '1.0', changefreq: 'daily' },
-  { path: '/itinerary-planner', priority: '0.9', changefreq: 'weekly' },
-  { path: '/articles', priority: '0.9', changefreq: 'daily' },
-  { path: '/about', priority: '0.5', changefreq: 'monthly' },
-  { path: '/contact', priority: '0.5', changefreq: 'monthly' },
-  { path: '/privacy', priority: '0.3', changefreq: 'monthly' },
-  { path: '/terms', priority: '0.3', changefreq: 'monthly' },
+  { path: '/', priority: '1.0', changefreq: 'daily' },
+  { path: '/itinerary-planner/', priority: '0.9', changefreq: 'weekly' },
+  { path: '/articles/', priority: '0.9', changefreq: 'daily' },
+  { path: '/about/', priority: '0.5', changefreq: 'monthly' },
+  { path: '/contact/', priority: '0.5', changefreq: 'monthly' },
+  { path: '/privacy/', priority: '0.3', changefreq: 'monthly' },
+  { path: '/terms/', priority: '0.3', changefreq: 'monthly' },
 ];
 
 let sitemapUrlsXml = staticRoutes.map(route => `  <url>
@@ -50,7 +50,7 @@ let sitemapUrlsXml = staticRoutes.map(route => `  <url>
 
 if (articleIds.length > 0) {
   const articlesXml = articleIds.map(id => `  <url>
-    <loc>${BASE_URL}/articles/${id}</loc>
+    <loc>${BASE_URL}/articles/${id}/</loc>
     <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

@@ -7,7 +7,7 @@ export default function Privacy() {
       <Helmet>
         <title>隱私權政策 | 黑白飛 Fly B&W</title>
         <meta name="description" content="黑白飛 Fly B&W 的個人資料保護與隱私權規範政策。" />
-        <link rel="canonical" href="https://flybw.qzz.io/privacy" />
+        <link rel="canonical" href="https://flybw.qzz.io/privacy/" />
       </Helmet>
 
     <motion.div 

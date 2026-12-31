@@ -35,7 +35,7 @@ export default function ArticleDetail() {
   }
 
   const cleanTitle = article.title.replace(/<[^>]+>/g, '');
-  const url = `https://flybw.qzz.io/articles/${article.id}`;
+  const url = `https://flybw.qzz.io/articles/${article.id}/`;
   const currentDate = new Date().toISOString().split('T')[0];
 
   // 複製引用文字功能
