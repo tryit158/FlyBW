@@ -64,6 +64,7 @@ export default function ArticleDetail() {
     const isArex = /arex|incheon|仁川機場/i.test(text);
     const isWinter = /冬天|防寒|滑雪|雪地|冰爪|winter|ski|snow/i.test(text);
     const isOnsen = /溫泉|錢湯|泡湯|湯屋|刺青|onsen|sento/i.test(text);
+    const isHairIron = /離子夾|電捲棒|吹風機|電壓|hair-iron|voltage/i.test(text);
     const isShopping = /藥妝|退稅|電器|海關|行李|超市|百元|3coins|防寒|滑雪|打包|手提|託運|超重|7kg|行動電源|充電|鋰電池|drugstore|tax-free|customs|baggage|appliances|supermarket|100yen|winter|ski|packing|carry-on|powerbank/i.test(text);
     const isHotel = /訂房|飯店|住宿|hotel/i.test(text);
     const isDrive = /自駕|租車|etc|car-rental|self-drive/i.test(text);
@@ -80,6 +81,7 @@ export default function ArticleDetail() {
         isArex,
         isWinter,
         isOnsen,
+        isHairIron,
         isShopping,
         isHotel,
         isDrive,
@@ -103,6 +105,7 @@ export default function ArticleDetail() {
         isArex,
         isWinter,
         isOnsen,
+        isHairIron,
         isShopping,
         isHotel,
         isDrive,
@@ -125,6 +128,7 @@ export default function ArticleDetail() {
       isArex,
       isWinter,
       isOnsen,
+      isHairIron,
       isShopping,
       isHotel,
       isDrive,
@@ -442,6 +446,20 @@ export default function ArticleDetail() {
                     Klook WOWPASS 機場領取 →
                   </a>
                 )}
+                <a href={contextOffer.esimLink} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
+                  吃到飽 eSIM →
+                </a>
+              </div>
+            </>
+          ) : contextOffer.isHairIron ? (
+            <>
+              <span className="font-bold text-gray-800">
+                🔌 怕無線離子夾在機場被沒收？出國用雙電壓有線款最安全：
+              </span>
+              <div className="flex items-center gap-3 font-black flex-wrap">
+                <a href="/go/hair-iron-gear" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black">
+                  雙電壓有線離子夾・防燙收納袋 (蝦皮) →
+                </a>
                 <a href={contextOffer.esimLink} target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black">
                   吃到飽 eSIM →
                 </a>

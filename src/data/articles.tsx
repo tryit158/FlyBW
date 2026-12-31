@@ -222,7 +222,7 @@ export const articlesData: Article[] = [
                 <td className="p-3 font-bold">有線插電式離子夾／電捲棒<br /><span className="text-xs font-normal text-gray-500">支援 100V–240V 國際電壓</span></td>
                 <td className="p-3 text-emerald-800 font-bold">✅ 可以</td>
                 <td className="p-3 text-emerald-800 font-bold">✅ 可以</td>
-                <td className="p-3"><strong>最推薦！</strong>無電池限制，放託運最省事，出發前確認機身標示 <code>100-240V</code> 即可（可參考 <a href="/go/luggage" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black font-bold">防燙收納袋與旅遊打包裝備 →</a>）。</td>
+                <td className="p-3"><strong>最推薦！</strong>無電池限制，放託運最省事，出發前確認機身標示 <code>100-240V</code> 即可（可參考 <a href="/go/hair-iron-gear" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-amber-900 hover:text-black font-bold">雙電壓有線離子夾＆防燙收納袋（蝦皮挑款） →</a>）。</td>
               </tr>
               <tr>
                 <td className="p-3 font-bold">韓國、泰國買插頭注意<br /><span className="text-xs font-normal text-gray-500">日本 100V 兩孔扁插</span></td>
