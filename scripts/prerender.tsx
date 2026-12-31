@@ -82,7 +82,11 @@ function buildHeadMeta(
     .replace(
       /<meta\s+property="twitter:image"\s+content="[^"]*"\s*\/?>/i,
       `<meta name="twitter:image" content="${safeImg}" />`
-    );
+    )
+    .replace(/<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>\s*/gi, '')
+    .replace(/<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>\s*/gi, '')
+    .replace(/<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/?>\s*/gi, '')
+    .replace(/<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/?>\s*/gi, '');
 
   const extraHeadTags = [
     `<link rel="canonical" href="${safeUrl}" />`,
