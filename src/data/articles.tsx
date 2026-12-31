@@ -47,6 +47,114 @@ export const AffiliateFooter = () => (
 
 export const articlesData: Article[] = [
   {
+    id: 'japan-eat-in-takeout-tax-mobile-order-guide-2026',
+    category: '必讀攻略',
+    title: '【2026-2027 日本內用 10% vs 外帶 8% 消費稅＆點餐攻略】超商買外帶坐著吃會被補稅？麥當勞／星巴克免開口 Mobile Order 與點餐機省錢法！',
+    author: '黑白飛特派團隊',
+    readTime: '8 分鐘',
+    image: 'https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=800&q=80',
+    imageAlt: '2026-2027日本內用10%外帶8%消費稅差異超商座位與手機點餐避雷攻略',
+    badge: '省錢點餐必看',
+    excerpt: '去日本超商、星巴克或麥當勞結帳時，店員常會問一句「イートイン（Eat-in / 內用）？」或指著「店内／お持ち帰り」問你——很多人不知道這句一答錯，消費稅就直接從 8% 變成 10%！而且如果你在超商結帳選了 8% 外帶，卻直接坐進店內用餐區吃，店員是有權請你補繳 2% 稅差或請離的！本篇一次整理日本內用外帶稅率差別、酒精類例外，以及不會日文也能輕鬆點餐的 Mobile Order 神技！',
+    content: (
+      <>
+        {/* 頂部速報與核心事實 */}
+        <div className="bg-amber-50 p-6 sketch-border mb-8 border-2 border-black relative">
+          <div className="absolute -top-3 -right-3 bg-black text-white px-3 py-1 text-xs font-bold sketch-border rotate-[-2deg]">
+            別坐錯區被補 2% 稅
+          </div>
+          <h3 className="text-xl font-bold mb-3 flex items-center gap-2 text-amber-950">
+            <Sparkles className="w-5 h-5 text-amber-700" />
+            先看結論：日本 8% vs 10% 消費稅 3 個現場規矩
+          </h3>
+          <ul className="space-y-2.5 text-sm md:text-base text-gray-800">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>外帶（お持ち帰り／テイクアウト）8%、內用（店内／イートイン）10%：</strong>同一杯星巴克或同一份麥當勞，帶走吃就是比較便宜；只要坐在店內座位區或超商內用桌吃，法定就是收 10%。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>買 8% 外帶坐進超商內用區＝違規：</strong>7-11、Lawson、FamilyMart 內用區牆上都會貼公告，外帶 8% 結帳後不能坐著吃（部分門市甚至會在座位旁貼「請主動告知店員補 2% 稅額」）。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+              <span><strong>酒類與非食品永遠是 10%：</strong>不管外帶或內用，啤酒、清酒、威士忌與免稅前的所有日用品，通通適用標準稅率 10%，沒有 8% 優惠。</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Receipt className="w-6 h-6 text-black" />
+          一、常見消費場景稅率對照表（別再結帳一臉懵）
+        </h3>
+        <div className="overflow-x-auto mb-8">
+          <table className="w-full text-sm border-collapse sketch-border bg-white">
+            <thead>
+              <tr className="bg-black text-white text-left">
+                <th className="p-3 border border-black">消費場所與情境</th>
+                <th className="p-3 border border-black">適用稅率</th>
+                <th className="p-3 border border-black">現場應對小撇步</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-300 bg-amber-50/40">
+                <td className="p-3 font-bold">超商買飯糰／咖啡帶回飯店吃</td>
+                <td className="p-3 font-bold text-emerald-800">8%（外帶）</td>
+                <td className="p-3">店員問「溫めますか（要加熱嗎）」與「袋に入れますか（要袋子嗎）」，外帶直接搖頭說 No 或拿去自助結帳最省事。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">百貨地下街買熟食／美食街坐著吃</td>
+                <td className="p-3 font-bold text-red-700">10%（內用）</td>
+                <td className="p-3">美食街共用座位區一樣算內用（10%）；若是買回飯店當宵夜則主動說「持ち帰り（Mochikaeri）」算 8%。</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-3 font-bold">麥當勞／星巴克／松屋點餐機</td>
+                <td className="p-3">依按鈕 8% / 10%</td>
+                <td className="p-3">螢幕上會直接讓你選<strong>「店内（Eat-in）」</strong>或<strong>「お持ち帰り（Takeout）」</strong>，可切繁體中文／英文介面不怕按錯。</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-bold">拉麵店、咖啡廳 QR Code 手機點餐</td>
+                <td className="p-3">10%（內用）</td>
+                <td className="p-3">現在日本餐廳越來越多掃 QR Code 點餐（或用 <a href="/go/esim-jp" target="_blank" rel="noopener noreferrer" className="underline decoration-wavy underline-offset-4 text-blue-800 hover:text-black font-bold">日本高速吃到飽 eSIM →</a> 連網用 Mobile Order 免排隊），不用會講日文也能直接下單！</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <Smartphone className="w-6 h-6 text-black" />
+          二、不會日文也能秒點！3 個超實用點餐省時技巧
+        </h3>
+        <div className="grid md:grid-cols-2 gap-4 mb-8">
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">📱 1. 麥當勞／星巴克「Mobile Order」免排隊</div>
+            <p className="text-gray-600 leading-relaxed">
+              新宿、涉谷、道頓堀的星巴克與麥當勞尖峰時段常排到門口，直接用手機網頁／App 選 Mobile Order（支援 Apple Pay / 信用卡），坐好或快走到店前下單，到店直接取餐不用跟店員比手畫腳！
+            </p>
+          </div>
+          <div className="p-4 sketch-border bg-white space-y-2 text-sm">
+            <div className="font-bold text-base">🍜 2. 拉麵店食券機先「投錢」再按品項</div>
+            <p className="text-gray-600 leading-relaxed">
+              日本傳統拉麵店／牛丼店食券機跟台灣相反：<strong>要先投進鈔票或感應西瓜卡（Suica），品項按鈕燈亮了才能按</strong>！按完別忘了把吐出來的紙券交給店員，並保留找零。
+            </p>
+          </div>
+        </div>
+
+        <div className="bg-red-50 border-2 border-black p-5 sketch-border mb-4">
+          <h4 className="font-bold text-lg mb-2 flex items-center gap-2 text-red-800">
+            <AlertTriangle className="w-5 h-5" />
+            日本點餐結帳最常踩的 3 個誤會
+          </h4>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-800">
+            <li><strong>「外帶塑膠袋」要另外加錢（3～5 日圓）：</strong>日本全面實施購物袋收費，如果帶環保袋記得跟店員說「袋はいりません（不用袋子）」。</li>
+            <li><strong>「餐廳訂位＆居酒屋小菜費」：</strong>進居酒屋坐下來會多收 300～800 日圓的「お通し（開胃小菜人頭費）」，熱門餐廳建議先看 <a href="/articles/japan-restaurant-reservation-tabelog-google-maps-guide-2026" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black font-bold">Tabelog 訂位與免踩雷攻略 →</a>。</li>
+            <li><strong>「超商熱食＆清零錢」：</strong>想順便把口袋裡一堆 1 日圓花掉，超商自助結帳機最方便！可搭配 <a href="/articles/japan-convenience-store-hacks-2026" className="underline decoration-wavy underline-offset-4 text-indigo-800 hover:text-black font-bold">日本超商隱藏神吃法＆結帳攻略 →</a> 一起存起來。</li>
+          </ul>
+        </div>
+      </>
+    )
+  },
+  {
     id: 'japan-hair-iron-cordless-flight-voltage-guide-2026',
     category: '行李圖解',
     title: '【2026-2027 離子夾＆吹風機帶去日本全攻略】無線離子夾「手提＆託運」全禁！日本 100V 電壓會燒壞 Dyson 嗎？機場安檢紅線一次看懂！',
